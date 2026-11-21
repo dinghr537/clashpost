@@ -59,7 +59,7 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Witch)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)；暂缺的字段标为待更新。</small>
+<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Witch)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
 
 <script setup>
 const tableExtraInfo = [
@@ -89,7 +89,7 @@ const tableExtraInfo = [
 | 6 | 200 | 140 | 4 | 1 | 15 | 540 | 125000 | 4,12,0,0 | 13 | 15 |
 | 7 | 220 | 154 | 5 | 1 | 16 | 560 | 175000 | 7,0,0,0 | 14 | 16 |
 | 8 | 260 | 182 | 5 | 2 | 16 | 650 | 300000 | 10,0,0,0 | 16 | 18 |
-| 9 | 300 | 210 | 待更新 | 待更新 | 待更新 | 750 | 460000 | 14,12,0,0 | 17 | 19 |
+| 9 | 300 | 210 | 5 | 2 | 16 | 750 | 460000 | 14,12,0,0 | 17 | 19 |
 </UnitTable>
 
 \* 女巫并不是每次召唤都可以召唤出这么多骷髅，当一只女巫召唤的骷髅达到上表的限制时，除非骷髅兵死亡，否则女巫不会继续召唤。这个上限指的是每只女巫召唤的骷髅，如果有两只女巫，那么场上的最大骷髅数量为 2 倍上限。

@@ -282,14 +282,14 @@
             "raw": "5"
           },
           {
-            "status": "unknown",
-            "value": null,
-            "raw": "?"
+            "status": "known",
+            "value": 5,
+            "raw": "5"
           },
           {
-            "status": "unknown",
-            "value": null,
-            "raw": "?"
+            "status": "known",
+            "value": 10,
+            "raw": "10"
           },
           {
             "status": "known",

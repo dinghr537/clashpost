@@ -33,7 +33,7 @@ dataBalanceUpdatedOn: 2026-10-20
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>2026 年调整数据参考 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight)（2026-11-17 核对）。</small>
+<small>2026 年调整及 19 本新增等级数据参考 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight)（2026-11-21 核对）。</small>
 
 <UnitTable>
 
@@ -43,11 +43,15 @@ dataBalanceUpdatedOn: 2026-10-20
 | 2 | 270 | 270 | 810 | 3200 |
 | 3 | 300 | 300 | 900 | 3500 |
 | 4 | 330 | 330 | 990 | 3800 |
+| 5 | 360 | 360 | 1080 | 4100 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19 本版本随废墟女巫新增 5 级。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/10/17">
         <TimelineRow>官方预告：占用人口从 20 降至 18；移动速度、生命值和伤害降低。 <a href="https://supercell.com/en/games/clashofclans/blog/news/balance-changes-incoming-october-2026/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
     </TimelineItem>

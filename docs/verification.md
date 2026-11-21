@@ -12,22 +12,13 @@ hasUpdateTime: false
 
 | 单位 | 等级 | 字段 |
 | --- | --- | --- |
-| [炸弹人](/upgrade/0004-Wall-Breaker) | 15 | 中途死亡(对城墙)、成功爆破(对城墙) |
 | [陨石戈仑](/upgrade/0012-Meteor-Golem) | 小陨石戈仑：4 | 每秒伤害、每次伤害 |
-| [废墟女巫](/upgrade/0013-Ruin-Witch) | 5 | 召唤骑士等级、最多召唤骑士数 |
-| [女巫](/upgrade/0084-Witch) | 9 | 每次召唤数量、召唤的骷髅等级、最大召唤数量 |
 | [毒药法术](/upgrade/0180-Poison-Spell) | 13 | 移动速度降低幅度、攻击速度降低幅度 |
 | [急速法术](/upgrade/0182-Haste-Spell) | 8 | 速度提升、持续时间 |
-| [攻城烈焰车](/upgrade/0245-Flame-Flinger) | 6 | 每秒伤害、每次伤害、熔岩的最大伤害、最大存活时间 |
 | [金矿](/upgrade/0401-Gold-Mine) | 18 | 出现收集标志时的储量 |
 | [圣水收集器](/upgrade/0402-Elixir-Collector) | 18 | 出现收集标志时的储量 |
 | [暗黑重油钻井](/upgrade/0403-Dark-Elixir-Drill) | 12 | 出现收集标志时的储量 |
 | [部落城堡](/upgrade/0407-Clan-Castle) | 19 | 金币和圣水储量、黑油储量 |
-| [超级炸弹人](/upgrade/0603-Super-Wall-Breaker) | 15 | 中途死亡(对城墙)、成功爆破(对城墙) |
-| [超级法师](/upgrade/0609-Super-Wizard) | 15 | 直接伤害、连锁伤害 |
-| [超级矿工](/upgrade/060e-Super-Miner) | 13 | 1.5秒后秒伤、3秒后秒伤 |
-| [超级大雪怪](/upgrade/0610-Super-Yeti) | 9 | 分裂的雷电小雪怪数量 |
-| [超级大雪怪](/upgrade/0610-Super-Yeti) | 雷电小雪怪：9 | 每次伤害、对建筑的每次伤害、生命值 |
 
 ## 属性与说明中的待更新事项
 

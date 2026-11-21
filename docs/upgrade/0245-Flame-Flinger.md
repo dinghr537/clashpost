@@ -65,7 +65,7 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Flame_Flinger)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)；暂缺的字段标为待更新。</small>
+<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Flame_Flinger)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
 
 <script setup>
 const tableExtraInfo = [
@@ -87,12 +87,12 @@ const tableExtraInfo = [
 
 | 等级 | 每秒伤害 | 每次伤害 |熔岩的<br>最大伤害<sup>④</sup>|最大<br>存活时间<sup>⑤</sup>| 生命值 | 升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
 | ---- |   ----  |   ----  |             ----            |            ----           |  ----  |   ---  |    ---    |       ----      |      ----     |
-| 1 | 124 | 225 | 80 | 100.00秒 | 1700 | \ | \ | 1 | 14 |
-| 2 | 137 | 250 | 95 | 105.88秒 | 1800 | 5500000 | 3,0,0,0 | 10 | 14 |
-| 3 | 151 | 275 | 105 | 111.76秒 | 1900 | 8000000 | 4,0,0,0 | 10 | 14 |
-| 4 | 165 | 300 | 120 | 117.64秒 | 2000 | 10000000 | 7,0,0,0 | 11 | 14 |
-| 5 | 179 | 325 | 130 | 123.52秒 | 2100 | 14500000 | 8,12,0,0 | 14 | 16 |
-| 6 | 待更新 | 待更新 | 待更新 | 待更新 | 2200 | 31000000 | 15,0,0,0 | 17 | 19 |
+| 1 | 126 | 225 | 80 | 100.00秒 | 1700 | \ | \ | 1 | 14 |
+| 2 | 140 | 250 | 95 | 105.88秒 | 1800 | 5500000 | 3,0,0,0 | 10 | 14 |
+| 3 | 154 | 275 | 105 | 111.76秒 | 1900 | 8000000 | 4,0,0,0 | 10 | 14 |
+| 4 | 168 | 300 | 120 | 117.64秒 | 2000 | 10000000 | 7,0,0,0 | 11 | 14 |
+| 5 | 183 | 325 | 130 | 123.52秒 | 2100 | 14500000 | 8,12,0,0 | 14 | 16 |
+| 6 | 210 | 375 | 145 | 129.41秒 | 2200 | 31000000 | 15,0,0,0 | 17 | 19 |
 </UnitTable>
 
 ④ 攻城烈焰车发射出的熔岩伤害类似于 [毒药法术](/upgrade/0180-Poison-Spell)，也就是前期伤害低，兵种或建筑待在熔岩里的时间越长瞬时伤害越高。<br>

@@ -71,7 +71,7 @@ const tableExtraInfo0 = [
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Ruin_Witch)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)；暂缺的字段标为待更新。</small>
+<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Ruin_Witch)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
 
 <UnitTable :tableExtraInfo="tableExtraInfo0">
 
@@ -81,7 +81,7 @@ const tableExtraInfo0 = [
 | 2 | 2 | 10 | 2550 | 26 | 52 | 220000 | 11,0,0,0 | 14 | 16 |
 | 3 | 3 | 10 | 2800 | 27 | 54 | 300000 | 12,0,0,0 | 15 | 17 |
 | 4 | 4 | 10 | 3050 | 28 | 56 | 355000 | 13,0,0,0 | 16 | 18 |
-| 5 | 待更新 | 待更新 | 3300 | 29 | 58 | 435000 | 13,12,0,0 | 17 | 19 |
+| 5 | 5 | 10 | 3300 | 29 | 58 | 435000 | 13,12,0,0 | 17 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>

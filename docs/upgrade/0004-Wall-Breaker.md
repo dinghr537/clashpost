@@ -71,7 +71,7 @@ dataVersionUpdatedOn: 2026-11-17
 
 <small>本级部分伤害或治疗量按本页已有倍率、攻速或治疗次数计算。</small>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)与 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Wall_Breaker)；暂缺的字段标为待更新。</small>
+<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)与 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Wall_Breaker)。</small>
 
 <script setup>
 const tableExtraInfo = [
@@ -107,7 +107,7 @@ const tableExtraInfo = [
 | 12 | 110 | 2640 | 7040 | 150 | 9000000 | 5,0,0,0 | 14 | 16 |
 | 13 | 118 | 2880 | 7600 | 160 | 10000000 | 6,12,0,0 | 15 | 17 |
 | 14 | 126 | 3120 | 8160 | 170 | 19000000 | 9,0,0,0 | 16 | 18 |
-| 15 | 134 | 待更新 | 待更新 | 180 | 29000000 | 12,12,0,0 | 17 | 19 |
+| 15 | 134 | 3360 | 8720 | 180 | 29000000 | 12,12,0,0 | 17 | 19 |
 </UnitTable>
 
 1. 上方的“面板伤害”解释："10/9" 表示主动伤害为 10，死亡伤害为 9.

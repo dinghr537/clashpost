@@ -861,11 +861,9 @@
             "raw": "5360"
           },
           {
-            "status": "unknown",
-            "value": null,
-            "raw": "?",
-            "verification": "pending",
-            "verificationReason": "新增等级尚待官方、Wiki 或玩家核实"
+            "status": "known",
+            "value": 3360,
+            "raw": "3,360"
           },
           {
             "status": "known",

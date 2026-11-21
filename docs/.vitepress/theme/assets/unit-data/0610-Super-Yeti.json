@@ -373,9 +373,9 @@
             "source": "ClashKing"
           },
           {
-            "status": "unknown",
-            "value": null,
-            "raw": "?"
+            "status": "known",
+            "value": 14,
+            "raw": "14"
           }
         ]
       ],

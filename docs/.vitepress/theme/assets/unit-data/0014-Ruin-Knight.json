@@ -226,6 +226,33 @@
             "value": 3800,
             "raw": "3800"
           }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 5,
+            "raw": "5"
+          },
+          {
+            "status": "known",
+            "value": 360,
+            "raw": "360"
+          },
+          {
+            "status": "known",
+            "value": 360,
+            "raw": "360"
+          },
+          {
+            "status": "known",
+            "value": 1080,
+            "raw": "1080"
+          },
+          {
+            "status": "known",
+            "value": 4100,
+            "raw": "4100"
+          }
         ]
       ],
       "extraInfo": []

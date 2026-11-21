@@ -74,7 +74,7 @@ dataVersionUpdatedOn: 2026-11-17
 | 6 | 495 | 495 | 12 | 6600 | 16 |
 | 7 | 525 | 525 | 13 | 7000 | 17 |
 | 8 | 550 | 550 | 14 | 7400 | 18 |
-| 9 | 560 | 560 | 待更新 | 7600 | 19 |
+| 9 | 560 | 560 | 14 | 7600 | 19 |
 </UnitTable>
 
 \* 1 - 2 级超级大雪怪只在 奖章活动 中出现，不能通过常规方式得到。
@@ -136,10 +136,10 @@ dataVersionUpdatedOn: 2026-11-17
 |      6      |    88   |         352         |  550  |     16    |
 |      7      |    90   |         360         |  575  |     17    |
 |      8      |    92   |         368         |  590  |     18    |
-|      9      |   待更新  |         待更新        |  待更新 |     19    |
+|      9      |    94   |         376         |  600  |     19    |
 </UnitTable>
 
-<small>9 级雷电小雪怪属性尚未找到可核实数据。雷电小雪怪数据来源：<a href="https://clashofclans.fandom.com/wiki/Super_Yeti/Electromite" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small>
+<small>雷电小雪怪数据来源：<a href="https://clashofclans.fandom.com/wiki/Super_Yeti/Electromite" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small>
 
 \* 1 - 2 级雷电小雪怪只在 奖章活动 中出现，不能通过常规方式得到。
 </SwitchTabGroup>
