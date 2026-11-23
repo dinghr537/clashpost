@@ -45,8 +45,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,       2, 0" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Scattershot) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 1. 投石炮的溅射伤害会随着距离增加而减小。它会对瞄准的目标造成最大伤害，对距离目标 1 格的单位造成最小伤害。
@@ -72,8 +70,6 @@ dataVersionUpdatedOn: 2026-11-17
 \* 按照官方说法，投石炮的攻速为 3.228 秒/次，但经实测，这个零头并不存在，其实际攻速就是 3.2 秒/次。
 
 <SmallTitle>升级数据</SmallTitle>
-
-<small>19 本版本调整了部分旧等级的费用和时间，调整范围见<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/">官方公告</a>。</small>
 
 <script setup>
 const tableExtraInfo = [

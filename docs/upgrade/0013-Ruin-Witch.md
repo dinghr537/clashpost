@@ -71,8 +71,6 @@ const tableExtraInfo0 = [
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Ruin_Witch)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
-
 <UnitTable :tableExtraInfo="tableExtraInfo0">
 
 | 等级 | 召唤骑士等级 | 最多召唤骑士数 | 生命值 | 每秒伤害 | 每次伤害 | 升级花费 | 升级时间 | 所需<br>实验室等级 | 所需<br>大本等级 |
@@ -103,7 +101,6 @@ const tableExtraInfo0 = [
         <TimelineRow>公布废墟女巫。</TimelineRow>
     </TimelineItem>
 </Timeline>
-
 
 <p><small>数值核对：2026-10-13 · <a href="https://clashofclans.fandom.com/wiki/Ruin_Witch?oldid=625328" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>
 

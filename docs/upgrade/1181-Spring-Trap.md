@@ -47,7 +47,7 @@ dataSyncedOn: 2026-10-13
     <UnitProperty pKey="陷阱作用延时" pValue="无" />
 </UnitProperties>
 
-<small>触发半径与作用半径不同；数值参考 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Spring_Trap/Builder_Base)。</small>
+<small>触发半径与作用半径不同。</small>
 
 <SmallTitle>升级数据</SmallTitle>
 

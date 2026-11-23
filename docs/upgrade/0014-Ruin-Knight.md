@@ -33,8 +33,6 @@ dataBalanceUpdatedOn: 2026-10-20
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>2026 年调整及 19 本新增等级数据参考 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight)（2026-11-21 核对）。</small>
-
 <UnitTable>
 
 | 等级 | 每秒伤害 | 每次伤害 | 对墙伤害 | 生命值 |
@@ -62,7 +60,6 @@ dataBalanceUpdatedOn: 2026-10-20
         <TimelineRow>新增废墟骑士，共4级。</TimelineRow>
     </TimelineItem>
 </Timeline>
-
 
 <p><small>数值核对：2026-10-13 · <a href="https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight?oldid=625189" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>
 

@@ -31,4 +31,4 @@ const tableExtraInfo = [{"column": 3, "type": "cost", "gpClass": "research", "ic
 | 3 | 16 | 受到的陷阱伤害降低 20% | 32000000 | 15,12,0,0 | 17 | 19 |
 </UnitTable>
 
-<small>成员、解锁顺序、人口与能力见[Supercell 更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)。逐级研究费用、时间和实验室要求见[Clash of Clans Wiki](https://clashofclans.fandom.com/wiki/Balloon_Squad?oldid=626386)。</small>
+<p><small>数值核对：2026-11-18 · <a href="https://clashofclans.fandom.com/wiki/Balloon_Squad?oldid=626386" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

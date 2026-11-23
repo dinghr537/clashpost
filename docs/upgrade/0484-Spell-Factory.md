@@ -51,8 +51,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Spell_Factory) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
@@ -61,10 +59,6 @@ dataVersionUpdatedOn: 2026-11-17
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
-
-<small>10 级法术容量参考 [部落冲突维基](https://clashofclans.fandom.com/wiki/Spell_Factory)（2026-11-16 核对）。</small>
-
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)与 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Spell_Factory)。</small>
 
 <script setup>
 const tableExtraInfo = [

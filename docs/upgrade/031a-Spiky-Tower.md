@@ -46,4 +46,4 @@ const tableExtraInfo = [{"column": 3, "type": "cost", "gpClass": "building", "ic
 | 2 | 9% | 6363 | 510000 | 15,12,0,0 | 19 |
 </UnitTable>
 
-<small>反伤的触发条件见[Supercell 更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)。各级反伤比例、生命值、升级费用和时间见[Clash of Clans Wiki](https://clashofclans.fandom.com/wiki/Spiky_Tower?oldid=626489)。</small>
+<p><small>数值核对：2026-11-18 · <a href="https://clashofclans.fandom.com/wiki/Spiky_Tower?oldid=626489" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

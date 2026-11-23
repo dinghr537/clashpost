@@ -132,7 +132,7 @@ dataSyncedOn: 2026-10-13
 |  13  |          70          |         280          |   700   |
 </UnitTable>
 
-<small>女巫精灵数据来源：<a href="https://clashofclans.fandom.com/wiki/Broom_Witch/Witch_Spirit" target="_blank" rel="noopener noreferrer">部落冲突维基</a>；临时兵种的数据可能随活动调整。</small>
+<small>临时兵种的数据可能随活动调整。</small>
 </SwitchTabGroup>
 
 <SmallTitle>更新历史</SmallTitle>

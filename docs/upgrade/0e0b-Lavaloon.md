@@ -127,7 +127,6 @@ dataSyncedOn: 2026-10-13
 |  13  |    44   |    44   |   70   |
 </UnitTable>
 
-<small>迷你熔岩气球犬数据来源：<a href="https://clashofclans.fandom.com/wiki/Lavaloon/Lavaloon_Pup" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 公共部分 ↓↓↓ -->

@@ -51,8 +51,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>新增等级数据参考 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Super_Giant)（2026-11-17 核对）。</small>
-
 <small>超级兵等级暂沿用与普通兵种相同的编号；与官方公告中的编号对应关系待更新。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/">官方公告</a></small>
 
 <UnitTable>

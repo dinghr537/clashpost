@@ -114,7 +114,7 @@ dataVersionUpdatedOn: 2026-11-17
 |  16  |     90    |     90    |  1300 |     19    |
 </UnitTable>
 
-<small>超级野猪数据来源：<a href="https://clashofclans.fandom.com/wiki/Super_Hog_Rider/Super_Hog" target="_blank" rel="noopener noreferrer">部落冲突维基</a>；等级编号沿用本站对应的原兵种等级。</small>
+<small>等级编号沿用本站对应的原兵种等级。</small>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 超级骑士 ↓↓↓ -->
@@ -161,7 +161,7 @@ dataVersionUpdatedOn: 2026-11-17
 |  16  |   330   |   330   |     660     |  1000 |     19    |
 </UnitTable>
 
-<small>超级骑士数据来源：<a href="https://clashofclans.fandom.com/wiki/Super_Hog_Rider/Super_Rider" target="_blank" rel="noopener noreferrer">部落冲突维基</a>；等级编号沿用本站对应的原兵种等级。</small>
+<small>等级编号沿用本站对应的原兵种等级。</small>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 公共部分 ↓↓↓ -->

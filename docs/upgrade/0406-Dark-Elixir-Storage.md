@@ -41,8 +41,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,     1" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Dark_Elixir_Storage) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 [雷电法术](/upgrade/0100-Lightning-Spell) 和 [地震法术](/upgrade/0181-Earthquake-Spell) 不能对资源仓库造成伤害。
@@ -56,10 +54,6 @@ dataVersionUpdatedOn: 2026-11-17
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
-
-
-
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Dark_Elixir_Storage)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
 
 <script setup>
 const tableExtraInfo = [

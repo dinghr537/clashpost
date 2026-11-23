@@ -35,8 +35,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,  2,       3" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Ricochet_Cannon) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 1. 跳弹加农炮不能直接建造，必须由两个 [加农炮](/upgrade/0301-Cannon) 合并而成，两座用来合并的建筑必须已达到最高等级。
@@ -62,8 +60,6 @@ dataVersionUpdatedOn: 2026-11-17
 <SmallTitle>升级数据</SmallTitle>
 
 <small>本级部分伤害或治疗量按本页已有倍率、攻速或治疗次数计算。</small>
-
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)与 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Ricochet_Cannon)。</small>
 
 <script setup>
 const tableExtraInfo = [

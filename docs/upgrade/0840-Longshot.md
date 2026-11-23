@@ -53,8 +53,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>2–5 级费用已按 [Supercell 19 本更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)调整。</small>
-
 <script setup>
 const tableExtraInfo = [
     {
@@ -70,7 +68,6 @@ const tableExtraInfo = [
     }
 ];
 </script>
-
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 

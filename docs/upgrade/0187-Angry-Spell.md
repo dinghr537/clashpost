@@ -47,8 +47,6 @@ const tableExtraInfo0 = [
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>19 本版本调整了部分旧等级的费用和时间，调整范围见<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/">官方公告</a>，调整后的数值来自<a href="https://github.com/ClashKingInc/ClashKingAssets" target="_blank" rel="noopener noreferrer">ClashKing 游戏数据</a>。</small>
-
 <UnitTable :tableExtraInfo="tableExtraInfo0">
 
 | 等级 | 愤怒持续时间 | 陷阱<br>持续时间 | 升级花费 | 升级时间 | 所需<br>实验室等级 | 所需<br>大本等级 |
@@ -58,7 +56,6 @@ const tableExtraInfo0 = [
 | 3 | 10秒 | 5秒 | 250000 | 12,0,0,0 | 15 | 17 |
 | 4 | 12秒 | 5秒 | 350000 | 13,0,0,0 | 16 | 18 |
 </UnitTable>
-
 
 <SmallTitle>更新历史</SmallTitle>
 

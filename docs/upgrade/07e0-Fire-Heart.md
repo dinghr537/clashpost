@@ -30,8 +30,6 @@ dataBalanceUpdatedOn: 2026-10-20
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>2026 年调整数据参考 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Fire_Heart)（2026-11-17 核对）。</small>
-
 <script setup>
 const tableExtraInfo = [
     {

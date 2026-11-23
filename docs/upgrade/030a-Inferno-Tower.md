@@ -102,8 +102,6 @@ const tableExtraInfoMultiMode = [
     <BuildingNumRow title="建筑数量" num="    0,       2,       3" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Inferno_Tower/Home_Village) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 1. 单头地狱塔是三段伤害，初始伤害切二段需要 1.5 秒，二段切三段是 3.75 秒，因此单头塔锁定目标 1.5 + 3.75 = 5.25 秒后到达最高伤害。
@@ -193,8 +191,6 @@ const tableExtraInfoMultiMode = [
     <BuildingNumRow title="大本等级" num="1 - 9, 10 - 11, 12 - 19" />
     <BuildingNumRow title="建筑数量" num="    0,       2,       3" />
 </BuildingNum>
-
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Inferno_Tower/Home_Village) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
 
 <SmallTitle>重要说明</SmallTitle>
 

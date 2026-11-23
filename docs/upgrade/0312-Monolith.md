@@ -32,8 +32,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Monolith) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 1. 擎天巨柱每次攻击不仅会造成基础伤害，还会以目标的最大生命值为基准造成一定百分比的额外伤害，因此擎天巨柱对高生命值单位极具威胁。
@@ -51,8 +49,6 @@ dataVersionUpdatedOn: 2026-11-17
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
-
-<small>19 本版本调整了部分旧等级的费用和时间，调整范围见<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/">官方公告</a>。</small>
 
 <script setup>
 const tableExtraInfo = [

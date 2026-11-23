@@ -46,4 +46,4 @@ const tableExtraInfo = [{"column": 5, "type": "cost", "gpClass": "building", "ic
 | 2 | 280 | 385–501.76 | 200–385 | 6700 | 32000000 | 15,0,0,0 | 19 |
 </UnitTable>
 
-<small>合并条件和攻击方式见[Supercell 更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)。各级伤害范围、生命值、费用和时间见[Clash of Clans Wiki](https://clashofclans.fandom.com/wiki/Firecracker_Tower?oldid=626491)。</small>
+<p><small>数值核对：2026-11-18 · <a href="https://clashofclans.fandom.com/wiki/Firecracker_Tower?oldid=626491" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

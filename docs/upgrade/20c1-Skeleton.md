@@ -37,4 +37,4 @@ dataReviewedOn: 2026-10-29
     <UnitProperty pKey="每次伤害" pValue="25" />
     <UnitProperty pKey="生命值" pValue="30" />
 </UnitProperties>
-<p><small>基础属性核对：2026-10-29 · <a href="https://clashofclans.fandom.com/wiki/Skeleton/Clan_Capital" target="_blank" rel="noopener noreferrer">部落冲突维基：都城骷髅</a>。本次未取得固定修订。</small></p>
+<p><small>数值核对：2026-10-29 · <a href="https://clashofclans.fandom.com/wiki/Skeleton/Clan_Capital" target="_blank" rel="noopener noreferrer">部落冲突维基：都城骷髅</a>。本次未取得固定修订。</small></p>

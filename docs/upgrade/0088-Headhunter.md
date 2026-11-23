@@ -55,8 +55,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 <small>本级部分伤害或治疗量按本页已有倍率、攻速或治疗次数计算。</small>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Headhunter)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
-
 <script setup>
 const tableExtraInfo = [
     {

@@ -63,8 +63,6 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Multi-Gear_Tower) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 1. 复合机械塔由一个改装后的 21 级 [加农炮](/upgrade/0301-Cannon) 和一个改装后的 21 级 [箭塔](/upgrade/0302-Archer-Tower) 合并而来。
@@ -86,8 +84,6 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
-
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)与 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Multi-Gear_Tower)。</small>
 
 <UnitTable :tableExtraInfo="tableExtraInfoLongRageMode">
 
@@ -122,8 +118,6 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
     <BuildingNumRow title="大本等级" num="1 - 16, 17 - 19" />
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
-
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Multi-Gear_Tower) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
 
 <SmallTitle>重要说明</SmallTitle>
 

@@ -54,8 +54,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,       1,       0" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Eagle_Artillery) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 在 16 级大本营，游戏引入合并建筑功能，这里的建筑数量指的是将所有可合并的建筑都合并后的数量。
 
 <SmallTitle>重要说明</SmallTitle>
@@ -90,8 +88,6 @@ dataVersionUpdatedOn: 2026-11-17
 ② 天鹰火炮的实际攻速约为 11.53 秒 3 发炮弹，比游戏面板显示的 10 秒 3 发要慢。
 
 <SmallTitle>升级数据</SmallTitle>
-
-<small>19 本版本调整了部分旧等级的费用和时间，调整范围见<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/">官方公告</a>。</small>
 
 <script setup>
 const tableExtraInfo = [

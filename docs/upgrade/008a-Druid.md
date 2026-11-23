@@ -70,8 +70,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 <small>本级部分伤害或治疗量按本页已有倍率、攻速或治疗次数计算。</small>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Druid)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
-
 <script setup>
 const tableExtraInfo = [
     {
@@ -133,7 +131,6 @@ const tableExtraInfo = [
 5. 人类形态下的德鲁伊可以跳墙，巨熊形态下则不能。
 6. 两种形态的德鲁伊占用的人口数不一样，人类形态为 16 人口，巨熊形态为 10 人口。
 
-
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
@@ -162,7 +159,6 @@ const tableExtraInfo = [
 |   7  |   245   |   245   |  3000  |
 </UnitTable>
 
-<p><small>巨熊形态数据来源：<a href="https://clashofclans.fandom.com/wiki/Druid/Bear#Statistics" target="_blank" rel="noopener noreferrer">部落冲突维基：巨熊</a>。</small></p>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 公共部分 ↓↓↓ -->

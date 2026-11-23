@@ -63,8 +63,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Yeti)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
-
 <script setup>
 const tableExtraInfo = [
     {
@@ -161,7 +159,6 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<small>9 级大雪怪携带 15 只小雪怪，9 级小雪怪属性参考 <a href="https://clashofclans.fandom.com/wiki/Yeti" target="_blank" rel="noopener noreferrer">大雪怪维基页面</a>及下列小雪怪页面（2026-11-16 核对）。小雪怪数据来源：<a href="https://clashofclans.fandom.com/wiki/Yeti/Yetimite" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 公共部分 ↓↓↓ -->

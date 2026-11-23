@@ -48,13 +48,9 @@ const tableExtraInfo0 = [
 3. 容量不足时优先召回英雄，再召回人口较高的单位；人口相同时，先部署的优先。战宠不继承主人的优先权，因此可能与主人分开召回。重新部署时也按人口从高到低排列，同人口按最初部署顺序排列。
 4. 召回会保留单位已有的状态，但离开原法术范围后，相应法术效果通常会消失。等待重新部署时，多数效果仍继续计时；以下计时会暂停：镜像法术复制单位的存活时间、愤怒水母及愤怒法术的愤怒效果、主动英雄装备效果（如狂暴药水瓶、永恒书卷），以及凤凰临时复活英雄的计时。
 
-<p><small>以上召回机制整理自 <a href="https://clashofclans.fandom.com/wiki/Portal_Pendant?oldid=625662#Summary" target="_blank" rel="noopener noreferrer">部落冲突维基：传送吊坠（修订 625662）</a>。</small></p>
-
 装备还提供被动生命值加成和回血加成，两者分别列在下表中。
 
 <SmallTitle>升级数据</SmallTitle>
-
-<small>2026 年调整数据参考 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Portal_Pendant)（2026-11-17 核对）。</small>
 
 <UnitTable :tableExtraInfo="tableExtraInfo0">
 
@@ -105,6 +101,5 @@ const tableExtraInfo0 = [
         <TimelineRow>传送吊坠已加入游戏文件。</TimelineRow>
     </TimelineItem>
 </Timeline>
-
 
 <p><small>数值核对：2026-10-13 · <a href="https://clashofclans.fandom.com/wiki/Portal_Pendant?oldid=625662" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

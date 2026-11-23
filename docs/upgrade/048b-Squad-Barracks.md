@@ -68,4 +68,4 @@ const tableExtraInfo = [{"column": 2, "type": "cost", "gpClass": "building", "ic
 | 12 | 1160 | 32000000 | 16,0,0,0 | 19 |
 </UnitTable>
 
-<small>小队的部署、研究与解锁规则见[Supercell 更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)。训练营各级生命值、升级费用、时间及大本营要求见[Clash of Clans Wiki](https://clashofclans.fandom.com/wiki/Squad_Barracks?oldid=626398)。</small>
+<p><small>数值核对：2026-11-18 · <a href="https://clashofclans.fandom.com/wiki/Squad_Barracks?oldid=626398" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

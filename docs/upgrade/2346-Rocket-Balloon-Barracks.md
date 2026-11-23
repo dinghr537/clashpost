@@ -37,8 +37,6 @@ dataSyncedOn: 2026-10-13
 
 </DistrictTable>
 
-<p><small>子城资料依据 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Clan_Capital_Barracks#Rocket_Balloon_Barracks) 核对。</small></p>
-
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>

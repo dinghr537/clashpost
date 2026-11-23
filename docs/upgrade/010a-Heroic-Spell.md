@@ -32,4 +32,4 @@ const tableExtraInfo = [{"column": 5, "type": "cost", "gpClass": "research", "ic
 | 4 | 40% | +8 | +4 | 12.75 | 32000000 | 15,12,0,0 | 17 | 19 |
 </UnitTable>
 
-<small>各级持续时间、减伤和移速见[Supercell 更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)。研究费用、时间与实验室要求见[Clash of Clans Wiki](https://clashofclans.fandom.com/wiki/Heroic_Spell?oldid=626426)。</small>
+<p><small>数值核对：2026-11-18 · <a href="https://clashofclans.fandom.com/wiki/Heroic_Spell?oldid=626426" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

@@ -39,8 +39,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Giga_Bomb) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 1. 根据游戏设定，从 17 级 [大本营](/upgrade/0400-Town-Hall) 开始，大本营内的炸弹被拆分成了一个单独的陷阱：终极炸弹，因此 17 级大本营被摧毁后不再爆炸。
@@ -63,8 +61,6 @@ dataVersionUpdatedOn: 2026-11-17
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
-
-<small>19 本版本调整了部分旧等级的费用和时间，调整范围见<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/">官方公告</a>，调整后的数值来自<a href="https://github.com/ClashKingInc/ClashKingAssets" target="_blank" rel="noopener noreferrer">ClashKing 游戏数据</a>。</small>
 
 <script setup>
 const tableExtraInfo = [

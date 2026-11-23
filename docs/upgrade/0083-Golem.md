@@ -75,8 +75,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)、[部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Golem)与 [ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets)。</small>
-
 <script setup>
 const tableExtraInfo = [
     {
@@ -185,7 +183,6 @@ const tableExtraInfo = [
 |  16  |     28   |    84   |     220     |  2360  |
 </UnitTable>
 
-<small>小戈仑石人数据来源：<a href="https://clashofclans.fandom.com/wiki/Golem/Golemite" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。19 本更新调整了 7–11 级和 15 级生命值以及 15 级伤害，并新增 16 级，均已依据<a href="https://clashofclans.fandom.com/wiki/Golem/Golemite" target="_blank" rel="noopener noreferrer">部落冲突维基</a>与<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a>更新。</small>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 公共部分 ↓↓↓ -->

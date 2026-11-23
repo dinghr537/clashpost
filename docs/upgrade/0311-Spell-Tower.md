@@ -41,8 +41,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Spell_Tower) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 1. 法术塔的机制：法术塔升级后可以施放不同的法术，你可以在部署阵型时选择法术塔要释放的法术。
@@ -87,8 +85,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Spell_Tower) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>毒药法术塔的属性</SmallTitle>
 
 <UnitProperties>
@@ -130,8 +126,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Spell_Tower) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>隐形法术塔的属性</SmallTitle>
 
 <UnitProperties>
@@ -148,7 +142,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 \* 法术塔释放的隐形法术和普通的 [隐形法术](/upgrade/0106-Invisibility-Spell) 一样不分敌我，也就是说这个隐形法术会把进攻方和防守方都隐形掉。
 </SwitchTabGroup>
-
 
 <!-- ↓↓↓ 地震法术塔 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-3" class="cp-unit-items">
@@ -170,8 +163,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Spell_Tower) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>地震法术塔的属性</SmallTitle>
 
 <UnitProperties>
@@ -189,8 +180,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 <!-- ↓↓↓ 法术塔的公共部分是从升级数据开始的，不是更新历史 ↓↓↓ -->
 <SmallTitle>升级数据</SmallTitle>
-
-<small>19 本版本调整了部分旧等级的费用和时间，调整范围见<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/">官方公告</a>。</small>
 
 <script setup>
 const tableExtraInfo = [

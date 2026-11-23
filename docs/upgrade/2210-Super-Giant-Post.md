@@ -42,8 +42,6 @@ dataSyncedOn: 2026-10-13
 
 </DistrictTable>
 
-<p><small>子城资料依据 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Super_Giant_Post) 核对。</small></p>
-
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>

@@ -51,8 +51,6 @@ const tableExtraInfo0 = [
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>2–5 级费用已按 [Supercell 19 本更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)调整。</small>
-
 <UnitTable :tableExtraInfo="tableExtraInfo0">
 
 | 等级 | 每秒伤害 | 每次伤害 | 生命值 | 命中后穿透距离（格） | 升级费用 | 升级时间 |
@@ -78,6 +76,5 @@ const tableExtraInfo0 = [
         <TimelineRow>公布滚木守卫，共5级。</TimelineRow>
     </TimelineItem>
 </Timeline>
-
 
 <p><small>数值核对：2026-10-13 · <a href="https://clashofclans.fandom.com/wiki/Logger?oldid=625039" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

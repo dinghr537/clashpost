@@ -43,8 +43,6 @@ dataVersionUpdatedOn: 2026-11-17
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
-<small>19 本数量以 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Clan_Castle) 的既有数量为基础，结合 [Supercell 官方更新公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)中的新增和合并项目，按合并后数量计算。</small>
-
 <SmallTitle>重要说明</SmallTitle>
 
 1. 部落城堡内可存储的资源数量只与玩家的大本营等级和部落等级有关，而与部落城堡等级无关，详见页面下方的表格。
@@ -61,10 +59,6 @@ dataVersionUpdatedOn: 2026-11-17
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
-
-<small>15 级的法术容量与攻城机器容量参考 [部落冲突维基](https://clashofclans.fandom.com/wiki/Clan_Castle)（2026-11-16 核对）。</small>
-
-<small>19 本资料参考 [Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)与 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Clan_Castle)；暂缺的字段标为待更新。</small>
 
 <script setup>
 const tableExtraInfo = [
@@ -112,8 +106,6 @@ const tableExtraInfo = [
 ② 将部落城堡升到 12 级并不意味着你能在战斗中同时使用两种攻城机器，只是可以装两种不同的攻城机器，供你在战斗时切换。
 
 <SmallTitle>宝库可容纳的资源量</SmallTitle>
-
-<small>1–18 本数据参考 [部落冲突 Wiki 宝库数据](https://clashofclans.fandom.com/wiki/Treasury)及各部落等级加成；19 本宝库容量暂列为待更新。<a href="https://sc-clashofclans.zendesk.com/hc/en-us/articles/49529078545691-Clan-Games-Rewards">官方说明</a>。</small>
 
 <SwitchTabs contentClass="cp-upgrade-clan-level">
     <SwitchTab tabId="cp-upgrade-clan-0" :activeTab="true">无部落或 1 级部落</SwitchTab>

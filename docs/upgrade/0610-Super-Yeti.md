@@ -57,7 +57,6 @@ dataVersionUpdatedOn: 2026-11-17
     <UnitProperty pKey="捐赠费用" pValue="18,18,54000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-
 <SmallTitle>升级数据</SmallTitle>
 
 <small>超级兵等级暂沿用与普通兵种相同的编号；与官方公告中的编号对应关系待更新。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/">官方公告</a></small>
@@ -138,8 +137,6 @@ dataVersionUpdatedOn: 2026-11-17
 |      8      |    92   |         368         |  590  |     18    |
 |      9      |    94   |         376         |  600  |     19    |
 </UnitTable>
-
-<small>雷电小雪怪数据来源：<a href="https://clashofclans.fandom.com/wiki/Super_Yeti/Electromite" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small>
 
 \* 1 - 2 级雷电小雪怪只在 奖章活动 中出现，不能通过常规方式得到。
 </SwitchTabGroup>

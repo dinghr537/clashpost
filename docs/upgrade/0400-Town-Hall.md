@@ -88,8 +88,6 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>升级数据</SmallTitle>
 
-<small>19 级大本营的生命值、升级费用和时间据[Clash of Clans Wiki](https://clashofclans.fandom.com/wiki/Town_Hall?oldid=626453)整理，并与[ClashKing 游戏数据](https://github.com/ClashKingInc/ClashKingAssets/blob/fa40345986d5c862480e6fa34aa5100ab8eee345/assets/static_data.json)核对。</small>
-
 <script setup>
 const tableExtraInfo1 = [
     {
@@ -187,8 +185,6 @@ const tableExtraInfo2 = [
 | 18 | 5000000 | 50000 |
 | 19 | 5000000 | 50000 |
 </UnitTable>
-
-<small>各级大本营自身储量参考 [部落冲突 Wiki](https://clashofclans.fandom.com/wiki/Town_Hall)（2026-11-16 核对）。</small>
 
 <SmallTitle>大本营升级提速情况一览</SmallTitle>
 
