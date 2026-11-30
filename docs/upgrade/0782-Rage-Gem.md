@@ -21,7 +21,7 @@ dataVersionUpdatedOn: 2026-11-16
 4. 狂暴宝石的效果不能与 [狂暴法术](/upgrade/0102-Rage-Spell) 叠加。如果在光环内使用狂暴法术，则狂暴法术的效果会覆盖狂暴宝石的效果。
 5. 与狂暴法术一样，狂暴宝石的效果对英雄减半，对攻城机器无效。
 6. 与狂暴法术不同的是，狂暴宝石的光环不能提高部队的移动速度和攻击速度。
-7. 狂暴宝石的光环最多影响合计 260 人口的部队。<small>（来源：<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">Supercell 19 本更新公告</a>）</small>
+7. 狂暴宝石的光环最多影响合计 260 人口的部队；超过上限时，优先作用于单个占用人口最高的单位。<small>（来源：<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">Supercell 19 本更新公告</a>）</small>
 
 <SmallTitle>属性</SmallTitle>
 

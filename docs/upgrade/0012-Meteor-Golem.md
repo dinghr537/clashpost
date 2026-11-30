@@ -129,13 +129,13 @@ const tableExtraInfo = [
 
 | 等级 | 每秒伤害 | 每次伤害 | 生命值 |
 | ---- |   ---   |   ---   |  ----  |
-| 1 | 190 | 285 | 7650<span class="cp-outdated"></span> |
-| 2 | 210 | 315 | 8450<span class="cp-outdated"></span> |
-| 3 | 230 | 345 | 9250<span class="cp-outdated"></span> |
-| 4 | 待更新 | 待更新 | 20000 |
+| 1 | 190 | 285 | 7650 |
+| 2 | 210 | 315 | 8450 |
+| 3 | 230 | 345 | 9250 |
+| 4 | 250 | 375 | 10000 |
 </UnitTable>
 
-<small>1–3 级伤害参考 [小陨石戈仑维基](https://clashofclans.fandom.com/wiki/Meteor_Golem/Meteormite)；4 级生命值按母体满血 20000 分裂时各为一半计算，母体受损时会更低，4 级伤害尚待更新。</small>
+<small>小陨石戈仑的实际生命值为母体分裂时剩余生命值的一半，上表为母体满血分裂时的上限。</small>
 </SwitchTabGroup>
 
 <SmallTitle>更新历史</SmallTitle>

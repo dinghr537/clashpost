@@ -124,6 +124,7 @@
       "headers": [
         "Level",
         "Bats generated",
+        "Bat Level",
         "Research Cost",
         "Research Time",
         "Laboratory Level Required"
@@ -139,6 +140,11 @@
             "status": "known",
             "value": 7,
             "raw": "7"
+          },
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
           },
           {
             "status": "not_applicable",
@@ -166,6 +172,11 @@
             "status": "known",
             "value": 9,
             "raw": "9"
+          },
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
           },
           {
             "status": "known",
@@ -198,6 +209,11 @@
           },
           {
             "status": "known",
+            "value": 1,
+            "raw": "1"
+          },
+          {
+            "status": "known",
             "value": 25500,
             "raw": "25,500"
           },
@@ -224,6 +240,11 @@
             "status": "known",
             "value": 16,
             "raw": "16"
+          },
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
           },
           {
             "status": "known",
@@ -256,6 +277,11 @@
           },
           {
             "status": "known",
+            "value": 1,
+            "raw": "1"
+          },
+          {
+            "status": "known",
             "value": 47500,
             "raw": "47,500"
           },
@@ -280,8 +306,13 @@
           },
           {
             "status": "known",
-            "value": 22,
-            "raw": "22"
+            "value": 23,
+            "raw": "23"
+          },
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
           },
           {
             "status": "known",
@@ -309,8 +340,13 @@
           },
           {
             "status": "known",
-            "value": 23,
-            "raw": "23"
+            "value": 25,
+            "raw": "25"
+          },
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
           },
           {
             "status": "known",
@@ -340,8 +376,13 @@
           },
           {
             "status": "known",
-            "value": 25,
-            "raw": "25"
+            "value": 27,
+            "raw": "27"
+          },
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
           },
           {
             "status": "known",
@@ -373,6 +414,11 @@
             "status": "known",
             "value": 29,
             "raw": "29"
+          },
+          {
+            "status": "known",
+            "value": 2,
+            "raw": "2"
           },
           {
             "status": "known",

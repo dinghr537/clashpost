@@ -630,9 +630,7 @@
           {
             "status": "known",
             "value": 7650,
-            "raw": "7650",
-            "verification": "outdated",
-            "verificationReason": "19 本更新后可能已调整；Wiki 尚未更新，暂列更新前数值"
+            "raw": "7650"
           }
         ],
         [
@@ -654,9 +652,7 @@
           {
             "status": "known",
             "value": 8450,
-            "raw": "8450",
-            "verification": "outdated",
-            "verificationReason": "19 本更新后可能已调整；Wiki 尚未更新，暂列更新前数值"
+            "raw": "8450"
           }
         ],
         [
@@ -678,9 +674,7 @@
           {
             "status": "known",
             "value": 9250,
-            "raw": "9250",
-            "verification": "outdated",
-            "verificationReason": "19 本更新后可能已调整；Wiki 尚未更新，暂列更新前数值"
+            "raw": "9250"
           }
         ],
         [
@@ -690,19 +684,19 @@
             "raw": "4"
           },
           {
-            "status": "unknown",
-            "value": null,
-            "raw": "?"
-          },
-          {
-            "status": "unknown",
-            "value": null,
-            "raw": "?"
+            "status": "known",
+            "value": 250,
+            "raw": "250"
           },
           {
             "status": "known",
-            "value": 20000,
-            "raw": "20,000"
+            "value": 375,
+            "raw": "375"
+          },
+          {
+            "status": "known",
+            "value": 10000,
+            "raw": "10,000"
           }
         ]
       ],

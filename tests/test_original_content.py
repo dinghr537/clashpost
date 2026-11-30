@@ -78,6 +78,9 @@ class OriginalContentTests(unittest.TestCase):
                     if path.stem == '07c6-Frost-Flake' and index == 0:
                         # The 19 update added a hero damage bonus to this equipment.
                         expected.append('英雄<br>秒伤增加')
+                    if path.stem == '0184-Bat-Spell' and index == 0:
+                        # The 19 update introduced level 2 Bats spawned by the level 9 Bat Spell.
+                        expected.insert(2, '召唤的<br>蝙蝠等级')
                     self.assertEqual(after[index]['headers'], expected)
                     expected_rows = table['rows']
                     if path.stem in REVIEWED_REMOVED_SUPERCHARGES:

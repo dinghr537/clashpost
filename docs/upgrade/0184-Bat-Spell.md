@@ -26,7 +26,7 @@ dataVersionUpdatedOn: 2026-11-17
 <SmallTitle>重要说明</SmallTitle>
 
 1. 蝙蝠的第一次出手在到达防御建筑之后的 1.5 秒，而 [法师塔](/upgrade/0305-Wizard-Tower) 的攻速为 1.3 秒/次，故蝙蝠怕法师塔。
-2. 蝙蝠对 [大本营](/upgrade/0400-Town-Hall) 和资源罐的伤害为对其他建筑的 15%.
+2. 蝙蝠对 [大本营](/upgrade/0400-Town-Hall) 和资源建筑的伤害为对其他建筑的 40%。
 3. 蝙蝠无法触发城堡内的援兵。
 4. 虽然蝙蝠本身无法触发陷阱，但是被其他空军触发的陷阱还是有可能攻击蝙蝠。
 
@@ -56,9 +56,9 @@ dataVersionUpdatedOn: 2026-11-17
     <UnitProperty pKey="攻击速度" pValue="2 秒/次" />
     <UnitProperty pKey="首次进攻时机" pValue="到达目标后 1.5 秒" />
     <UnitProperty pKey="攻击距离" pValue="0.3 格" />
-    <UnitProperty pKey="每秒伤害" pValue="30" />
-    <UnitProperty pKey="每次伤害" pValue="60" />
-    <UnitProperty pKey="生命值" pValue="20" />
+    <UnitProperty pKey="每秒伤害" pValue="30 (1级) / 35 (2级)" />
+    <UnitProperty pKey="每次伤害" pValue="60 (1级) / 70 (2级)" />
+    <UnitProperty pKey="生命值" pValue="20 (1级) / 50 (2级)" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
@@ -66,13 +66,13 @@ dataVersionUpdatedOn: 2026-11-17
 <script setup>
 const tableExtraInfo = [
     {
-        "column": 2,
+        "column": 3,
         "type": "cost",
         "gpClass": "research",
         "icon": "Dark_Elixir"
     },
     {
-        "column": 3,
+        "column": 4,
         "type": "time",
         "gpClass": "research"
     }
@@ -81,17 +81,27 @@ const tableExtraInfo = [
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |召唤的<br>蝙蝠数量| 升级花费 | 升级时间 |所需<br>实验室等级|所需<br>大本等级|
-| ---- |        ----     |   ----  |  ----   |       ----      |      ----     |
-| 1 | 7 | \ | \ | 1 | 10 |
-| 2 | 9 | 13000 | 0,18,0,0 | 8 | 10 |
-| 3 | 11 | 25500 | 1,12,0,0 | 8 | 10 |
-| 4 | 16 | 35000 | 2,6,0,0 | 9 | 11 |
-| 5 | 21 | 47500 | 4,0,0,0 | 10 | 12 |
-| 6 | 22 | 140000 | 7,0,0,0 | 13 | 15 |
-| 7 | 23 | 190000 | 7,6,0,0 | 15 | 17 |
-| 8 | 25 | 245000 | 9,6,0,0 | 16 | 18 |
-| 9 | 29 | 415000 | 13,0,0,0 | 17 | 19 |
+| 等级 |召唤的<br>蝙蝠数量|召唤的<br>蝙蝠等级| 升级花费 | 升级时间 |所需<br>实验室等级|所需<br>大本等级|
+| ---- |        ----     |        ----     |   ----  |  ----   |       ----      |      ----     |
+| 1 | 7 | 1 | \ | \ | 1 | 10 |
+| 2 | 9 | 1 | 13000 | 0,18,0,0 | 8 | 10 |
+| 3 | 11 | 1 | 25500 | 1,12,0,0 | 8 | 10 |
+| 4 | 16 | 1 | 35000 | 2,6,0,0 | 9 | 11 |
+| 5 | 21 | 1 | 47500 | 4,0,0,0 | 10 | 12 |
+| 6 | 23 | 1 | 140000 | 7,0,0,0 | 13 | 15 |
+| 7 | 25 | 1 | 190000 | 7,6,0,0 | 15 | 17 |
+| 8 | 27 | 1 | 245000 | 9,6,0,0 | 16 | 18 |
+| 9 | 29 | 2 | 415000 | 13,0,0,0 | 17 | 19 |
+</UnitTable>
+
+<SmallTitle>蝙蝠的升级数据</SmallTitle>
+
+<UnitTable>
+
+| 等级 | 每秒伤害 | 每次伤害 | 对资源建筑伤害<br>(每秒 / 每次) | 生命值 |
+| ---- |   ----  |   ----  |              ----             |  ----  |
+| 1 | 30 | 60 | 12 / 24 | 20 |
+| 2 | 35 | 70 | 14 / 28 | 50 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>

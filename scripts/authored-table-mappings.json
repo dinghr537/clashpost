@@ -93,6 +93,7 @@
         "headers": [
           "等级",
           "召唤的<br>蝙蝠数量",
+          "召唤的<br>蝙蝠等级",
           "升级花费",
           "升级时间",
           "所需<br>实验室等级",
@@ -102,22 +103,36 @@
         "sourceHeaders": [
           "Level",
           "Bats generated",
+          "Bat Level",
           "Research Cost",
           "Research Time",
           "Laboratory Level Required"
         ],
         "columns": {
           "0": 0,
+          "1": 1,
           "2": 2,
           "3": 3,
           "4": 4,
-          "1": 1,
-          "5": {
+          "5": 5,
+          "6": {
             "requirement": "Laboratory Level Required",
             "unit": "0483-Laboratory"
           }
         },
         "preserveUnmatchedRows": true
+      },
+      {
+        "table": 1,
+        "headers": [
+          "等级",
+          "每秒伤害",
+          "每次伤害",
+          "对资源建筑伤害<br>(每秒 / 每次)",
+          "生命值"
+        ],
+        "keepOriginal": true,
+        "reason": "派生单位表（蝙蝠），独立记录于 Bat Spell/Bat 页面"
       }
     ],
     "0610-Super-Yeti": [
