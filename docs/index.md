@@ -84,6 +84,7 @@ onBeforeUnmount(() => clearInterval(intervalId));
 <div class="homepage-recommend-item">
 <SmallTitle>最新动态</SmallTitle>
 
+- 2026/12/04–12/05：[冰霜大雪怪](/upgrade/0e1f-Frost-Yeti)在兵种大狂欢活动中登场，受伤时会放出可以冰冻防御建筑的小冰怪。
 - 2026/11/16：19 本更新。新增 [19 级大本营](/upgrade/0400-Town-Hall)、[小队训练营](/upgrade/048b-Squad-Barracks)和 12 种小队、[尖刺塔](/upgrade/031a-Spiky-Tower)、[烟花炮手塔](/upgrade/031b-Firecracker-Tower)、[英勇法术](/upgrade/010a-Heroic-Spell)、[守卫神殿](/upgrade/0843-Guardian-Shrine)；兵种、法术、英雄、战宠、防御和资源建筑新增等级，大量旧等级降价、缩短时间。
 - 同次更新：出了新等级的建筑移除超级充能；[粉碎者](/upgrade/0841-Smasher)新增 6–10 级，其余守卫 2–5 级降价；[冰霜晶片](/upgrade/07c6-Frost-Flake)新增对[飞盾战神](/upgrade/0203-Royal-Champion)的伤害加成。
 - 2026/10/20：[烈焰之心](/upgrade/07e0-Fire-Heart)和[废墟骑士](/upgrade/0013-Ruin-Witch)削弱；[冰封箭矢](/upgrade/0744-Frozen-Arrow)增强，[传送吊坠](/upgrade/0726-Portal-Pendant)新增生命值加成。
@@ -102,7 +103,7 @@ onBeforeUnmount(() => clearInterval(intervalId));
 
 - 倒计时依赖设备时间，按国际服常规日程计算；特殊活动调整以游戏内时间为准。
 - 排位周赛每周一北京时间 13:00 结算，不含传奇 I 的四周赛季。[规则来源](https://support.supercell.com/clash-of-clans/en/articles/ranked-leagues-4.html)。
-- 最新动态手动维护，目前整理至 2026/11/16；点击单位名称可查看详细变化与来源。
+- 最新动态手动维护，最近收录于 2026/12/05。点击单位名称可查看详细变化与来源。
 
 </div>
 

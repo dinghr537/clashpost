@@ -8,6 +8,14 @@ from sync_wiki_data import VillageFilter, SourceTables, headers_and_rows, source
 
 
 class WikiSyncTests(unittest.TestCase):
+    def test_parent_refresh_keeps_separately_pinned_summon_tables(self):
+        parent = {'sourceTableIndex': 2}
+        child_url = 'https://clashofclans.fandom.com/wiki/Frost_Yeti/Frostmite?oldid=626990'
+        summon = [{'sourceTableIndex': i, 'sourceRevisionUrl': child_url} for i in (-1, -2)]
+        incoming = [parent]
+        preserve_balance_update({'tables': [parent, *summon]}, incoming, '2026-12-05')
+        self.assertEqual(incoming, [parent, *summon])
+
     def test_pending_value_cannot_be_silently_reintroduced(self):
         from copy import deepcopy
         table = {'sourceTableIndex': 3, 'headers': ['Level', 'Cost'],

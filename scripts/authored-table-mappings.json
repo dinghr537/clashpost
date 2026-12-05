@@ -14106,6 +14106,64 @@
         },
         "preserveUnmatchedRows": true
       }
+    ],
+    "0e1f-Frost-Yeti": [
+      {
+        "table": 0,
+        "headers": [
+          "等级",
+          "每秒伤害",
+          "每次伤害",
+          "生命值",
+          "小冰怪数量",
+          "所需大本等级"
+        ],
+        "sourceTableIndex": 2,
+        "sourceHeaders": [
+          "Level",
+          "Damage per Second",
+          "Damage per Attack",
+          "Hitpoints",
+          "Frostmites spawned",
+          "Town Hall Level Required"
+        ],
+        "columns": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5
+        }
+      },
+      {
+        "table": 1,
+        "headers": [
+          "等级",
+          "每次伤害",
+          "对防御建筑伤害",
+          "对资源建筑伤害",
+          "生命值",
+          "冰冻时间"
+        ],
+        "sourceTableIndex": -2,
+        "sourceHeaders": [
+          "Level",
+          "Damage",
+          "Damage vs. Defenses",
+          "Damage vs. Resource Buildings",
+          "Hitpoints",
+          "Freeze Time"
+        ],
+        "columns": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5
+        }
+      }
     ]
   }
 }

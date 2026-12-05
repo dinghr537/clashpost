@@ -390,6 +390,9 @@ def preserve_balance_update(reviewed, tables, date):
     """Require manual review before a source snapshot can undo a newer correction."""
     update = reviewed.get('sync', {}).get('balanceUpdate') if reviewed else None
     if not update:
+        # A parent snapshot does not contain tables pinned to a separate Wiki page.
+        tables.extend(t for t in (reviewed or {}).get('tables', [])
+                      if t['sourceTableIndex'] < 0 and t.get('sourceRevisionUrl'))
         return
     if date < update['appliedOn']:
         raise ValueError('来源日期早于已核对的平衡更新，不能回退当前数值')
@@ -621,7 +624,7 @@ def main():
     preserved = []
     for item in inventory['units']:
         old_path = ROOT / 'docs/upgrade' / (item['unitId'] + '.md')
-        if old_path.exists() and re.search(r'^module: upgrade-temp$', old_path.read_text(encoding='utf-8-sig'), re.M) and item['unitId'][:4] not in ('0e03', '0e06', '0e07', '0e0b', '0e0c', '0e12', '0e13', '0e16', '0e17', '0e18', '0e81', '0e1c', '0e1d', '0e1e', '0906', '0907', '0908', '0909', '090a', '090b'):
+        if old_path.exists() and re.search(r'^module: upgrade-temp$', old_path.read_text(encoding='utf-8-sig'), re.M) and item['unitId'][:4] not in ('0e03', '0e06', '0e07', '0e0b', '0e0c', '0e12', '0e13', '0e16', '0e17', '0e18', '0e81', '0e1c', '0e1d', '0e1e', '0e1f', '0906', '0907', '0908', '0909', '090a', '090b'):
             preserved.append({'unitId': item['unitId'], 'reason': 'Historical temporary unit; source modes require separate review'})
             continue
         try:

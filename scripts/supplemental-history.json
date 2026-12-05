@@ -474,5 +474,14 @@
     "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/news/balance-changes-incoming-october-2026/",
     "sourcePublishedOn": "2026-10-17",
     "type": "announcement"
+  },
+  {
+    "unitId": "0e1f-Frost-Yeti",
+    "date": "2026-12-04",
+    "dateEnd": "2026-12-05",
+    "description": "冰霜大雪怪在冬日猎场的兵种大狂欢活动中限时开放。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/zh-hans/blog/news/%E5%86%AC%E6%97%A5-%E7%8C%8E%E5%9C%BA-%E5%BC%80%E5%90%AF/",
+    "sourcePublishedOn": "2026-12-01",
+    "type": "availability"
   }
 ]
