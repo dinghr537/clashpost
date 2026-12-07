@@ -32,6 +32,7 @@ dataVersionUpdatedOn: 2026-11-17
         <UnitImg imgTitle="1 级" imgSrc="Meteor_Golem1.png" />
         <UnitImg imgTitle="2 级" imgSrc="Meteor_Golem2.png" />
         <UnitImg imgTitle="3 级" imgSrc="Meteor_Golem3.png" />
+        <UnitImg imgTitle="4 级" imgSrc="Meteor_Golem4.png" />
     </UnitImgGroup>
 </Panel>
 

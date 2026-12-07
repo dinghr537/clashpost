@@ -735,6 +735,13 @@
       "logicalPath": "/upgrade/home_tech/0012/Meteor_Golem3.png"
     },
     {
+      "name": "Meteor_Golem4.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/6/66/Meteor_Golem4.png/revision/latest?cb=20261118232627&format=original",
+      "logicalPath": "/upgrade/home_tech/0012/Meteor_Golem4.png",
+      "alt": "4 级陨石戈仑",
+      "localPath": "/images/wiki/0012-Meteor-Golem/66175c724d-Meteor_Golem4.png"
+    },
+    {
       "name": "Meteormite_info.png",
       "url": "https://static.clashpost.com/upgrade/home_tech/0012/Meteormite_info.png",
       "alt": "陨石戈仑",
