@@ -515,6 +515,9 @@ def make_record(item, date):
             if image.get('localPath'):
                 seen.add(image['localPath'])
             old_levels.extend(int(value) for value in re.findall(r'\d+', image['alt']))
+    # Logical paths are shared by original artwork and locally archived Wiki images.
+    saved_wiki_images = {image['localPath']: image for image in (reviewed or {}).get('images', [])
+                         if image.get('localPath') and is_unit_image(image, item['unitId'])}
     for tag in re.findall(r'<(?:UnitInfo|UnitImg)\b[^>]*>', old):
         name_match = re.search(r'imgSrc="([^"]+)"', tag)
         if not name_match:
@@ -530,6 +533,9 @@ def make_record(item, date):
         local = original.get(logical) or original.get(re.sub(r'\.(png|jpe?g)$', '.webp', logical, flags=re.I))
         if local and local not in seen:
             seen.add(local)
+            if local in saved_wiki_images:
+                images.append(saved_wiki_images[local])
+                continue
             images.append({'name': name, 'url': 'https://static.clashpost.com' + logical,
                            'alt': label, 'localPath': local, 'logicalPath': logical})
     old_max = max(old_levels, default=0)

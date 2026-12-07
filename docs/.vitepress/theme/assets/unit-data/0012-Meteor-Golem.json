@@ -761,6 +761,13 @@
       "alt": "3 级",
       "localPath": "/images/original/upgrade/home_tech/0012/Meteormite3.webp",
       "logicalPath": "/upgrade/home_tech/0012/Meteormite3.png"
+    },
+    {
+      "name": "Meteormite4.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/c/c1/Meteormite4.png/revision/latest?cb=20261205181636&format=original",
+      "logicalPath": "/upgrade/home_tech/0012/Meteormite4.png",
+      "alt": "4 级小陨石戈仑",
+      "localPath": "/images/wiki/0012-Meteor-Golem/d11c94d086-Meteormite4.png"
     }
   ],
   "history": [
