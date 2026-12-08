@@ -300,7 +300,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="暗黑法术工厂" imgSrc="0485/Dark_Spell_Factory8.png" link="0485-Dark-Spell-Factory" />
         <ListItem name="攻城机器工坊" imgSrc="0486/Workshop9.png" link="0486-Workshop" />
         <ListItem name="战宠小屋" imgSrc="0487/Pet_House12.png" link="0487-Pet-House" />
-        <ListItem name="铁匠铺" imgSrc="0488/Blacksmith10.png" link="0488-Blacksmith" />
+        <ListItem name="铁匠铺" imgSrc="/images/wiki/0488-Blacksmith/036024be12-Blacksmith11.png" link="0488-Blacksmith" />
         <ListItem name="英雄殿堂" imgSrc="0489/Hero_Hall13.png" link="0489-Hero-Hall" />
         <ListItem name="精制台" imgSrc="048a/Crafting_Station_thumb.png" link="048a-Crafting-Station" />
     </ListItems>

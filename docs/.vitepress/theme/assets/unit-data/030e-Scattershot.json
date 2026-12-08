@@ -8,9 +8,9 @@
     "status": "synced",
     "source": "Clash of Clans Wiki",
     "sourceUrl": "https://clashofclans.fandom.com/wiki/Scattershot",
-    "revision": 624490,
-    "revisionUrl": "https://clashofclans.fandom.com/wiki/Scattershot?oldid=624490",
-    "syncedOn": "2026-10-13",
+    "revision": 627042,
+    "revisionUrl": "https://clashofclans.fandom.com/wiki/Scattershot?oldid=627042",
+    "syncedOn": "2026-12-08",
     "scope": "Source statistics tables and available 2026 history; base values",
     "th19Update": {
       "checkedOn": "2026-11-16",
@@ -36,7 +36,8 @@
         "6",
         "7",
         "8",
-        "9"
+        "9",
+        "10"
       ],
       "rows": [
         [
@@ -89,6 +90,11 @@
             "status": "known",
             "value": 0,
             "raw": "0"
+          },
+          {
+            "status": "known",
+            "value": 0,
+            "raw": "0"
           }
         ],
         [
@@ -96,11 +102,6 @@
             "status": "unknown",
             "value": null,
             "raw": ""
-          },
-          {
-            "status": "known",
-            "value": 10,
-            "raw": "10"
           },
           {
             "status": "known",
@@ -141,6 +142,16 @@
             "status": "known",
             "value": 18,
             "raw": "18"
+          },
+          {
+            "status": "known",
+            "value": 19,
+            "raw": "19"
+          },
+          {
+            "status": "known",
+            "value": 19,
+            "raw": "19"
           }
         ],
         [
@@ -161,11 +172,6 @@
           },
           {
             "status": "known",
-            "value": 0,
-            "raw": "0"
-          },
-          {
-            "status": "known",
             "value": 2,
             "raw": "2"
           },
@@ -193,6 +199,16 @@
             "status": "known",
             "value": 2,
             "raw": "2"
+          },
+          {
+            "status": "known",
+            "value": "2/0",
+            "raw": "2/0"
+          },
+          {
+            "status": "known",
+            "value": "2/0",
+            "raw": "2/0"
           }
         ]
       ],
@@ -506,7 +522,7 @@
           {
             "status": "known",
             "value": 15500000,
-            "raw": "15500000"
+            "raw": "15,500,000"
           },
           {
             "status": "known",
@@ -555,7 +571,7 @@
           {
             "status": "known",
             "value": 19500000,
-            "raw": "19500000"
+            "raw": "19,500,000"
           },
           {
             "status": "known",
@@ -591,6 +607,48 @@
           "noGoldPass": false
         }
       ]
+    },
+    {
+      "sourceTableIndex": 6,
+      "section": "Statistics",
+      "title": "Supercharges",
+      "headers": [
+        "Range",
+        "Attack Speed",
+        "Damage Type",
+        "Unit Type Targeted",
+        "Number of Rounds"
+      ],
+      "rows": [
+        [
+          {
+            "status": "known",
+            "value": "3-10",
+            "raw": "3-10"
+          },
+          {
+            "status": "known",
+            "value": "3.2s",
+            "raw": "3.2s"
+          },
+          {
+            "status": "known",
+            "value": "Area Splash",
+            "raw": "Area Splash"
+          },
+          {
+            "status": "known",
+            "value": "Ground & Air",
+            "raw": "Ground & Air"
+          },
+          {
+            "status": "known",
+            "value": 90,
+            "raw": "90"
+          }
+        ]
+      ],
+      "extraInfo": []
     }
   ],
   "images": [
@@ -714,11 +772,21 @@
     {
       "date": "2026-06-16",
       "description": "Added 2 Supercharge levels for the Scattershot. Icon Supercharge ⚡"
+    },
+    {
+      "date": "2026-11-16",
+      "description": "Reduced upgrade time at level 7 from 15d to 10d 12h. Time Reduced upgrade costs at levels 6 and 7: Level 6: 16,500,000 -> 15,500,000 Gold Level 7: 26,500,000 -> 19,500,000 Gold"
+    },
+    {
+      "date": "2026-12-08",
+      "description": "Removed all Supercharges from the Scattershot permanently. DischargedSupercharge ⚡"
     }
   ],
   "facts": [
     "It takes 4 minutes and 33 seconds for one Scattershot to unload all of its ammunition.",
     "There are two separate falloff hitboxes: one that affects units within 1 tile of the initial target; and another hitbox that affects units 1 to 5 tiles away."
   ],
-  "notices": []
+  "notices": [
+    "来源已停用该单位的蓄能；升级表以当前普通等级为准。"
+  ]
 }

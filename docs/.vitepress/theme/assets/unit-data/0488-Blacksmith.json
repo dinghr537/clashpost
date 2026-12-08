@@ -8,9 +8,9 @@
     "status": "synced",
     "source": "Clash of Clans Wiki",
     "sourceUrl": "https://clashofclans.fandom.com/wiki/Blacksmith",
-    "revision": 624544,
-    "revisionUrl": "https://clashofclans.fandom.com/wiki/Blacksmith?oldid=624544",
-    "syncedOn": "2026-10-13",
+    "revision": 627045,
+    "revisionUrl": "https://clashofclans.fandom.com/wiki/Blacksmith?oldid=627045",
+    "syncedOn": "2026-12-08",
     "scope": "Source statistics tables and available 2026 history; base values",
     "th19Update": {
       "checkedOn": "2026-11-16",
@@ -35,7 +35,8 @@
         "6",
         "7",
         "8",
-        "9"
+        "9",
+        "10"
       ],
       "rows": [
         [
@@ -88,6 +89,11 @@
             "status": "known",
             "value": 1,
             "raw": "1"
+          },
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
           }
         ],
         [
@@ -95,11 +101,6 @@
             "status": "unknown",
             "value": null,
             "raw": ""
-          },
-          {
-            "status": "known",
-            "value": 10,
-            "raw": "10"
           },
           {
             "status": "known",
@@ -140,6 +141,16 @@
             "status": "known",
             "value": 18,
             "raw": "18"
+          },
+          {
+            "status": "known",
+            "value": 19,
+            "raw": "19"
+          },
+          {
+            "status": "known",
+            "value": 19,
+            "raw": "19"
           }
         ],
         [
@@ -147,6 +158,11 @@
             "status": "unknown",
             "value": null,
             "raw": ""
+          },
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
           },
           {
             "status": "known",
@@ -228,6 +244,7 @@
         "Ore Capacity / Starry Ore",
         "Maximum Equipment Level / Common",
         "Maximum Equipment Level / Epic",
+        "Maximum Equipment Level / Legendary",
         "Build Cost",
         "Build Time",
         "Experience Gained",
@@ -274,6 +291,11 @@
             "status": "known",
             "value": 12,
             "raw": "12"
+          },
+          {
+            "status": "known",
+            "value": 15,
+            "raw": "15"
           },
           {
             "status": "known",
@@ -341,6 +363,11 @@
           },
           {
             "status": "known",
+            "value": 15,
+            "raw": "15"
+          },
+          {
+            "status": "known",
             "value": 1200000,
             "raw": "1,200,000"
           },
@@ -402,6 +429,11 @@
             "status": "known",
             "value": 15,
             "raw": "15"
+          },
+          {
+            "status": "known",
+            "value": 18,
+            "raw": "18"
           },
           {
             "status": "known",
@@ -469,6 +501,11 @@
           },
           {
             "status": "known",
+            "value": 18,
+            "raw": "18"
+          },
+          {
+            "status": "known",
             "value": 3000000,
             "raw": "3,000,000"
           },
@@ -530,6 +567,11 @@
             "status": "known",
             "value": 18,
             "raw": "18"
+          },
+          {
+            "status": "known",
+            "value": 21,
+            "raw": "21"
           },
           {
             "status": "known",
@@ -597,6 +639,11 @@
           },
           {
             "status": "known",
+            "value": 21,
+            "raw": "21"
+          },
+          {
+            "status": "known",
             "value": 6200000,
             "raw": "6,200,000"
           },
@@ -658,6 +705,11 @@
             "status": "known",
             "value": 21,
             "raw": "21"
+          },
+          {
+            "status": "known",
+            "value": 24,
+            "raw": "24"
           },
           {
             "status": "known",
@@ -725,6 +777,11 @@
           },
           {
             "status": "known",
+            "value": 27,
+            "raw": "27"
+          },
+          {
+            "status": "known",
             "value": 10000000,
             "raw": "10,000,000"
           },
@@ -786,6 +843,11 @@
             "status": "known",
             "value": 27,
             "raw": "27"
+          },
+          {
+            "status": "known",
+            "value": 30,
+            "raw": "30"
           },
           {
             "status": "known",
@@ -853,9 +915,13 @@
           },
           {
             "status": "known",
+            "value": 30,
+            "raw": "30"
+          },
+          {
+            "status": "known",
             "value": 17000000,
-            "raw": "17,000,000",
-            "source": "ClashKing"
+            "raw": "17,000,000"
           },
           {
             "status": "known",
@@ -874,18 +940,87 @@
             "value": 17,
             "raw": "17"
           }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 11,
+            "raw": "11"
+          },
+          {
+            "status": "not_applicable",
+            "value": null,
+            "raw": "N/A"
+          },
+          {
+            "status": "known",
+            "value": 1700,
+            "raw": "1,700"
+          },
+          {
+            "status": "known",
+            "value": 50000,
+            "raw": "50,000"
+          },
+          {
+            "status": "known",
+            "value": 5000,
+            "raw": "5,000"
+          },
+          {
+            "status": "known",
+            "value": 1000,
+            "raw": "1,000"
+          },
+          {
+            "status": "known",
+            "value": 18,
+            "raw": "18"
+          },
+          {
+            "status": "known",
+            "value": 27,
+            "raw": "27"
+          },
+          {
+            "status": "known",
+            "value": 33,
+            "raw": "33"
+          },
+          {
+            "status": "known",
+            "value": 31000000,
+            "raw": "31,000,000"
+          },
+          {
+            "status": "known",
+            "value": 1339200,
+            "raw": "15d 12h",
+            "unit": "seconds",
+            "displayInput": "15,12,0,0"
+          },
+          {
+            "status": "known",
+            "value": 1157,
+            "raw": "1,157"
+          },
+          {
+            "status": "known",
+            "value": 18,
+            "raw": "18"
+          }
         ]
       ],
       "extraInfo": [
         {
-          "column": 8,
+          "column": 9,
           "type": "cost",
           "icon": "Elixir",
           "gpClass": "building",
           "noGoldPass": false
         },
         {
-          "column": 9,
+          "column": 10,
           "type": "time",
           "gpClass": "building",
           "noGoldPass": false
@@ -895,11 +1030,11 @@
   ],
   "images": [
     {
-      "name": "Blacksmith9.png",
-      "url": "https://static.clashpost.com/upgrade/home_buildings/0488/Blacksmith9.png",
+      "name": "Blacksmith10.png",
+      "url": "https://static.clashpost.com/upgrade/home_buildings/0488/Blacksmith10.png",
       "alt": "铁匠铺",
-      "localPath": "/images/original/upgrade/home_buildings/0488/Blacksmith9.webp",
-      "logicalPath": "/upgrade/home_buildings/0488/Blacksmith9.png"
+      "localPath": "/images/th19/0488-Blacksmith/level_10.webp",
+      "logicalPath": "/upgrade/home_buildings/0488/Blacksmith10.png"
     },
     {
       "name": "Blacksmith1.png",
@@ -928,14 +1063,40 @@
       "alt": "7 - 8 级",
       "localPath": "/images/original/upgrade/home_buildings/0488/Blacksmith7.webp",
       "logicalPath": "/upgrade/home_buildings/0488/Blacksmith7.png"
+    },
+    {
+      "name": "Blacksmith9.png",
+      "url": "https://static.clashpost.com/upgrade/home_buildings/0488/Blacksmith9.png",
+      "alt": "9 级",
+      "localPath": "/images/original/upgrade/home_buildings/0488/Blacksmith9.webp",
+      "logicalPath": "/upgrade/home_buildings/0488/Blacksmith9.png"
+    },
+    {
+      "name": "Blacksmith11.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/d/d1/Blacksmith11.png/revision/latest?cb=20261208070933&format=original",
+      "alt": "11 级",
+      "localPath": "/images/wiki/0488-Blacksmith/036024be12-Blacksmith11.png",
+      "logicalPath": "/upgrade/home_buildings/0488/Blacksmith11.png"
     }
   ],
   "history": [
     {
       "date": "2026-04-27",
+      "description": "Added the level 10 Blacksmith."
+    },
+    {
+      "date": "2026-04-27",
       "description": "新增 10 级铁匠铺。",
       "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/",
       "sourcePublishedOn": "2026-04-27"
+    },
+    {
+      "date": "2026-11-16",
+      "description": "Allows it to be damaged by spells so it is no longer considered a storage."
+    },
+    {
+      "date": "2026-12-08",
+      "description": "Added the level 11 Blacksmith. Blacksmith11"
     }
   ],
   "facts": [

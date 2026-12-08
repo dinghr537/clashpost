@@ -7,7 +7,7 @@ description: "烟花炮手塔的属性、解锁条件和升级数据。"
 module: upgrade-home
 wiki: https://clashofclans.fandom.com/wiki/Firecracker_Tower
 canonical: /upgrade/031b-Firecracker-Tower
-dataVersionUpdatedOn: 2026-11-17
+dataVersionUpdatedOn: 2026-12-08
 ---
 
 <UnitInfo folder="" imgSrc="/images/th19/031b-Firecracker-Tower/level_2.webp" :imgAlt="$frontmatter.navTitle" />
@@ -30,7 +30,7 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>重要说明</SmallTitle>
 
-每座烟花炮手塔由一座 21 级箭塔和一座 7 级投石炮合并而成，19 本最多拥有两座。火箭可命中 10 格内的地面或空中目标。命中时先造成范围伤害，然后向目标后方散射火花。
+每座烟花炮手塔由一座 21 级箭塔和一座 7 级投石炮合并而成，19 本最多拥有两座。火箭可命中 10 格内的地面或空中目标。命中时先造成范围伤害，然后向目标后方散射火花。自 12 月 8 日维护起，1 格范围内的目标不会再同时受到攻击和法术溅射的重叠伤害。
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -38,12 +38,22 @@ dataVersionUpdatedOn: 2026-11-17
 const tableExtraInfo = [{"column": 5, "type": "cost", "gpClass": "building", "icon": "Gold"}, {"column": 6, "type": "time", "gpClass": "building"}];
 </script>
 
+官方已确认每秒伤害小幅提高。带星号的火箭和火花伤害范围暂列维护前的数值。
+
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
 | 等级 | 每秒伤害 | 火箭每次伤害 | 火花伤害范围 | 生命值 | 升级费用 | 升级时间 | 所需大本等级 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 270 | 365–483.84 | 190–365 | 6500 | 31000000 | 14,12,0,0 | 19 |
-| 2 | 280 | 385–501.76 | 200–385 | 6700 | 32000000 | 15,0,0,0 | 19 |
+| 1 | 待更新 | 365–483.84<span class="cp-outdated"></span> | 190–365<span class="cp-outdated"></span> | 6500 | 31000000 | 14,12,0,0 | 19 |
+| 2 | 待更新 | 385–501.76<span class="cp-outdated"></span> | 200–385<span class="cp-outdated"></span> | 6700 | 32000000 | 15,0,0,0 | 19 |
 </UnitTable>
+
+<SmallTitle>更新历史</SmallTitle>
+
+<Timeline>
+    <TimelineItem date="2026/12/08">
+        <TimelineRow>调整 1 格内的溅射判定，并小幅提高每秒伤害。 <a href="https://x.com/ClashofClans/status/2130195791004471352" target="_blank" rel="noopener noreferrer">官方维护公告</a></TimelineRow>
+    </TimelineItem>
+</Timeline>
 
 <p><small>数值核对：2026-11-18 · <a href="https://clashofclans.fandom.com/wiki/Firecracker_Tower?oldid=626491" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

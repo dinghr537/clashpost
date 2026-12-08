@@ -7,7 +7,7 @@ imgFolder: home_heroes/0842
 wiki: https://clashofclans.fandom.com/wiki/Logger
 canonical: /upgrade/0842-Logger
 dataSyncedOn: 2026-10-13
-dataVersionUpdatedOn: 2026-11-17
+dataVersionUpdatedOn: 2026-12-08
 ---
 
 <script setup>
@@ -46,7 +46,7 @@ const tableExtraInfo0 = [
     <UnitProperty pKey="巡逻半径" pValue="14格" />
     <UnitProperty pKey="触发半径" pValue="15格" />
     <UnitProperty pKey="伤害半径" pValue="未知" />
-    <UnitProperty pKey="击退范围" pValue="1.5格" />
+    <UnitProperty pKey="击退范围" pValue="1 格" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
@@ -65,6 +65,9 @@ const tableExtraInfo0 = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/12/08">
+        <TimelineRow>滚木守卫的击退距离从 1.5 格降至 1 格。 <a href="https://clashofclans.fandom.com/wiki/Logger?oldid=627043" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/07/14">
         <TimelineRow>滚木守卫击退距离1格→1.5格；命中后穿透距离：1至3级7格→5格，4至5级8格→6格。</TimelineRow>
     </TimelineItem>

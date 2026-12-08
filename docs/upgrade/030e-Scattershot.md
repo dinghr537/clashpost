@@ -7,8 +7,8 @@ module: upgrade-home
 imgFolder: home_buildings/030e
 wiki: https://clashofclans.fandom.com/wiki/Scattershot
 canonical: /upgrade/030e-Scattershot
-dataSyncedOn: 2026-10-13
-dataVersionUpdatedOn: 2026-11-17
+dataSyncedOn: 2026-12-08
+dataVersionUpdatedOn: 2026-12-08
 ---
 
 - *玩家所说的投石车指的是攻城烈焰车，而不是投石炮，攻城烈焰车的数据请参考： [攻城烈焰车](/upgrade/0245-Flame-Flinger)。*
@@ -71,6 +71,8 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>升级数据</SmallTitle>
 
+7 级为投石炮的最高等级。2026 年 12 月 8 日维护后，投石炮不再支持超级充能。
+
 <script setup>
 const tableExtraInfo = [
     {
@@ -108,6 +110,12 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/12/08">
+        <TimelineRow>投石炮永久移除超级充能，普通等级上限仍为 7 级。 <a href="https://clashofclans.fandom.com/wiki/Scattershot?oldid=627042" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>7 级升级时间从 15 天缩短至 10 天 12 小时；6 级和 7 级升级费用分别降至 1,550 万和 1,950 万金币。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/06/16">
         <TimelineRow>投石炮新增2个蓄能等级。</TimelineRow>
     </TimelineItem>
@@ -179,4 +187,4 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>
-<p><small>数值核对：2026-10-13 · <a href="https://clashofclans.fandom.com/wiki/Scattershot?oldid=624490" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。部分附加字段沿用原记录。</small></p>
+<p><small>数值核对：2026-12-08 · <a href="https://clashofclans.fandom.com/wiki/Scattershot?oldid=627042" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

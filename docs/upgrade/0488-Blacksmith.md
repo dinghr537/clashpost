@@ -7,11 +7,11 @@ module: upgrade-home
 imgFolder: home_buildings/0488
 wiki: https://clashofclans.fandom.com/wiki/Blacksmith
 canonical: /upgrade/0488-Blacksmith
-dataSyncedOn: 2026-10-13
-dataVersionUpdatedOn: 2026-11-17
+dataSyncedOn: 2026-12-08
+dataVersionUpdatedOn: 2026-12-08
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Blacksmith10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Blacksmith11.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -23,6 +23,7 @@ dataVersionUpdatedOn: 2026-11-17
         <UnitImg imgTitle="7 - 8 级" imgSrc="Blacksmith7.png" />
         <UnitImg imgTitle="9 级" imgSrc="Blacksmith9.png" />
         <UnitImg imgTitle="10 级" imgSrc="Blacksmith10.png" />
+        <UnitImg imgTitle="11 级" imgSrc="Blacksmith11.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -40,7 +41,7 @@ dataVersionUpdatedOn: 2026-11-17
 3. 英雄装备可以赋予英雄一定的技能，详情请前往对应的装备页面查看。
 4. 升级装备不需要时间，只需花费矿石。
 5. 升级装备不占用 [建筑工人](/upgrade/0500-Builders-Hut)，也不占用 [实验室](/upgrade/0483-Laboratory)。
-6. 铁匠铺免疫 [雷电法术](/upgrade/0100-Lightning-Spell) 伤害，理论上属于资源类建筑，但不被 [哥布林](/upgrade/0003-Goblin) 优先攻击。
+6. 铁匠铺会受到[雷电法术](/upgrade/0100-Lightning-Spell)等伤害法术的攻击，也不会被 [哥布林](/upgrade/0003-Goblin) 优先攻击。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -104,11 +105,39 @@ const tableExtraInfo = [
 | 8 | 1400 | 45000 | 4500 | 900 | 10000000 | 6,0,0,0 |  | 15 | <a href="/upgrade/07c3-Haste-Vial">急速药水瓶</a> |
 | 9 | 1500 | 50000 | 5000 | 1000 | 11000000 | 7,0,0,0 |  | 16 | [爆震器](/upgrade/07e2-Stun-Blaster) |
 | 10 | 1600 | 50000 | 5000 | 1000 | 17000000 | 10,0,0,0 |  | 17 | [雷电獠牙](/upgrade/07e4-Electro-Fangs) |
+| 11 | 1700 | 50000 | 5000 | 1000 | 31000000 | 15,12,0,0 |  | 18 | \ |
+</UnitTable>
+
+<SmallTitle>英雄装备等级上限</SmallTitle>
+
+18 本可将铁匠铺升到 11 级，把已获得的传奇装备从 30 级继续升到 33 级。首件传奇装备「暴雪战斧」通过铸造活动获取。[官方装备说明](https://supercell.com/en/games/clashofclans/zh-hans/blog/news/an-all-new-equipment-rarity-is-coming-to-clash-of-clans/)
+
+<UnitTable>
+
+| 铁匠铺等级 | 普通装备上限 | 史诗装备上限 | 传奇装备上限 |
+| --- | --- | --- | --- |
+| 1 | 9 | 12 | 15 |
+| 2 | 9 | 12 | 15 |
+| 3 | 12 | 15 | 18 |
+| 4 | 12 | 15 | 18 |
+| 5 | 15 | 18 | 21 |
+| 6 | 15 | 18 | 21 |
+| 7 | 18 | 21 | 24 |
+| 8 | 18 | 24 | 27 |
+| 9 | 18 | 27 | 30 |
+| 10 | 18 | 27 | 30 |
+| 11 | 18 | 27 | 33 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/12/08">
+        <TimelineRow>新增 11 级铁匠铺，18 本可升，传奇装备等级上限提高至 33 级。 <a href="https://clashofclans.fandom.com/wiki/Blacksmith?oldid=627045" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>铁匠铺可被伤害法术击中。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>新增 10 级铁匠铺。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
     </TimelineItem>
@@ -135,4 +164,4 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>
-<p><small>数值核对：2026-10-13 · <a href="https://clashofclans.fandom.com/wiki/Blacksmith?oldid=624544" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。部分附加字段沿用原记录。</small></p>
+<p><small>数值核对：2026-12-08 · <a href="https://clashofclans.fandom.com/wiki/Blacksmith?oldid=627045" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

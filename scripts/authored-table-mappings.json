@@ -9573,6 +9573,7 @@
           "Ore Capacity / Starry Ore",
           "Maximum Equipment Level / Common",
           "Maximum Equipment Level / Epic",
+          "Maximum Equipment Level / Legendary",
           "Build Cost",
           "Build Time",
           "Experience Gained",
@@ -9581,18 +9582,49 @@
         "columns": {
           "0": 0,
           "1": 2,
-          "5": 8,
-          "6": 9,
+          "5": 9,
+          "6": 10,
           "7": {
             "computed": "exp"
           },
-          "8": 11,
+          "8": 12,
           "9": 1,
           "2": 3,
           "3": 4,
           "4": 5
         },
         "preserveUnmatchedRows": true
+      },
+      {
+        "table": 1,
+        "headers": [
+          "铁匠铺等级",
+          "普通装备上限",
+          "史诗装备上限",
+          "传奇装备上限"
+        ],
+        "sourceTableIndex": 3,
+        "sourceHeaders": [
+          "Level",
+          "Equipment Unlocked",
+          "Hitpoints",
+          "Ore Capacity / Shiny Ore",
+          "Ore Capacity / Glowy Ore",
+          "Ore Capacity / Starry Ore",
+          "Maximum Equipment Level / Common",
+          "Maximum Equipment Level / Epic",
+          "Maximum Equipment Level / Legendary",
+          "Build Cost",
+          "Build Time",
+          "Experience Gained",
+          "Town Hall Level Required"
+        ],
+        "columns": {
+          "0": 0,
+          "1": 6,
+          "2": 7,
+          "3": 8
+        }
       }
     ],
     "0501-B.O.Bs-Hut": [],

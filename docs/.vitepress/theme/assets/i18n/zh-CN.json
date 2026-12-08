@@ -1132,7 +1132,8 @@
     "Damage vs. Defenses": "对防御建筑伤害",
     "Damage vs. Resource Buildings": "对资源建筑伤害",
     "Defenses (Damage x4)": "防御建筑（4 倍伤害）",
-    "Area Splash (0.8 Tile Radius; Ground Only)": "范围伤害（半径 0.8 格，仅地面）"
+    "Area Splash (0.8 Tile Radius; Ground Only)": "范围伤害（半径 0.8 格，仅地面）",
+    "Legendary": "传奇"
   },
   "facts": {
     "The Frost Yeti spawns Frostmites after taking 300 damages and subsequently every 150 damage thereafter. Frostomites act similarly to the Frostmite spawned by Frosty, but do Freeze Spell instead of slowdown effect per one building.": "冰霜大雪怪首次受到 300 点伤害时释放一只小冰怪，此后每受到 150 点伤害再释放一只。冰牙召唤的小冰怪会减速，冰霜大雪怪召唤的小冰怪会冰冻目标。",
@@ -1721,6 +1722,13 @@
     "Allowed 75 more Wall pieces to be upgraded to level 19 (for a total of 275).": "再开放 75 块城墙升至 19 级，总数达到 275 块。",
     "Added the level 14 Army Camp. Army Camp14 Reduced upgrade time at level 13 from 10d to 7d 12h. Time": "新增 14 级兵营；13 级升级时间由 10 天缩短为 7 天 12 小时。",
     "Added the level 9 Workshop with the introduction of the Sky Wagon. Workshop9": "新增 9 级攻城机器工坊，解锁空中战车。",
-    "Added troop percentage damage at all level: Level 1-2: 5% Damage Reduction Level 3-5: 10% Damage Reduction Level 6-8: 15% Damage Reduction Level 9-11: 17% Damage Reduction Level 12-14: 18% Damage Reduction Level 15-17: 19% Damage Reduction Level 18: 20% Damage Reduction": "地震金靴新增对地面部队的百分比伤害：1—2 级为 5%，3—5 级为 10%，6—8 级为 15%，9—11 级为 17%，12—14 级为 18%，15—17 级为 19%，18 级为 20%。维基对本条日期标有问号；二月官方公告确认本次更新新增了对地面部队的伤害。"
+    "Added troop percentage damage at all level: Level 1-2: 5% Damage Reduction Level 3-5: 10% Damage Reduction Level 6-8: 15% Damage Reduction Level 9-11: 17% Damage Reduction Level 12-14: 18% Damage Reduction Level 15-17: 19% Damage Reduction Level 18: 20% Damage Reduction": "地震金靴新增对地面部队的百分比伤害：1—2 级为 5%，3—5 级为 10%，6—8 级为 15%，9—11 级为 17%，12—14 级为 18%，15—17 级为 19%，18 级为 20%。维基对本条日期标有问号；二月官方公告确认本次更新新增了对地面部队的伤害。",
+    "Added the level 10 Blacksmith.": "新增 10 级铁匠铺。",
+    "Allows it to be damaged by spells so it is no longer considered a storage.": "铁匠铺可被伤害法术击中。",
+    "Added the level 11 Blacksmith. Blacksmith11": "新增 11 级铁匠铺，18 本可升，传奇装备等级上限提高至 33 级。",
+    "Reduced pushback range from 1.5 tiles to 1 tile Push Strength": "滚木守卫的击退距离从 1.5 格降至 1 格。",
+    "Increased pushback range from 1 tile to 1.5 tiles Push Strength Reduced post-hit tile range at all levels: Level 1-3: 7 tiles -> 5 tiles Pierce Range Level 4-5: 8 tiles -> 6 tiles Pierce Range": "滚木守卫击退距离1格→1.5格；命中后穿透距离：1至3级7格→5格，4至5级8格→6格。",
+    "Removed all Supercharges from the Scattershot permanently. DischargedSupercharge ⚡": "投石炮永久移除超级充能，普通等级上限仍为 7 级。",
+    "Reduced upgrade time at level 7 from 15d to 10d 12h. Time Reduced upgrade costs at levels 6 and 7: Level 6: 16,500,000 -> 15,500,000 Gold Level 7: 26,500,000 -> 19,500,000 Gold": "7 级升级时间从 15 天缩短至 10 天 12 小时；6 级和 7 级升级费用分别降至 1,550 万和 1,950 万金币。"
   }
 }
