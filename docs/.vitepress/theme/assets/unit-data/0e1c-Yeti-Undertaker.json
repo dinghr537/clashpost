@@ -761,6 +761,13 @@
       "localPath": "/images/wiki/0e1c-Yeti-Undertaker/8ae2560392-Yeti_Undertaker1.png",
       "logicalPath": "/upgrade/temp_troops/0e1c/Yeti_Undertaker1.png",
       "sourceAlt": "Yeti Undertaker1"
+    },
+    {
+      "name": "Skeletons_of_Darkness1.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/3/3b/Skeletons_of_Darkness1.png/revision/latest?cb=20260908232349",
+      "alt": "黑暗骷髅兵（1–18 级）",
+      "localPath": "/images/wiki/0e1c-Yeti-Undertaker/8255d36405-Skeletons_of_Darkness1.webp",
+      "logicalPath": "/upgrade/temp_troops/0e1c/Skeletons_of_Darkness1.png"
     }
   ],
   "history": [],

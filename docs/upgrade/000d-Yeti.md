@@ -29,7 +29,8 @@ dataVersionUpdatedOn: 2026-11-17
     <UnitImgGroup :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1 级" imgSrc="Yeti1.png" />
         <UnitImg imgTitle="2 级" imgSrc="Yeti2.png" />
-        <UnitImg imgTitle="3 - 4 级" imgSrc="Yeti3.png" />
+        <UnitImg imgTitle="3 级" imgSrc="Yeti3.png" />
+        <UnitImg imgTitle="4 级" imgSrc="Yeti4.png" />
         <UnitImg imgTitle="5 级" imgSrc="Yeti5.png" />
         <UnitImg imgTitle="6 级" imgSrc="Yeti6.png" />
         <UnitImg imgTitle="7 级" imgSrc="Yeti7.png" imgHd="Yeti7_hd.png" />
@@ -110,6 +111,7 @@ const tableExtraInfo = [
         <UnitImg imgTitle="6 级" imgSrc="Yetimite6.png" />
         <UnitImg imgTitle="7 级" imgSrc="Yetimite7.png" imgHd="Yetimite7_hd.png" />
         <UnitImg imgTitle="8 级" imgSrc="Yetimite8.png" />
+        <UnitImg imgTitle="9 级" imgSrc="Yetimite9.png" />
     </UnitImgGroup>
 </Panel>
 

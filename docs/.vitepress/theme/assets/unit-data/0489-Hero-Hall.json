@@ -1420,7 +1420,7 @@
     {
       "name": "Hero_Hall1.png",
       "url": "https://static.clashpost.com/upgrade/home_buildings/0489/Hero_Hall1.png",
-      "alt": "1 级",
+      "alt": "1 级（7 本起）",
       "localPath": "/images/original/upgrade/home_buildings/0489/Hero_Hall1.webp",
       "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall1.png"
     },
@@ -1500,6 +1500,104 @@
       "alt": "12 级",
       "localPath": "/images/original/upgrade/home_buildings/0489/Hero_Hall12.webp",
       "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall12.png"
+    },
+    {
+      "name": "Hero_Hall0.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/0/02/Hero_Hall0.png/revision/latest?cb=20260526163457",
+      "alt": "1 级（4–6 本）",
+      "localPath": "/images/wiki/0489-Hero-Hall/0f5b5f60a1-Hero_Hall0.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall0.png"
+    },
+    {
+      "name": "Hero_Hall0_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/4/40/Hero_Hall0_Active.png/revision/latest?cb=20260526163448",
+      "alt": "1 级（4–6 本）",
+      "localPath": "/images/wiki/0489-Hero-Hall/d6700e4427-Hero_Hall0_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall0_Active.png"
+    },
+    {
+      "name": "Hero_Hall1_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/7/7a/Hero_Hall1_Active.png/revision/latest?cb=20250708131907",
+      "alt": "1 级（7 本起）",
+      "localPath": "/images/wiki/0489-Hero-Hall/c1b3fde2cc-Hero_Hall1_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall1_Active.png"
+    },
+    {
+      "name": "Hero_Hall2_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/0/0e/Hero_Hall2_Active.png/revision/latest?cb=20250413230317",
+      "alt": "2 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/4013e7f776-Hero_Hall2_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall2_Active.png"
+    },
+    {
+      "name": "Hero_Hall3_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/5/57/Hero_Hall3_Active.png/revision/latest?cb=20250413230328",
+      "alt": "3 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/b975a088bf-Hero_Hall3_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall3_Active.png"
+    },
+    {
+      "name": "Hero_Hall4_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/a/ac/Hero_Hall4_Active.png/revision/latest?cb=20250413230337",
+      "alt": "4 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/1250898a84-Hero_Hall4_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall4_Active.png"
+    },
+    {
+      "name": "Hero_Hall5_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/0/05/Hero_Hall5_Active.png/revision/latest?cb=20250413230347",
+      "alt": "5 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/a1073a3498-Hero_Hall5_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall5_Active.png"
+    },
+    {
+      "name": "Hero_Hall6_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/2/2b/Hero_Hall6_Active.png/revision/latest?cb=20250413230356",
+      "alt": "6 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/b2e0107fca-Hero_Hall6_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall6_Active.png"
+    },
+    {
+      "name": "Hero_Hall7_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/9/91/Hero_Hall7_Active.png/revision/latest?cb=20250413230405",
+      "alt": "7 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/ae89abf8d1-Hero_Hall7_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall7_Active.png"
+    },
+    {
+      "name": "Hero_Hall8_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/6/60/Hero_Hall8_Active.png/revision/latest?cb=20250413230414",
+      "alt": "8 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/f9f6ad82c7-Hero_Hall8_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall8_Active.png"
+    },
+    {
+      "name": "Hero_Hall9_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/c/c8/Hero_Hall9_Active.png/revision/latest?cb=20250413230422",
+      "alt": "9 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/49a94b389d-Hero_Hall9_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall9_Active.png"
+    },
+    {
+      "name": "Hero_Hall10_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/9/92/Hero_Hall10_Active.png/revision/latest?cb=20250413230431",
+      "alt": "10 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/a0962f8a13-Hero_Hall10_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall10_Active.png"
+    },
+    {
+      "name": "Hero_Hall11_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/b/bd/Hero_Hall11_Active.png/revision/latest?cb=20250413230439",
+      "alt": "11 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/8cd26fbb7e-Hero_Hall11_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall11_Active.png"
+    },
+    {
+      "name": "Hero_Hall12_Active.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/8/85/Hero_Hall12_Active.png/revision/latest?cb=20260226135153",
+      "alt": "12 级",
+      "localPath": "/images/wiki/0489-Hero-Hall/4abea33389-Hero_Hall12_Active.webp",
+      "logicalPath": "/upgrade/home_buildings/0489/Hero_Hall12_Active.png"
     }
   ],
   "history": [

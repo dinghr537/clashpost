@@ -100,7 +100,7 @@ if (activeTabCookieValue === "temp-troops") {
         <ListItem name="大象骑士" imgSrc="/images/wiki/0e1e-Elephant-Rider/948c93088a-Elephant_Rider_info.png" link="0e1e-Elephant-Rider" />
         <ListItem name="送葬者大雪怪" imgSrc="/images/wiki/0e1c-Yeti-Undertaker/904013a536-Yeti_Undertaker_info.png" link="0e1c-Yeti-Undertaker" />
         <ListItem name="图腾投手" imgSrc="/images/wiki/0e1d-Totem-Thrower/80c7cabc25-Totem_Thrower_info.png" link="0e1d-Totem-Thrower" />
-        <ListItem name="冰霜大雪怪" imgSrc="/images/wiki/0e1f-Frost-Yeti/9ad9be6925-Frost_Yeti_info.png" link="0e1f-Frost-Yeti" />
+        <ListItem name="冰霜大雪怪" imgSrc="/images/wiki/0e1f-Frost-Yeti/75c6a4353b-Frost_Yeti_info.webp" link="0e1f-Frost-Yeti" />
     </ListItems>
     <div class="cp-upgrade-index-tip">
         <SmallTitle>注意</SmallTitle>

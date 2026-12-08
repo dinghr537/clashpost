@@ -16,6 +16,15 @@ const tableExtraInfo0 = [];
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Elephant_Rider1.png" :imgAlt="$frontmatter.navTitle" :isSmallImg="true" />
 
+<SmallTitle>分离后的外观</SmallTitle>
+
+<Panel>
+    <UnitImgGroup :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="大象（1–18 级）" imgSrc="Elephant1.png" />
+        <UnitImg imgTitle="骑手（1–18 级）" imgSrc="Rider1.png" />
+    </UnitImgGroup>
+</Panel>
+
 <SmallTitle>重要说明</SmallTitle>
 
 1. 临时单位的来源表格同步日期不表示活动开放日期；本期可用状态在页首另行说明。

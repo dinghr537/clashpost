@@ -109,6 +109,8 @@ npm run docs:build
 
 ## 本地运行与图片维护
 
+等级图的逐项来源、图注修正与分支处理记录见[等级图片核对清单（2026-12-08）](LEVEL_IMAGE_AUDIT_2026-12-08.md)。
+
 开发服务器默认只监听本机，固定使用 5174 端口；端口被占用时会报错。需要其他端口时可运行 `npm run docs:dev -- --port 5175`。
 
 首页、搜索和升级图片均从本地加载。原站图片文件位于 `docs/public/images/original`，映射位于 `docs/.vitepress/theme/assets/original-image-manifest.json`，来源记录在 `scripts/image-sources/original-sources.json`。

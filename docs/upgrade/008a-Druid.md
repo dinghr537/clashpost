@@ -113,6 +113,7 @@ const tableExtraInfo = [
         <UnitImg imgTitle="3 - 4 级" imgSrc="Bear3.png" />
         <UnitImg imgTitle="5 级" imgSrc="Bear5.png" imgHd="Bear5_hd.png" />
         <UnitImg imgTitle="6 级" imgSrc="Bear6.png" />
+        <UnitImg imgTitle="7 级" imgSrc="Bear7.png" />
     </UnitImgGroup>
 </Panel>
 

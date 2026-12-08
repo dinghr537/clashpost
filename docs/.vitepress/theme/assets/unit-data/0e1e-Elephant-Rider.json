@@ -590,6 +590,20 @@
       "localPath": "/images/wiki/0e1e-Elephant-Rider/49409e1dbe-Elephant_Rider1.png",
       "logicalPath": "/upgrade/temp_troops/0e1e/Elephant_Rider1.png",
       "sourceAlt": "Elephant Rider1"
+    },
+    {
+      "name": "Elephant1.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/6/6c/Elephant1.png/revision/latest?cb=20260801045302",
+      "alt": "大象（1–18 级）",
+      "localPath": "/images/wiki/0e1e-Elephant-Rider/a11943027e-Elephant1.webp",
+      "logicalPath": "/upgrade/temp_troops/0e1e/Elephant1.png"
+    },
+    {
+      "name": "Rider1.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/f/fd/Rider1.png/revision/latest?cb=20260801045246",
+      "alt": "骑手（1–18 级）",
+      "localPath": "/images/wiki/0e1e-Elephant-Rider/8d3e7f0b7a-Rider1.webp",
+      "logicalPath": "/upgrade/temp_troops/0e1e/Rider1.png"
     }
   ],
   "history": [],

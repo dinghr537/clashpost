@@ -135,6 +135,8 @@ const tableExtraInfo = [
         <UnitImg imgTitle="12 级" imgSrc="Golem12.png" />
         <UnitImg imgTitle="13 级" imgSrc="Golem13.png" />
         <UnitImg imgTitle="14 级" imgSrc="Golem14.png" />
+        <UnitImg imgTitle="15 级" imgSrc="Golem15.png" />
+        <UnitImg imgTitle="16 级" imgSrc="Golem16.png" />
     </UnitImgGroup>
 </Panel>
 

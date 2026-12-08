@@ -25,6 +25,12 @@ dataVersionUpdatedOn: 2026-11-17
         <UnitImg imgTitle="7 - 8 级" imgSrc="Seeking_Air_Mine7.png" />
         <UnitImg imgTitle="未重新布置" imgSrc="Seeking_Air_Mine_unarmed.png" />
     </UnitImgGroup>
+    <UnitImgGroup title="锁定目标" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="1–2 级" imgSrc="Seeking_Air_Mine1_Targeting.png" />
+        <UnitImg imgTitle="3–4 级" imgSrc="Seeking_Air_Mine3_Targeting.png" />
+        <UnitImg imgTitle="5–6 级" imgSrc="Seeking_Air_Mine5_Targeting.png" />
+        <UnitImg imgTitle="7 级" imgSrc="Seeking_Air_Mine7_Targeting.png" />
+    </UnitImgGroup>
 </Panel>
 
 <SmallTitle>建筑数量对照表</SmallTitle>

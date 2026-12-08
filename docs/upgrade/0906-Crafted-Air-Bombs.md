@@ -62,17 +62,17 @@ const tableExtraInfo2 = [
 <SmallTitle>各等级图片</SmallTitle>
 
 <Panel>
-    <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="10 级" imgSrc="Air_Bombs10_Crafted.png" />
-        <UnitImg imgTitle="1 级" imgSrc="Air_Bombs1_Crafted.png" />
-        <UnitImg imgTitle="2 级" imgSrc="Air_Bombs2_Crafted.png" />
-        <UnitImg imgTitle="3 级" imgSrc="Air_Bombs3_Crafted.png" />
-        <UnitImg imgTitle="4 级" imgSrc="Air_Bombs4_Crafted.png" />
-        <UnitImg imgTitle="5 级" imgSrc="Air_Bombs5_Crafted.png" />
-        <UnitImg imgTitle="6 级" imgSrc="Air_Bombs6_Crafted.png" />
-        <UnitImg imgTitle="7 级" imgSrc="Air_Bombs7_Crafted.png" />
-        <UnitImg imgTitle="8 级" imgSrc="Air_Bombs8_Crafted.png" />
-        <UnitImg imgTitle="9 级" imgSrc="Air_Bombs9_Crafted.png" />
+    <UnitImgGroup title="建筑总等级（三个模块等级之和）" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="3–5 级" imgSrc="Air_Bombs1_Crafted.png" />
+        <UnitImg imgTitle="6–8 级" imgSrc="Air_Bombs2_Crafted.png" />
+        <UnitImg imgTitle="9–11 级" imgSrc="Air_Bombs3_Crafted.png" />
+        <UnitImg imgTitle="12–14 级" imgSrc="Air_Bombs4_Crafted.png" />
+        <UnitImg imgTitle="15–17 级" imgSrc="Air_Bombs5_Crafted.png" />
+        <UnitImg imgTitle="18–20 级" imgSrc="Air_Bombs6_Crafted.png" />
+        <UnitImg imgTitle="21–23 级" imgSrc="Air_Bombs7_Crafted.png" />
+        <UnitImg imgTitle="24–26 级" imgSrc="Air_Bombs8_Crafted.png" />
+        <UnitImg imgTitle="27–29 级" imgSrc="Air_Bombs9_Crafted.png" />
+        <UnitImg imgTitle="30 级" imgSrc="Air_Bombs10_Crafted.png" />
     </UnitImgGroup>
 </Panel>
 

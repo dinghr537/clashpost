@@ -62,14 +62,14 @@ const tableExtraInfo2 = [
 <SmallTitle>各等级图片</SmallTitle>
 
 <Panel>
-    <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="7 级" imgSrc="Lava_Launcher7_Crafted.png" />
-        <UnitImg imgTitle="1 级" imgSrc="Lava_Launcher1_Crafted.png" />
-        <UnitImg imgTitle="2 级" imgSrc="Lava_Launcher2_Crafted.png" />
-        <UnitImg imgTitle="3 级" imgSrc="Lava_Launcher3_Crafted.png" />
-        <UnitImg imgTitle="4 级" imgSrc="Lava_Launcher4_Crafted.png" />
-        <UnitImg imgTitle="5 级" imgSrc="Lava_Launcher5_Crafted.png" />
-        <UnitImg imgTitle="6 级" imgSrc="Lava_Launcher6_Crafted.png" />
+    <UnitImgGroup title="建筑总等级（三个模块等级之和）" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="3–8 级" imgSrc="Lava_Launcher1_Crafted.png" />
+        <UnitImg imgTitle="9–14 级" imgSrc="Lava_Launcher2_Crafted.png" />
+        <UnitImg imgTitle="15–17 级" imgSrc="Lava_Launcher3_Crafted.png" />
+        <UnitImg imgTitle="18–20 级" imgSrc="Lava_Launcher4_Crafted.png" />
+        <UnitImg imgTitle="21–26 级" imgSrc="Lava_Launcher5_Crafted.png" />
+        <UnitImg imgTitle="27–29 级" imgSrc="Lava_Launcher6_Crafted.png" />
+        <UnitImg imgTitle="30 级" imgSrc="Lava_Launcher7_Crafted.png" />
     </UnitImgGroup>
 </Panel>
 

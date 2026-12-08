@@ -16,8 +16,9 @@ dataVersionUpdatedOn: 2026-11-17
 <SmallTitle>各等级图片</SmallTitle>
 
 <Panel>
-    <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 级" imgSrc="Hero_Hall1.png" imgHd="Hero_Hall1_hd.png" />
+    <UnitImgGroup title="常规外观" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="1 级（4–6 本）" imgSrc="Hero_Hall0.png" />
+        <UnitImg imgTitle="1 级（7 本起）" imgSrc="Hero_Hall1.png" imgHd="Hero_Hall1_hd.png" />
         <UnitImg imgTitle="2 级" imgSrc="Hero_Hall2.png" imgHd="Hero_Hall2_hd.png" />
         <UnitImg imgTitle="3 级" imgSrc="Hero_Hall3.png" imgHd="Hero_Hall3_hd.png" />
         <UnitImg imgTitle="4 级" imgSrc="Hero_Hall4.png" imgHd="Hero_Hall4_hd.png" />
@@ -30,6 +31,21 @@ dataVersionUpdatedOn: 2026-11-17
         <UnitImg imgTitle="11 级" imgSrc="Hero_Hall11.png" imgHd="Hero_Hall11_hd.png" />
         <UnitImg imgTitle="12 级" imgSrc="Hero_Hall12.png" imgHd="Hero_Hall12_hd.png" />
         <UnitImg imgTitle="13 级" imgSrc="Hero_Hall13.png" />
+    </UnitImgGroup>
+    <UnitImgGroup title="激活状态" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="1 级（4–6 本）" imgSrc="Hero_Hall0_Active.png" />
+        <UnitImg imgTitle="1 级（7 本起）" imgSrc="Hero_Hall1_Active.png" />
+        <UnitImg imgTitle="2 级" imgSrc="Hero_Hall2_Active.png" />
+        <UnitImg imgTitle="3 级" imgSrc="Hero_Hall3_Active.png" />
+        <UnitImg imgTitle="4 级" imgSrc="Hero_Hall4_Active.png" />
+        <UnitImg imgTitle="5 级" imgSrc="Hero_Hall5_Active.png" />
+        <UnitImg imgTitle="6 级" imgSrc="Hero_Hall6_Active.png" />
+        <UnitImg imgTitle="7 级" imgSrc="Hero_Hall7_Active.png" />
+        <UnitImg imgTitle="8 级" imgSrc="Hero_Hall8_Active.png" />
+        <UnitImg imgTitle="9 级" imgSrc="Hero_Hall9_Active.png" />
+        <UnitImg imgTitle="10 级" imgSrc="Hero_Hall10_Active.png" />
+        <UnitImg imgTitle="11 级" imgSrc="Hero_Hall11_Active.png" />
+        <UnitImg imgTitle="12 级" imgSrc="Hero_Hall12_Active.png" />
     </UnitImgGroup>
 </Panel>
 

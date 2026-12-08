@@ -769,6 +769,20 @@
       "alt": "所有等级",
       "localPath": "/images/original/upgrade/home_buildings/0385/Skeleton1.webp",
       "logicalPath": "/upgrade/home_buildings/0385/Skeleton1.png"
+    },
+    {
+      "name": "SkeletonTrap6_Air.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/8/87/SkeletonTrap6_Air.png/revision/latest?cb=20261117220504",
+      "alt": "6 级",
+      "localPath": "/images/wiki/0385-Skeleton-Trap/4bc6c814f4-SkeletonTrap6_Air.webp",
+      "logicalPath": "/upgrade/home_buildings/0385/SkeletonTrap6_Air.png"
+    },
+    {
+      "name": "SkeletonTrap6_unarmed.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/f/fe/SkeletonTrap6_unarmed.png/revision/latest?cb=20261117220433",
+      "alt": "6 级",
+      "localPath": "/images/wiki/0385-Skeleton-Trap/d05d2f9109-SkeletonTrap6_unarmed.webp",
+      "logicalPath": "/upgrade/home_buildings/0385/SkeletonTrap6_unarmed.png"
     }
   ],
   "history": [

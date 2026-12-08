@@ -32,6 +32,7 @@ dataVersionUpdatedOn: 2026-11-17
         <UnitImg imgTitle="1 - 2 级" imgSrc="Spring_Trap1_unarmed.png" />
         <UnitImg imgTitle="3 - 6 级" imgSrc="Spring_Trap3_unarmed.png" />
         <UnitImg imgTitle="7 - 13 级" imgSrc="Spring_Trap7_unarmed.png" />
+        <UnitImg imgTitle="14 级" imgSrc="Spring_Trap14_unarmed.png" />
     </UnitImgGroup>
 </Panel>
 

@@ -19,7 +19,7 @@ dataSyncedOn: 2026-12-05
 </SwitchTabs>
 
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="/images/wiki/0e1f-Frost-Yeti/9ad9be6925-Frost_Yeti_info.png" imgAlt="背着圣诞树的冰霜大雪怪" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Frost_Yeti_info.png" imgAlt="背着圣诞树的冰霜大雪怪" />
 
 冰霜大雪怪的近战攻击会让地面目标减速。它首次累计受到 300 点伤害时放出一只小冰怪，此后每受到 150 点伤害再放出一只，直至放完。被击倒时，剩余的小冰怪会一起出击。
 

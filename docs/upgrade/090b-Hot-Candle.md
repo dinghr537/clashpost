@@ -63,19 +63,19 @@ const tableExtraInfo2 = [
 <SmallTitle>各等级图片</SmallTitle>
 
 <Panel>
-    <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="4 级（阶段 1）" imgSrc="Hot_Candle4-1.png" />
-        <UnitImg imgTitle="1 级（阶段 1）" imgSrc="Hot_Candle1-1.png" />
-        <UnitImg imgTitle="2 级（阶段 1）" imgSrc="Hot_Candle2-1.png" />
-        <UnitImg imgTitle="3 级（阶段 1）" imgSrc="Hot_Candle3-1.png" />
-        <UnitImg imgTitle="1 级（阶段 2）" imgSrc="Hot_Candle1-2.png" />
-        <UnitImg imgTitle="2 级（阶段 2）" imgSrc="Hot_Candle2-2.png" />
-        <UnitImg imgTitle="3 级（阶段 2）" imgSrc="Hot_Candle3-2.png" />
-        <UnitImg imgTitle="4 级（阶段 2）" imgSrc="Hot_Candle4-2.png" />
-        <UnitImg imgTitle="1 级（阶段 3）" imgSrc="Hot_Candle1-3.png" />
-        <UnitImg imgTitle="2 级（阶段 3）" imgSrc="Hot_Candle2-3.png" />
-        <UnitImg imgTitle="3 级（阶段 3）" imgSrc="Hot_Candle3-3.png" />
-        <UnitImg imgTitle="4 级（阶段 3）" imgSrc="Hot_Candle4-3.png" />
+    <UnitImgGroup title="建筑总等级（三个模块等级之和）" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="3–11 级（阶段 1）" imgSrc="Hot_Candle1-1.png" />
+        <UnitImg imgTitle="12–20 级（阶段 1）" imgSrc="Hot_Candle2-1.png" />
+        <UnitImg imgTitle="21–29 级（阶段 1）" imgSrc="Hot_Candle3-1.png" />
+        <UnitImg imgTitle="30 级（阶段 1）" imgSrc="Hot_Candle4-1.png" />
+        <UnitImg imgTitle="3–11 级（阶段 2）" imgSrc="Hot_Candle1-2.png" />
+        <UnitImg imgTitle="12–20 级（阶段 2）" imgSrc="Hot_Candle2-2.png" />
+        <UnitImg imgTitle="21–29 级（阶段 2）" imgSrc="Hot_Candle3-2.png" />
+        <UnitImg imgTitle="30 级（阶段 2）" imgSrc="Hot_Candle4-2.png" />
+        <UnitImg imgTitle="3–11 级（阶段 3）" imgSrc="Hot_Candle1-3.png" />
+        <UnitImg imgTitle="12–20 级（阶段 3）" imgSrc="Hot_Candle2-3.png" />
+        <UnitImg imgTitle="21–29 级（阶段 3）" imgSrc="Hot_Candle3-3.png" />
+        <UnitImg imgTitle="30 级（阶段 3）" imgSrc="Hot_Candle4-3.png" />
     </UnitImgGroup>
 </Panel>
 

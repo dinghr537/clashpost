@@ -1039,6 +1039,13 @@
       "alt": "7 - 13 级",
       "localPath": "/images/original/upgrade/home_buildings/0381/Spring_Trap7_unarmed.webp",
       "logicalPath": "/upgrade/home_buildings/0381/Spring_Trap7_unarmed.png"
+    },
+    {
+      "name": "Spring_Trap14_unarmed.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/7/74/Spring_Trap14_unarmed.png/revision/latest?cb=20261126100409",
+      "alt": "14 级",
+      "localPath": "/images/wiki/0381-Spring-Trap/2c2ac130b3-Spring_Trap14_unarmed.webp",
+      "logicalPath": "/upgrade/home_buildings/0381/Spring_Trap14_unarmed.png"
     }
   ],
   "history": [

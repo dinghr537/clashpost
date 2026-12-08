@@ -31,6 +31,16 @@ dataVersionUpdatedOn: 2026-11-17
         <UnitImg imgTitle="14 级" imgSrc="Air_Bomb14.png" />
         <UnitImg imgTitle="未重新布置" imgSrc="Air_Bomb_unarmed.png" />
     </UnitImgGroup>
+    <UnitImgGroup title="锁定目标" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="1–2 级" imgSrc="Air_Bomb1_Targeting.png" />
+        <UnitImg imgTitle="3–4 级" imgSrc="Air_Bomb3_Targeting.png" />
+        <UnitImg imgTitle="5–6 级" imgSrc="Air_Bomb5_Targeting.png" />
+        <UnitImg imgTitle="7–8 级" imgSrc="Air_Bomb7_Targeting.png" />
+        <UnitImg imgTitle="9–10 级" imgSrc="Air_Bomb9_Targeting.png" />
+        <UnitImg imgTitle="11–12 级" imgSrc="Air_Bomb11_Targeting.png" />
+        <UnitImg imgTitle="13 级" imgSrc="Air_Bomb13_Targeting.png" />
+        <UnitImg imgTitle="14 级" imgSrc="Air_Bomb14_Targeting.png" />
+    </UnitImgGroup>
 </Panel>
 
 <SmallTitle>建筑数量对照表</SmallTitle>

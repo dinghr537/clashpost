@@ -1321,6 +1321,20 @@
       "localPath": "/images/wiki/0309-X-Bow/af0c345616-X-Bow13_Air_Depleted.png",
       "logicalPath": "/upgrade/home_buildings/0309/X-Bow13_Air_Depleted.png",
       "sourceAlt": "X-Bow13 Air Depleted"
+    },
+    {
+      "name": "X-Bow14_Ground_Depleted.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/b/b5/X-Bow14_Ground_Depleted.png/revision/latest?cb=20261126095828",
+      "alt": "14 级（地面模式，弹药耗尽）",
+      "localPath": "/images/wiki/0309-X-Bow/b3d8d5de93-X-Bow14_Ground_Depleted.webp",
+      "logicalPath": "/upgrade/home_buildings/0309/X-Bow14_Ground_Depleted.png"
+    },
+    {
+      "name": "X-Bow14_Air_Depleted.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/3/35/X-Bow14_Air_Depleted.png/revision/latest?cb=20261126095902",
+      "alt": "14 级（空中模式，弹药耗尽）",
+      "localPath": "/images/wiki/0309-X-Bow/6dfbb1237d-X-Bow14_Air_Depleted.webp",
+      "logicalPath": "/upgrade/home_buildings/0309/X-Bow14_Air_Depleted.png"
     }
   ],
   "history": [

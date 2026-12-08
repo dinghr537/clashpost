@@ -17,7 +17,8 @@ dataVersionUpdatedOn: 2026-11-17
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="所有等级" imgSrc="Frosty_field.png" />
+        <UnitImg imgTitle="冰牙（所有等级）" imgSrc="Frosty_field.png" />
+        <UnitImg imgTitle="小冰怪（1–10 级）" imgSrc="Frostmite1.png" />
     </UnitImgGroup>
 </Panel>
 

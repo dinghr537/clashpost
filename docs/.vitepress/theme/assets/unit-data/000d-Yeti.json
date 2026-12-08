@@ -557,7 +557,7 @@
     {
       "name": "Yeti3.png",
       "url": "https://static.clashpost.com/upgrade/home_tech/000d/Yeti3.png",
-      "alt": "3 - 4 级",
+      "alt": "3 级",
       "localPath": "/images/original/upgrade/home_tech/000d/Yeti3.webp",
       "logicalPath": "/upgrade/home_tech/000d/Yeti3.png"
     },
@@ -631,6 +631,20 @@
       "localPath": "/images/wiki/000d-Yeti/c52c5b4718-Yeti8.png",
       "logicalPath": "/upgrade/home_tech/000d/Yeti8.png",
       "sourceAlt": "Yeti8"
+    },
+    {
+      "name": "Yeti4.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/2/21/Yeti4.png/revision/latest?cb=20230613082133",
+      "alt": "4 级",
+      "localPath": "/images/wiki/000d-Yeti/ee575ac249-Yeti4.webp",
+      "logicalPath": "/upgrade/home_tech/000d/Yeti4.png"
+    },
+    {
+      "name": "Yetimite9.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/6/6d/Yetimite9.png/revision/latest?cb=20261203063437",
+      "alt": "9 级",
+      "localPath": "/images/wiki/000d-Yeti/ed84268c97-Yetimite9.webp",
+      "logicalPath": "/upgrade/home_tech/000d/Yetimite9.png"
     }
   ],
   "history": [

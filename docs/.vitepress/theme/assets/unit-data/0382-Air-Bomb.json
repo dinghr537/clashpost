@@ -835,6 +835,62 @@
       "alt": "未重新布置",
       "localPath": "/images/original/upgrade/home_buildings/0382/Air_Bomb_unarmed.webp",
       "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb_unarmed.png"
+    },
+    {
+      "name": "Air_Bomb1_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/d/d3/Air_Bomb1_Targeting.png/revision/latest?cb=20260509131552",
+      "alt": "1–2 级",
+      "localPath": "/images/wiki/0382-Air-Bomb/6b280f6cf0-Air_Bomb1_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb1_Targeting.png"
+    },
+    {
+      "name": "Air_Bomb3_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/6/6a/Air_Bomb3_Targeting.png/revision/latest?cb=20260509131607",
+      "alt": "3–4 级",
+      "localPath": "/images/wiki/0382-Air-Bomb/46e2e85144-Air_Bomb3_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb3_Targeting.png"
+    },
+    {
+      "name": "Air_Bomb5_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/7/78/Air_Bomb5_Targeting.png/revision/latest?cb=20260509131617",
+      "alt": "5–6 级",
+      "localPath": "/images/wiki/0382-Air-Bomb/f9c66776ca-Air_Bomb5_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb5_Targeting.png"
+    },
+    {
+      "name": "Air_Bomb7_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/3/35/Air_Bomb7_Targeting.png/revision/latest?cb=20260509131630",
+      "alt": "7–8 级",
+      "localPath": "/images/wiki/0382-Air-Bomb/6c3e9eb088-Air_Bomb7_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb7_Targeting.png"
+    },
+    {
+      "name": "Air_Bomb9_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/d/dd/Air_Bomb9_Targeting.png/revision/latest?cb=20260509131650",
+      "alt": "9–10 级",
+      "localPath": "/images/wiki/0382-Air-Bomb/2165590fd6-Air_Bomb9_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb9_Targeting.png"
+    },
+    {
+      "name": "Air_Bomb11_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/0/07/Air_Bomb11_Targeting.png/revision/latest?cb=20260509131703",
+      "alt": "11–12 级",
+      "localPath": "/images/wiki/0382-Air-Bomb/014976029c-Air_Bomb11_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb11_Targeting.png"
+    },
+    {
+      "name": "Air_Bomb13_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/7/7c/Air_Bomb13_Targeting.png/revision/latest?cb=20260509131714",
+      "alt": "13 级",
+      "localPath": "/images/wiki/0382-Air-Bomb/dcf0b04088-Air_Bomb13_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb13_Targeting.png"
+    },
+    {
+      "name": "Air_Bomb14_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/4/4e/Air_Bomb14_Targeting.png/revision/latest?cb=20261117212533",
+      "alt": "14 级",
+      "localPath": "/images/wiki/0382-Air-Bomb/fd35785b38-Air_Bomb14_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0382/Air_Bomb14_Targeting.png"
     }
   ],
   "history": [

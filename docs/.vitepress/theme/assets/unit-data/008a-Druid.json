@@ -537,6 +537,13 @@
       "localPath": "/images/wiki/008a-Druid/e08293341d-Druid6.png",
       "logicalPath": "/upgrade/home_tech/008a/Druid6.png",
       "sourceAlt": "Druid6"
+    },
+    {
+      "name": "Bear7.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/5/5d/Bear7.png/revision/latest?cb=20261203063614",
+      "alt": "7 级",
+      "localPath": "/images/wiki/008a-Druid/304305e8fa-Bear7.webp",
+      "logicalPath": "/upgrade/home_tech/008a/Bear7.png"
     }
   ],
   "history": [

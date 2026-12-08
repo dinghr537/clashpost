@@ -19,6 +19,7 @@ dataSyncedOn: 2026-10-13
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="攻城炮车" imgSrc="Cannon_Cart1.png" />
+        <UnitImg imgTitle="随行野蛮人（1–5 级）" imgSrc="/images/original/upgrade/capital_tech/20c0/Barbarian1.webp" />
     </UnitImgGroup>
 </Panel>
 

@@ -600,6 +600,34 @@
       "alt": "未重新布置",
       "localPath": "/images/original/upgrade/home_buildings/0384/Seeking_Air_Mine_unarmed.webp",
       "logicalPath": "/upgrade/home_buildings/0384/Seeking_Air_Mine_unarmed.png"
+    },
+    {
+      "name": "Seeking_Air_Mine1_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/3/36/Seeking_Air_Mine1_Targeting.png/revision/latest?cb=20260509131752",
+      "alt": "1–2 级",
+      "localPath": "/images/wiki/0384-Seeking-Air-Mine/28702f9681-Seeking_Air_Mine1_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0384/Seeking_Air_Mine1_Targeting.png"
+    },
+    {
+      "name": "Seeking_Air_Mine3_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/5/54/Seeking_Air_Mine3_Targeting.png/revision/latest?cb=20260509131816",
+      "alt": "3–4 级",
+      "localPath": "/images/wiki/0384-Seeking-Air-Mine/3440da48c1-Seeking_Air_Mine3_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0384/Seeking_Air_Mine3_Targeting.png"
+    },
+    {
+      "name": "Seeking_Air_Mine5_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/3/3d/Seeking_Air_Mine5_Targeting.png/revision/latest?cb=20260509131835",
+      "alt": "5–6 级",
+      "localPath": "/images/wiki/0384-Seeking-Air-Mine/0d68817345-Seeking_Air_Mine5_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0384/Seeking_Air_Mine5_Targeting.png"
+    },
+    {
+      "name": "Seeking_Air_Mine7_Targeting.png",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/f/f1/Seeking_Air_Mine7_Targeting.png/revision/latest?cb=20260509131924",
+      "alt": "7 级",
+      "localPath": "/images/wiki/0384-Seeking-Air-Mine/4dd78e1187-Seeking_Air_Mine7_Targeting.webp",
+      "logicalPath": "/upgrade/home_buildings/0384/Seeking_Air_Mine7_Targeting.png"
     }
   ],
   "history": [

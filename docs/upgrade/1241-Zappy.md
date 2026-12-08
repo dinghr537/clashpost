@@ -19,7 +19,7 @@ dataSyncedOn: 2026-10-13
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 级" imgSrc="Zappy1.png" />
+        <UnitImg imgTitle="1–10 级" imgSrc="Zappy1.png" />
     </UnitImgGroup>
 </Panel>
 

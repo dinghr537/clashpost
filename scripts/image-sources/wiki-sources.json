@@ -1904,13 +1904,6 @@
     "importedOn": "2026-11-18",
     "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Dark_Barracks13.png"
   },
-  "/images/wiki/0e1f-Frost-Yeti/9ad9be6925-Frost_Yeti_info.png": {
-    "unitId": "0e1f-Frost-Yeti",
-    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/5/5b/Frost_Yeti_info.png/revision/latest/scale-to-width-down/300?cb=20261203014340",
-    "sourcePage": "https://clashofclans.fandom.com/wiki/Frost_Yeti?oldid=626989",
-    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Frost_Yeti_info.png",
-    "importedOn": "2026-12-05"
-  },
   "/images/wiki/0e1f-Frost-Yeti/b5f85b0f40-Frost_Yeti1.png": {
     "unitId": "0e1f-Frost-Yeti",
     "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/6/61/Frost_Yeti1.png/revision/latest/scale-to-width-down/120?cb=20261203014312",
@@ -1938,5 +1931,278 @@
     "sourcePage": "https://clashofclans.fandom.com/wiki/Meteor_Golem?oldid=626831",
     "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Meteor_Golem4.png",
     "importedOn": "2026-12-07"
+  },
+  "/images/wiki/000d-Yeti/ee575ac249-Yeti4.webp": {
+    "unitId": "000d-Yeti",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/2/21/Yeti4.png/revision/latest?cb=20230613082133",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Yeti?oldid=627022",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Yeti4.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/000d-Yeti/ed84268c97-Yetimite9.webp": {
+    "unitId": "000d-Yeti",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/6/6d/Yetimite9.png/revision/latest?cb=20261203063437",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Yeti/Yetimite?oldid=627030",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Yetimite9.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/008a-Druid/304305e8fa-Bear7.webp": {
+    "unitId": "008a-Druid",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/5/5d/Bear7.png/revision/latest?cb=20261203063614",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Druid/Bear?oldid=626999",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Bear7.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0309-X-Bow/b3d8d5de93-X-Bow14_Ground_Depleted.webp": {
+    "unitId": "0309-X-Bow",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/b/b5/X-Bow14_Ground_Depleted.png/revision/latest?cb=20261126095828",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/X-Bow/Home_Village?oldid=626604",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:X-Bow14_Ground_Depleted.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0309-X-Bow/6dfbb1237d-X-Bow14_Air_Depleted.webp": {
+    "unitId": "0309-X-Bow",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/3/35/X-Bow14_Air_Depleted.png/revision/latest?cb=20261126095902",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/X-Bow/Home_Village?oldid=626604",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:X-Bow14_Air_Depleted.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0381-Spring-Trap/2c2ac130b3-Spring_Trap14_unarmed.webp": {
+    "unitId": "0381-Spring-Trap",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/7/74/Spring_Trap14_unarmed.png/revision/latest?cb=20261126100409",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Spring_Trap/Home_Village?oldid=626914",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Spring_Trap14_unarmed.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0385-Skeleton-Trap/4bc6c814f4-SkeletonTrap6_Air.webp": {
+    "unitId": "0385-Skeleton-Trap",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/8/87/SkeletonTrap6_Air.png/revision/latest?cb=20261117220504",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Skeleton_Trap?oldid=626915",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:SkeletonTrap6_Air.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0385-Skeleton-Trap/d05d2f9109-SkeletonTrap6_unarmed.webp": {
+    "unitId": "0385-Skeleton-Trap",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/f/fe/SkeletonTrap6_unarmed.png/revision/latest?cb=20261117220433",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Skeleton_Trap?oldid=626915",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:SkeletonTrap6_unarmed.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/0f5b5f60a1-Hero_Hall0.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/0/02/Hero_Hall0.png/revision/latest?cb=20260526163457",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall0.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/d6700e4427-Hero_Hall0_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/4/40/Hero_Hall0_Active.png/revision/latest?cb=20260526163448",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall0_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/c1b3fde2cc-Hero_Hall1_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/7/7a/Hero_Hall1_Active.png/revision/latest?cb=20250708131907",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall1_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/4013e7f776-Hero_Hall2_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/0/0e/Hero_Hall2_Active.png/revision/latest?cb=20250413230317",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall2_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/b975a088bf-Hero_Hall3_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/5/57/Hero_Hall3_Active.png/revision/latest?cb=20250413230328",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall3_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/1250898a84-Hero_Hall4_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/a/ac/Hero_Hall4_Active.png/revision/latest?cb=20250413230337",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall4_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/a1073a3498-Hero_Hall5_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/0/05/Hero_Hall5_Active.png/revision/latest?cb=20250413230347",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall5_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/b2e0107fca-Hero_Hall6_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/2/2b/Hero_Hall6_Active.png/revision/latest?cb=20250413230356",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall6_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/ae89abf8d1-Hero_Hall7_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/9/91/Hero_Hall7_Active.png/revision/latest?cb=20250413230405",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall7_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/f9f6ad82c7-Hero_Hall8_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/6/60/Hero_Hall8_Active.png/revision/latest?cb=20250413230414",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall8_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/49a94b389d-Hero_Hall9_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/c/c8/Hero_Hall9_Active.png/revision/latest?cb=20250413230422",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall9_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/a0962f8a13-Hero_Hall10_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/9/92/Hero_Hall10_Active.png/revision/latest?cb=20250413230431",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall10_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/8cd26fbb7e-Hero_Hall11_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/b/bd/Hero_Hall11_Active.png/revision/latest?cb=20250413230439",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall11_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0489-Hero-Hall/4abea33389-Hero_Hall12_Active.webp": {
+    "unitId": "0489-Hero-Hall",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/8/85/Hero_Hall12_Active.png/revision/latest?cb=20260226135153",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Hero_Hall?oldid=626892",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Hero_Hall12_Active.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0284-Frosty/86c1aad26b-Frostmite1.webp": {
+    "unitId": "0284-Frosty",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/2/25/Frostmite1.png/revision/latest?cb=20221013034914",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Frosty/Frostmite?oldid=616110",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Frostmite1.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0e1c-Yeti-Undertaker/8255d36405-Skeletons_of_Darkness1.webp": {
+    "unitId": "0e1c-Yeti-Undertaker",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/3/3b/Skeletons_of_Darkness1.png/revision/latest?cb=20260908232349",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Yeti_Undertaker/Skeletons_of_Darkness?oldid=625317",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Skeletons_of_Darkness1.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0e1e-Elephant-Rider/a11943027e-Elephant1.webp": {
+    "unitId": "0e1e-Elephant-Rider",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/6/6c/Elephant1.png/revision/latest?cb=20260801045302",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Elephant?oldid=625069",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Elephant1.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0e1e-Elephant-Rider/8d3e7f0b7a-Rider1.webp": {
+    "unitId": "0e1e-Elephant-Rider",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/f/fd/Rider1.png/revision/latest?cb=20260801045246",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Rider?oldid=625043",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Rider1.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0382-Air-Bomb/6b280f6cf0-Air_Bomb1_Targeting.webp": {
+    "unitId": "0382-Air-Bomb",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/d/d3/Air_Bomb1_Targeting.png/revision/latest?cb=20260509131552",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Air_Bomb1_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0382-Air-Bomb/46e2e85144-Air_Bomb3_Targeting.webp": {
+    "unitId": "0382-Air-Bomb",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/6/6a/Air_Bomb3_Targeting.png/revision/latest?cb=20260509131607",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Air_Bomb3_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0382-Air-Bomb/f9c66776ca-Air_Bomb5_Targeting.webp": {
+    "unitId": "0382-Air-Bomb",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/7/78/Air_Bomb5_Targeting.png/revision/latest?cb=20260509131617",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Air_Bomb5_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0382-Air-Bomb/6c3e9eb088-Air_Bomb7_Targeting.webp": {
+    "unitId": "0382-Air-Bomb",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/3/35/Air_Bomb7_Targeting.png/revision/latest?cb=20260509131630",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Air_Bomb7_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0382-Air-Bomb/2165590fd6-Air_Bomb9_Targeting.webp": {
+    "unitId": "0382-Air-Bomb",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/d/dd/Air_Bomb9_Targeting.png/revision/latest?cb=20260509131650",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Air_Bomb9_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0382-Air-Bomb/014976029c-Air_Bomb11_Targeting.webp": {
+    "unitId": "0382-Air-Bomb",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/0/07/Air_Bomb11_Targeting.png/revision/latest?cb=20260509131703",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Air_Bomb11_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0382-Air-Bomb/dcf0b04088-Air_Bomb13_Targeting.webp": {
+    "unitId": "0382-Air-Bomb",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/7/7c/Air_Bomb13_Targeting.png/revision/latest?cb=20260509131714",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Air_Bomb13_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0382-Air-Bomb/fd35785b38-Air_Bomb14_Targeting.webp": {
+    "unitId": "0382-Air-Bomb",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/4/4e/Air_Bomb14_Targeting.png/revision/latest?cb=20261117212533",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Air_Bomb14_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0384-Seeking-Air-Mine/28702f9681-Seeking_Air_Mine1_Targeting.webp": {
+    "unitId": "0384-Seeking-Air-Mine",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/3/36/Seeking_Air_Mine1_Targeting.png/revision/latest?cb=20260509131752",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Seeking_Air_Mine?oldid=626618",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Seeking_Air_Mine1_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0384-Seeking-Air-Mine/3440da48c1-Seeking_Air_Mine3_Targeting.webp": {
+    "unitId": "0384-Seeking-Air-Mine",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/5/54/Seeking_Air_Mine3_Targeting.png/revision/latest?cb=20260509131816",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Seeking_Air_Mine?oldid=626618",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Seeking_Air_Mine3_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0384-Seeking-Air-Mine/0d68817345-Seeking_Air_Mine5_Targeting.webp": {
+    "unitId": "0384-Seeking-Air-Mine",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/3/3d/Seeking_Air_Mine5_Targeting.png/revision/latest?cb=20260509131835",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Seeking_Air_Mine?oldid=626618",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Seeking_Air_Mine5_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0384-Seeking-Air-Mine/4dd78e1187-Seeking_Air_Mine7_Targeting.webp": {
+    "unitId": "0384-Seeking-Air-Mine",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/f/f1/Seeking_Air_Mine7_Targeting.png/revision/latest?cb=20260509131924",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Seeking_Air_Mine?oldid=626618",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Seeking_Air_Mine7_Targeting.png",
+    "importedOn": "2026-12-08"
+  },
+  "/images/wiki/0e1f-Frost-Yeti/75c6a4353b-Frost_Yeti_info.webp": {
+    "unitId": "0e1f-Frost-Yeti",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/5/5b/Frost_Yeti_info.png/revision/latest?cb=20261207180041",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Frost_Yeti?oldid=626989",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Frost_Yeti_info.png",
+    "importedOn": "2026-12-08"
   }
 }

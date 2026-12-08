@@ -63,11 +63,11 @@ const tableExtraInfo2 = [
 <SmallTitle>各等级图片</SmallTitle>
 
 <Panel>
-    <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="4 级" imgSrc="Hero_Hunter4.png" />
-        <UnitImg imgTitle="1 级" imgSrc="Hero_Hunter1.png" />
-        <UnitImg imgTitle="2 级" imgSrc="Hero_Hunter2.png" />
-        <UnitImg imgTitle="3 级" imgSrc="Hero_Hunter3.png" />
+    <UnitImgGroup title="建筑总等级（三个模块等级之和）" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="3–11 级" imgSrc="Hero_Hunter1.png" />
+        <UnitImg imgTitle="12–20 级" imgSrc="Hero_Hunter2.png" />
+        <UnitImg imgTitle="21–29 级" imgSrc="Hero_Hunter3.png" />
+        <UnitImg imgTitle="30 级" imgSrc="Hero_Hunter4.png" />
     </UnitImgGroup>
 </Panel>
 

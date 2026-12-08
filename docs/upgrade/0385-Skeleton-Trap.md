@@ -36,11 +36,13 @@ dataVersionUpdatedOn: 2026-11-17
         <UnitImg imgTitle="1 - 2 级" imgSrc="Skeleton_Trap1_Air.png" />
         <UnitImg imgTitle="3 - 4 级" imgSrc="Skeleton_Trap3_Air.png" />
         <UnitImg imgTitle="5 级" imgSrc="Skeleton_Trap5_Air.png" />
+        <UnitImg imgTitle="6 级" imgSrc="SkeletonTrap6_Air.png" />
     </UnitImgGroup>
     <UnitImgGroup title="未重新布置" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1 - 2 级" imgSrc="Skeleton_Trap1_unarmed.png" />
         <UnitImg imgTitle="3 - 4 级" imgSrc="Skeleton_Trap3_unarmed.png" />
         <UnitImg imgTitle="5 级" imgSrc="Skeleton_Trap5_unarmed.png" />
+        <UnitImg imgTitle="6 级" imgSrc="SkeletonTrap6_unarmed.png" />
     </UnitImgGroup>
 </Panel>
 
