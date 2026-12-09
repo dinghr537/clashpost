@@ -21,6 +21,7 @@ dataVersionUpdatedOn: 2026-11-17
 2. 英雄在[英雄殿堂](/upgrade/0489-Hero-Hall)中解锁、升级和编队，等级上限由英雄殿堂等级决定。进攻阵容最多选择四名英雄；防守英雄通过英雄旗帜分配，可以与进攻阵容不同。<small>（来源：<a href="https://support.supercell.com/clash-of-clans/en/articles/about-heroes-pets-9.html" target="_blank" rel="noopener noreferrer">Supercell：英雄与战宠</a>）</small>
 3. 下方的数据均为不含装备的数据。
 4. 英雄在防守时没有装备。
+5. 蛮王的首件传奇装备[暴雪战斧](/upgrade/0708-Blizzard-Axe)最高可升至 33 级，8 本起可通过铸造活动获取。
 
 <SmallTitle>野蛮人之王的属性</SmallTitle>
 

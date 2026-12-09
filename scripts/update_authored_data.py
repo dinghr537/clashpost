@@ -223,7 +223,14 @@ def update_table(old, mapping, record, translated, records, min_town_hall=0):
         by_key.setdefault(plain(row[0]), []).append(row)
     rows, source_keys, preserved, unknown = [], set(), [], []
     for source_map in [mapping] + mapping.get('additionalSourceTables', []):
-        source = next(t for t in record['tables'] if t['sourceTableIndex'] == source_map['sourceTableIndex'])
+        if 'sourceTableIndex' in source_map:
+            source = next(t for t in record['tables'] if t['sourceTableIndex'] == source_map['sourceTableIndex'])
+        else:
+            # A draft has no public table index. Its ordered columns identify the table in either revision.
+            matches = [t for t in record['tables'] if t['headers'] == source_map['sourceHeaders']]
+            if len(matches) != 1:
+                raise ValueError(f"{record['unitId']}: expected one source table matching the authored columns")
+            source = matches[0]
         if source['headers'] != source_map['sourceHeaders']:
             raise ValueError(f"{record['unitId']}: source schema changed; review mapping before updating")
         for spec in source_map['columns'].values():

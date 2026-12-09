@@ -84,6 +84,7 @@ onBeforeUnmount(() => clearInterval(intervalId));
 <div class="homepage-recommend-item">
 <SmallTitle>最新动态</SmallTitle>
 
+- 2026/12/09–12/23：[暴雪战斧](/upgrade/0708-Blizzard-Axe)在铸造活动中登场，8 本起可免费获取。这是野蛮人之王的首件传奇装备，最高 33 级。
 - 2026/12/08：18 本开放 [11 级铁匠铺](/upgrade/0488-Blacksmith)，传奇装备上限提高至 33 级；[滚木守卫](/upgrade/0842-Logger)击退距离降至 1 格，[投石炮](/upgrade/030e-Scattershot)移除超级充能，[烟花炮手塔](/upgrade/031b-Firecracker-Tower)调整近距离溅射并提高每秒伤害。
 
 - 2026/12/04–12/05：[冰霜大雪怪](/upgrade/0e1f-Frost-Yeti)在兵种大狂欢活动中登场，受伤时会放出可以冰冻防御建筑的小冰怪。
@@ -105,7 +106,7 @@ onBeforeUnmount(() => clearInterval(intervalId));
 
 - 倒计时依赖设备时间，按国际服常规日程计算；特殊活动调整以游戏内时间为准。
 - 排位周赛每周一北京时间 13:00 结算，不含传奇 I 的四周赛季。[规则来源](https://support.supercell.com/clash-of-clans/en/articles/ranked-leagues-4.html)。
-- 最新动态手动维护，最近收录于 2026/12/08。点击单位名称可查看详细变化与来源。
+- 最新动态手动维护，最近收录于 2026/12/09。点击单位名称可查看详细变化与来源。
 
 </div>
 

@@ -417,6 +417,27 @@ def preserve_balance_update(reviewed, tables, date):
     tables.extend(t for t in reviewed['tables'] if t['sourceTableIndex'] < 0)
 
 
+class DraftTablePending(ValueError):
+    """The public article does not yet contain the levels shown in the draft."""
+
+
+def check_draft_replacement(reviewed, tables):
+    if (reviewed or {}).get('sync', {}).get('status') != 'draft':
+        return
+    for draft in reviewed['tables']:
+        headers = draft['headers']
+        matches = [t for t in tables if set(headers).issubset(t['headers'])]
+        if len(matches) != 1:
+            raise DraftTablePending('Wiki 正文尚未提供与草稿字段对应的表格')
+        if 'Level' in headers:
+            table = matches[0]
+            column = table['headers'].index('Level')
+            levels = {row[column]['value'] for row in table['rows']}
+            draft_column = headers.index('Level')
+            if any(row[draft_column]['value'] not in levels for row in draft['rows']):
+                raise DraftTablePending('Wiki 正文的等级表尚未覆盖草稿中的全部等级')
+
+
 def make_record(item, date):
     page = ROOT / 'docs/upgrade' / (item['unitId'] + '.md')
     old = page.read_text(encoding='utf-8-sig') if page.exists() else ''
@@ -483,6 +504,7 @@ def make_record(item, date):
             cells.append(converted)
         tables.append({'sourceTableIndex': index, 'section': context['section'], 'title': context['heading'],
                        'headers': headers, 'rows': cells, 'extraInfo': metadata})
+    check_draft_replacement(reviewed, tables)
     if not tables:
         raise ValueError('No usable data tables; existing page preserved')
     validate_table_levels(tables, (reviewed or {}).get('levelReferences', []))
@@ -628,6 +650,7 @@ def main():
     inventory = json.loads((args.cache / 'inventory.json').read_text())
     updated, failures, records = [], list(inventory['failures']), []
     preserved = []
+    preserved_drafts = []
     for item in inventory['units']:
         old_path = ROOT / 'docs/upgrade' / (item['unitId'] + '.md')
         if old_path.exists() and re.search(r'^module: upgrade-temp$', old_path.read_text(encoding='utf-8-sig'), re.M) and item['unitId'][:4] not in ('0e03', '0e06', '0e07', '0e0b', '0e0c', '0e12', '0e13', '0e16', '0e17', '0e18', '0e81', '0e1c', '0e1d', '0e1e', '0e1f', '0906', '0907', '0908', '0909', '090a', '090b'):
@@ -642,9 +665,11 @@ def main():
                 (DATA / (item['unitId'] + '.json')).write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n')
                 (ROOT / 'docs/upgrade' / (item['unitId'] + '.md')).write_text(content)
             updated.append({'unitId': item['unitId'], 'revision': record['sync']['revision'], 'tables': len(record['tables']), 'new': item['new']})
+        except DraftTablePending as error:
+            preserved_drafts.append({'unitId': item['unitId'], 'reason': str(error)})
         except (ValueError, KeyError, IndexError) as error:
             failures.append({'unitId': item['unitId'], 'error': str(error)})
-    (args.cache / 'sync-preview.json').write_text(json.dumps({'date': args.date, 'updated': updated, 'failures': failures, 'preservedHistoricalUnits': preserved}, ensure_ascii=False, indent=2) + '\n')
+    (args.cache / 'sync-preview.json').write_text(json.dumps({'date': args.date, 'updated': updated, 'failures': failures, 'preservedHistoricalUnits': preserved, 'preservedDrafts': preserved_drafts}, ensure_ascii=False, indent=2) + '\n')
     (args.cache / 'records-preview.json').write_text(json.dumps(records, ensure_ascii=False))
     print(json.dumps({'applied': args.apply, 'units': len(updated), 'newUnits': sum(item['new'] for item in updated), 'failures': failures}, ensure_ascii=False, indent=2))
 

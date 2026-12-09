@@ -5,7 +5,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from sync_wiki_data import source_cell, validate_table_levels, preserve_table_corrections
+from sync_wiki_data import DraftTablePending, check_draft_replacement, source_cell, validate_table_levels, preserve_table_corrections
 
 
 def table(index, headers, rows):
@@ -14,6 +14,16 @@ def table(index, headers, rows):
 
 
 class TableVisibilityTests(unittest.TestCase):
+    def test_partial_public_table_does_not_replace_equipment_draft(self):
+        draft = table(-1, ['Level', 'Damage'], [[1, 35], [2, 42]])
+        record = {'sync': {'status': 'draft'}, 'tables': [draft]}
+        for incomplete in ([], [table(2, ['Level', 'Cost'], [[1, 0], [2, 120]])],
+                           [table(2, ['Level', 'Damage'], [[1, 38]])]):
+            with self.subTest(tables=incomplete), self.assertRaises(DraftTablePending):
+                check_draft_replacement(record, incomplete)
+        # Published values may change and columns may move.
+        check_draft_replacement(record, [table(2, ['Damage', 'Level'], [[38, 1], [46, 2]])])
+
     def test_duplicate_levels_require_distinct_prerequisites(self):
         ambiguous = table(3, ['Level', 'Hitpoints'], [[11, 2500], [11, 2700]])
         with self.assertRaisesRegex(ValueError, '重复等级'):

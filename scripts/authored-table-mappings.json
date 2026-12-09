@@ -14196,6 +14196,55 @@
           "5": 5
         }
       }
+    ],
+    "0708-Blizzard-Axe": [
+      {
+        "table": 0,
+        "headers": [
+          "等级",
+          "暴雪<br>持续时间",
+          "暴雪<br>每秒伤害",
+          "暴雪半径<br>（格）",
+          "减速幅度",
+          "英雄<br>每秒伤害增加",
+          "英雄<br>生命值增加",
+          "升级费用",
+          "升级费用",
+          "升级费用",
+          "所需<br>铁匠铺等级",
+          "所需<br>大本等级"
+        ],
+        "sourceHeaders": [
+          "Level",
+          "Ability Attributes / Ability Duration",
+          "Ability Attributes / Aura Damage per Second",
+          "Ability Attributes / Tile Radius",
+          "Ability Attributes / Slowdown",
+          "Hero Boosts / Damage per Second Increase",
+          "Hero Boosts / Hitpoint Increase",
+          "Upgrade Cost / Shiny Ore",
+          "Upgrade Cost / Glowy Ore",
+          "Upgrade Cost / Starry Ore",
+          "Blacksmith Level Required"
+        ],
+        "columns": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": {
+            "requirement": "Blacksmith Level Required",
+            "unit": "0488-Blacksmith"
+          }
+        }
+      }
     ]
   }
 }

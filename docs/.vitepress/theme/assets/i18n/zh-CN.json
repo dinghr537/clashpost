@@ -1133,7 +1133,10 @@
     "Damage vs. Resource Buildings": "对资源建筑伤害",
     "Defenses (Damage x4)": "防御建筑（4 倍伤害）",
     "Area Splash (0.8 Tile Radius; Ground Only)": "范围伤害（半径 0.8 格，仅地面）",
-    "Legendary": "传奇"
+    "Legendary": "传奇",
+    "Blizzard Axe": "暴雪战斧",
+    "Tile Radius": "半径（格）",
+    "Slowdown": "减速幅度"
   },
   "facts": {
     "The Frost Yeti spawns Frostmites after taking 300 damages and subsequently every 150 damage thereafter. Frostomites act similarly to the Frostmite spawned by Frosty, but do Freeze Spell instead of slowdown effect per one building.": "冰霜大雪怪首次受到 300 点伤害时释放一只小冰怪，此后每受到 150 点伤害再释放一只。冰牙召唤的小冰怪会减速，冰霜大雪怪召唤的小冰怪会冰冻目标。",

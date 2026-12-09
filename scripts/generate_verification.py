@@ -5,6 +5,7 @@ listed, and every pre-update value flagged with the outdated marker (shown as *)
 is listed separately. Run with --check to fail when the checklist is stale.
 """
 import collections
+import json
 import pathlib
 import re
 import sys
@@ -113,6 +114,14 @@ if properties:
     lines += [f'| {"、".join(units)} | {name} |' for name, units in grouped.items()]
 if outdated:
     lines += ['', '## 可能需要更新（暂列更新前数值，页面以 * 标出）', '', '| 单位 | 等级 | 字段 |', '| --- | --- | --- |', *table_rows(outdated)]
+
+drafts = []
+for path in sorted((root / 'docs/.vitepress/theme/assets/unit-data').glob('*.json')):
+    record = json.loads(path.read_text())
+    if record['sync']['status'] == 'draft':
+        drafts.append(f"- [{record['title']}](/upgrade/{record['unitId']})")
+if drafts:
+    lines += ['', '## 等待 Wiki 正文刊出的等级表', '', *drafts]
 
 result = '\n'.join(lines) + '\n'
 destination = root / 'docs/verification.md'

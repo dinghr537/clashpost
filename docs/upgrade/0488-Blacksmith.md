@@ -110,7 +110,7 @@ const tableExtraInfo = [
 
 <SmallTitle>英雄装备等级上限</SmallTitle>
 
-18 本可将铁匠铺升到 11 级，把已获得的传奇装备从 30 级继续升到 33 级。首件传奇装备「暴雪战斧」通过铸造活动获取。[官方装备说明](https://supercell.com/en/games/clashofclans/zh-hans/blog/news/an-all-new-equipment-rarity-is-coming-to-clash-of-clans/)
+18 本可将铁匠铺升到 11 级，把已获得的传奇装备从 30 级继续升到 33 级。首件传奇装备[暴雪战斧](/upgrade/0708-Blizzard-Axe)通过铸造活动获取。[官方装备说明](https://supercell.com/en/games/clashofclans/zh-hans/blog/news/an-all-new-equipment-rarity-is-coming-to-clash-of-clans/)
 
 <UnitTable>
 

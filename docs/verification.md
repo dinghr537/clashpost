@@ -29,3 +29,7 @@ hasUpdateTime: false
 | 单位 | 等级 | 字段 |
 | --- | --- | --- |
 | [烟花炮手塔](/upgrade/031b-Firecracker-Tower) | 1–2 | 火箭每次伤害、火花伤害范围 |
+
+## 等待 Wiki 正文刊出的等级表
+
+- [暴雪战斧](/upgrade/0708-Blizzard-Axe)
