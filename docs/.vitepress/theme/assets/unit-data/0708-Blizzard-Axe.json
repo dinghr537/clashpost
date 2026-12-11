@@ -5,18 +5,17 @@
   "module": "upgrade-home",
   "imgFolder": "home_heroes/0708",
   "sync": {
-    "status": "draft",
+    "status": "synced",
     "source": "Clash of Clans Wiki",
     "sourceUrl": "https://clashofclans.fandom.com/wiki/Blizzard_Axe",
-    "revision": 627052,
-    "revisionUrl": "https://clashofclans.fandom.com/wiki/Blizzard_Axe?oldid=627052",
-    "reviewedOn": "2026-12-09",
-    "syncedOn": null,
-    "scope": "手动核对本次修订源码注释中的 1–33 级草稿。升满所需矿石总量及高等级大本营门槛另据 Supercell 公告。"
+    "revision": 627098,
+    "revisionUrl": "https://clashofclans.fandom.com/wiki/Blizzard_Axe?oldid=627098",
+    "syncedOn": "2026-12-10",
+    "scope": "Source statistics tables and available 2026 history; base values"
   },
   "tables": [
     {
-      "sourceTableIndex": -1,
+      "sourceTableIndex": 3,
       "section": "Statistics",
       "title": "",
       "headers": [
@@ -1937,20 +1936,19 @@
           "gpClass": "research",
           "noGoldPass": true
         }
-      ],
-      "sourceUrl": "https://clashofclans.fandom.com/wiki/Blizzard_Axe?oldid=627052"
+      ]
     }
   ],
   "images": [
     {
       "name": "Blizzard_Axe.png",
-      "url": "https://static.wikia.nocookie.net/clashofclans/images/a/a3/Blizzard_Axe.png/revision/latest?cb=20261126124531&format=original",
+      "url": "https://static.wikia.nocookie.net/clashofclans/images/a/a3/Blizzard_Axe.png/revision/latest?cb=20261210202214&format=original",
       "alt": "暴雪战斧",
-      "localPath": "/images/wiki/0708-Blizzard-Axe/52344d0ba5-Blizzard_Axe.webp",
+      "localPath": "/images/wiki/0708-Blizzard-Axe/4ffc1f7139-Blizzard_Axe.webp",
       "logicalPath": "/upgrade/home_heroes/0708/Blizzard_Axe.png"
     }
   ],
+  "history": [],
   "facts": [],
-  "notices": [],
-  "history": []
+  "notices": []
 }

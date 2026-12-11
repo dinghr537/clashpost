@@ -2205,18 +2205,18 @@
     "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Frost_Yeti_info.png",
     "importedOn": "2026-12-08"
   },
-  "/images/wiki/0488-Blacksmith/036024be12-Blacksmith11.png": {
-    "unitId": "0488-Blacksmith",
-    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/d/d1/Blacksmith11.png/revision/latest?cb=20261208070933&format=original",
-    "sourcePage": "https://clashofclans.fandom.com/wiki/Blacksmith?oldid=627045",
-    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Blacksmith11.png",
-    "importedOn": "2026-12-08"
-  },
-  "/images/wiki/0708-Blizzard-Axe/52344d0ba5-Blizzard_Axe.webp": {
+  "/images/wiki/0708-Blizzard-Axe/4ffc1f7139-Blizzard_Axe.webp": {
     "unitId": "0708-Blizzard-Axe",
-    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/a/a3/Blizzard_Axe.png/revision/latest?cb=20261126124531&format=original",
-    "sourcePage": "https://clashofclans.fandom.com/wiki/Blizzard_Axe?oldid=627052",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/a/a3/Blizzard_Axe.png/revision/latest?cb=20261210202214&format=original",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Blizzard_Axe?oldid=627098",
     "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Blizzard_Axe.png",
-    "importedOn": "2026-12-09"
+    "importedOn": "2026-12-10"
+  },
+  "/images/wiki/0488-Blacksmith/f7330ef452-Blacksmith11.webp": {
+    "unitId": "0488-Blacksmith",
+    "sourceUrl": "https://static.wikia.nocookie.net/clashofclans/images/d/d1/Blacksmith11.png/revision/latest?cb=20261210200543&format=original",
+    "sourcePage": "https://clashofclans.fandom.com/wiki/Blacksmith?oldid=627095",
+    "sourceFilePage": "https://clashofclans.fandom.com/wiki/File:Blacksmith11.png",
+    "importedOn": "2026-12-10"
   }
 }

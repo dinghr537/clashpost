@@ -12,7 +12,6 @@ hasUpdateTime: false
 
 | 单位 | 等级 | 字段 |
 | --- | --- | --- |
-| [烟花炮手塔](/upgrade/031b-Firecracker-Tower) | 1–2 | 每秒伤害 |
 | [金矿](/upgrade/0401-Gold-Mine) | 18 | 出现收集标志时的储量 |
 | [圣水收集器](/upgrade/0402-Elixir-Collector) | 18 | 出现收集标志时的储量 |
 | [暗黑重油钻井](/upgrade/0403-Dark-Elixir-Drill) | 12 | 出现收集标志时的储量 |
@@ -29,7 +28,3 @@ hasUpdateTime: false
 | 单位 | 等级 | 字段 |
 | --- | --- | --- |
 | [烟花炮手塔](/upgrade/031b-Firecracker-Tower) | 1–2 | 火箭每次伤害、火花伤害范围 |
-
-## 等待 Wiki 正文刊出的等级表
-
-- [暴雪战斧](/upgrade/0708-Blizzard-Axe)

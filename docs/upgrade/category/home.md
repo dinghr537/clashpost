@@ -71,7 +71,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="尖刺足球" imgSrc="0705/Spiky_Ball_thumb.png" link="0705-Spiky-Ball" :lazyLoading="false" />
         <ListItem name="灵蛇手镯" imgSrc="0706/Snake_Bracelet_thumb.png" link="0706-Snake-Bracelet" :lazyLoading="false" />
         <ListItem name="木棍马驹" imgSrc="0707/Stick_Horse_thumb.png" link="0707-Stick-Horse" :lazyLoading="false" />
-        <ListItem name="暴雪战斧" imgSrc="/images/wiki/0708-Blizzard-Axe/52344d0ba5-Blizzard_Axe.webp" link="0708-Blizzard-Axe" :lazyLoading="false" />
+        <ListItem name="暴雪战斧" imgSrc="/images/wiki/0708-Blizzard-Axe/4ffc1f7139-Blizzard_Axe.webp" link="0708-Blizzard-Axe" :lazyLoading="false" />
     </ListItems>
     <ListItems title="装备（弓箭女皇）" imgFolder="home_heroes">
         <ListItem name="弓箭手木偶" imgSrc="0740/Archer_Puppet_thumb.png" link="0740-Archer-Puppet" />
@@ -301,7 +301,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="暗黑法术工厂" imgSrc="0485/Dark_Spell_Factory8.png" link="0485-Dark-Spell-Factory" />
         <ListItem name="攻城机器工坊" imgSrc="0486/Workshop9.png" link="0486-Workshop" />
         <ListItem name="战宠小屋" imgSrc="0487/Pet_House12.png" link="0487-Pet-House" />
-        <ListItem name="铁匠铺" imgSrc="/images/wiki/0488-Blacksmith/036024be12-Blacksmith11.png" link="0488-Blacksmith" />
+        <ListItem name="铁匠铺" imgSrc="/images/wiki/0488-Blacksmith/f7330ef452-Blacksmith11.webp" link="0488-Blacksmith" />
         <ListItem name="英雄殿堂" imgSrc="0489/Hero_Hall13.png" link="0489-Hero-Hall" />
         <ListItem name="精制台" imgSrc="048a/Crafting_Station_thumb.png" link="048a-Crafting-Station" />
     </ListItems>

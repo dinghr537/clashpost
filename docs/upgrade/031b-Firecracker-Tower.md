@@ -38,22 +38,22 @@ dataVersionUpdatedOn: 2026-12-08
 const tableExtraInfo = [{"column": 5, "type": "cost", "gpClass": "building", "icon": "Gold"}, {"column": 6, "type": "time", "gpClass": "building"}];
 </script>
 
-官方已确认每秒伤害小幅提高。带星号的火箭和火花伤害范围暂列维护前的数值。
+带星号的火箭和火花伤害范围暂列维护前的数值。
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
 | 等级 | 每秒伤害 | 火箭每次伤害 | 火花伤害范围 | 生命值 | 升级费用 | 升级时间 | 所需大本等级 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 待更新 | 365–483.84<span class="cp-outdated"></span> | 190–365<span class="cp-outdated"></span> | 6500 | 31000000 | 14,12,0,0 | 19 |
-| 2 | 待更新 | 385–501.76<span class="cp-outdated"></span> | 200–385<span class="cp-outdated"></span> | 6700 | 32000000 | 15,0,0,0 | 19 |
+| 1 | 300 | 365–483.84<span class="cp-outdated"></span> | 190–365<span class="cp-outdated"></span> | 6500 | 31000000 | 14,12,0,0 | 19 |
+| 2 | 310 | 385–501.76<span class="cp-outdated"></span> | 200–385<span class="cp-outdated"></span> | 6700 | 32000000 | 15,0,0,0 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
     <TimelineItem date="2026/12/08">
-        <TimelineRow>调整 1 格内的溅射判定，并小幅提高每秒伤害。 <a href="https://x.com/ClashofClans/status/2130195791004471352" target="_blank" rel="noopener noreferrer">官方维护公告</a></TimelineRow>
+        <TimelineRow>调整 1 格内的溅射判定。1 级每秒伤害从 270 提高到 300，2 级从 280 提高到 310。 <a href="https://x.com/ClashofClans/status/2130195791004471352" target="_blank" rel="noopener noreferrer">官方维护公告</a></TimelineRow>
     </TimelineItem>
 </Timeline>
 
-<p><small>数值核对：2026-11-18 · <a href="https://clashofclans.fandom.com/wiki/Firecracker_Tower?oldid=626491" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>
+<p><small>数值核对：每秒伤害由玩家提供（2026-12-10）。其他表格数值取自<a href="https://clashofclans.fandom.com/wiki/Firecracker_Tower?oldid=626491" target="_blank" rel="noopener noreferrer">部落冲突维基</a>（2026-11-18）。</small></p>
