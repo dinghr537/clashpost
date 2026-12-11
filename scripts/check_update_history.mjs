@@ -27,18 +27,30 @@ export function checkUpdateHistory() {
     const paraphrases = read("scripts/history-paraphrases.json");
     const supplements = read("scripts/supplemental-history.json");
     const records = fs.readdirSync(path.join(root, directory)).map(file => read(`${directory}/${file}`));
+    // Some TH19 pages keep their tables in Markdown. Check their release dates too.
+    const byUnit = new Map(records.map(record => [record.unitId, record]));
     const errors = [];
-    for (const record of records) {
-        const page = fs.readFileSync(path.join(root, `docs/upgrade/${record.unitId}.md`), "utf8");
-        errors.push(...historyGaps(record, page, paraphrases));
-    }
     for (const event of supplements) {
-        const record = records.find(record => record.unitId === event.unitId);
+        const record = byUnit.get(event.unitId);
+        if (event.authoredOnly && !record) {
+            byUnit.set(event.unitId, { unitId: event.unitId, history: [event], authoredOnly: true });
+            continue;
+        }
+        if (record?.authoredOnly) {
+            record.history.push(event);
+            continue;
+        }
         if (!record?.history.some(saved => saved.date === event.date && saved.description === event.description && saved.sourceUrl === event.sourceUrl)) {
             errors.push(`${event.unitId}: official supplement missing: ${event.date}`);
         }
     }
-    return { units: records.length, events: records.reduce((sum, record) => sum + record.history.length, 0), errors };
+    let events = 0;
+    for (const record of byUnit.values()) {
+        const page = fs.readFileSync(path.join(root, `docs/upgrade/${record.unitId}.md`), "utf8");
+        errors.push(...historyGaps(record, page, paraphrases));
+        events += record.history.length;
+    }
+    return { units: byUnit.size, events, errors };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

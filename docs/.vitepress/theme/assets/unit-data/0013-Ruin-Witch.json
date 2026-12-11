@@ -396,17 +396,23 @@
       "description": "Increased the numbers of Ruin Knight summoned at all levels from 8 to 10. Skeleton"
     },
     {
-      "date": "2026-11-16",
-      "description": "19 本版本新增 5 级。",
-      "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
-      "sourcePublishedOn": "2026-11-16"
-    },
-    {
       "date": "2026-10-17",
       "description": "官方预告：废墟骑士占用人口从 20 降至 18；移动速度、生命值和伤害降低。",
       "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/news/balance-changes-incoming-october-2026/",
       "sourcePublishedOn": "2026-10-17",
       "type": "announcement"
+    },
+    {
+      "date": "2026-10-20",
+      "description": "召唤的废墟骑士占据人口、移动速度、生命值和伤害降低。",
+      "sourceUrl": "https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight?oldid=626711#History",
+      "type": "balance"
+    },
+    {
+      "date": "2026-11-16",
+      "description": "19 本版本新增 5 级。",
+      "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+      "sourcePublishedOn": "2026-11-16"
     }
   ],
   "facts": [

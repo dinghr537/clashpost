@@ -8,6 +8,15 @@ from sync_wiki_data import VillageFilter, SourceTables, headers_and_rows, source
 
 
 class WikiSyncTests(unittest.TestCase):
+    def test_undertaker_spawn_count_and_range_are_not_transposed(self):
+        headers = ['Preferred Target', 'Damage Multiplier', 'Attack Type', 'Housing Space',
+                   'Movement Speed', 'Attack Speed', 'Range', 'Spawned Units', 'Special Abilities']
+        row = ['Defenses', 'Wall (Damage x5)', 'Single Target', '80', '24', '1s',
+               '4', '0.8 tiles', 'Tombstone Terror']
+        corrected = headers_and_rows([headers, row])[1][0]
+        self.assertEqual(corrected[6:8], ['0.8 tiles', '4'])
+        self.assertEqual(headers_and_rows([headers, corrected])[1][0], corrected)
+
     def test_parent_refresh_keeps_separately_pinned_summon_tables(self):
         parent = {'sourceTableIndex': 2}
         child_url = 'https://clashofclans.fandom.com/wiki/Frost_Yeti/Frostmite?oldid=626990'

@@ -3,6 +3,7 @@ title: "部落冲突 coc 探矿者升级数据"
 navTitle: "探矿者"
 shownTitle: "探矿者"
 englishName: "Prospector"
+description: "探矿者能把一种矿石转换为另一种，三种矿石各有转换上限。"
 module: upgrade-home
 imgFolder: home_tech/0803
 wiki: https://clashofclans.fandom.com/wiki/Prospector
@@ -15,6 +16,12 @@ const tableExtraInfo0 = [];
 </script>
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Prospector_info3.png" :imgAlt="$frontmatter.navTitle" :isSmallImg="true" />
+
+<SmallTitle>重要说明</SmallTitle>
+
+1. 10 本起，购买黄金令牌并获得 60 点挑战积分后，可在[帮手小屋](/upgrade/0502-Helper-Hut)使用探矿者，直至本赛季结束。
+2. 每个工作日可将一种矿石立即转换为另一种。探矿者只有 1 级，转换上限见下表。
+3. 所有帮手共用 23 小时的工作周期，从当天第一位帮手开始工作时算起。
 
 <SmallTitle>升级数据</SmallTitle>
 

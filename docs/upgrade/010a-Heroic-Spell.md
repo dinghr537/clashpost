@@ -14,7 +14,17 @@ dataVersionUpdatedOn: 2026-11-17
 
 <SmallTitle>重要说明</SmallTitle>
 
-升至 17 本并建成 10 级法术工厂即可使用英勇法术，每次占用 2 格法术空间。法术覆盖半径 5 格，进攻方地面部队在范围内可以穿墙。受影响的单位获得减伤和移速加成，英雄、战宠和优先攻击特定建筑的兵种使用表中较低的移速加成。攻城机器和图腾不受影响。
+英勇法术仅作用于进攻方。范围内的地面部队可以穿墙，离开范围 1 秒后法术效果消失。受影响的单位获得减伤和移速加成，英雄、战宠和优先攻击特定建筑的兵种使用表中较低的移速加成。攻城机器和图腾不受影响。表中移动速度每增加 8 点，相当于每秒多移动 1 格。
+
+<SmallTitle>属性</SmallTitle>
+
+<UnitProperties>
+    <UnitProperty pKey="法术半径" pValue="5 格" />
+    <UnitProperty pKey="作用目标" pValue="地面和空中" />
+    <UnitProperty pKey="法术空间" pValue="2" />
+    <UnitProperty pKey="所需法术工厂等级" pValue="10" />
+    <UnitProperty pKey="所需大本等级" pValue="17" />
+</UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -31,5 +41,16 @@ const tableExtraInfo = [{"column": 5, "type": "cost", "gpClass": "research", "ic
 | 3 | 38% | +7 | +3 | 11.75 | 25500000 | 14,0,0,0 | 16 | 18 |
 | 4 | 40% | +8 | +4 | 12.75 | 32000000 | 15,12,0,0 | 17 | 19 |
 </UnitTable>
+
+<SmallTitle>更新历史</SmallTitle>
+
+<Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>新增英勇法术，共 4 级。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/11/13">
+        <TimelineRow>公布英勇法术。 <a href="https://clashofclans.fandom.com/wiki/Heroic_Spell?oldid=626882#History" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
+    </TimelineItem>
+</Timeline>
 
 <p><small>数值核对：2026-11-18 · <a href="https://clashofclans.fandom.com/wiki/Heroic_Spell?oldid=626426" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

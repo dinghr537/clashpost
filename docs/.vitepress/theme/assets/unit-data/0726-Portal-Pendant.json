@@ -1643,6 +1643,12 @@
       "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/news/balance-changes-incoming-october-2026/",
       "sourcePublishedOn": "2026-10-17",
       "type": "announcement"
+    },
+    {
+      "date": "2026-10-20",
+      "description": "Added passive hitpoint increase to Portal Pendant. Hitpoints",
+      "sourceUrl": "https://clashofclans.fandom.com/wiki/Portal_Pendant?oldid=625759#History",
+      "type": "balance"
     }
   ],
   "facts": [

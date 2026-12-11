@@ -10,6 +10,20 @@ from check_synced_data import unmapped_charge_tables, missing_charge_rows
 
 
 class AuthoredTableTests(unittest.TestCase):
+    def test_experience_uses_discounted_time_in_each_crafted_module(self):
+        pages = Path(__file__).resolve().parents[1] / "docs/upgrade"
+        for page in pages.glob("090[6-9ab]-*.md"):
+            tables = parse_tables(page.read_text())
+            self.assertEqual(len(tables), 3, page.name)
+            for index, table in enumerate(tables):
+                with self.subTest(page=page.name, module=index + 1):
+                    experience = table["headers"].index("升级后可<br>获得的经验")
+                    time = table["headers"].index("升级时间")
+                    fields = [item["column"] for item in table["metadata"]
+                              if item["type"] in ("time", "exp") and not item.get("noGoldPass")]
+                    self.assertEqual(fields, [time, experience])
+                    self.assertTrue(all(row[experience] == "" for row in table["rows"]))
+
     def setUp(self):
         self.text = ('说明和链接：[相关单位](/upgrade/example)\n<UnitProperties>属性</UnitProperties>\n'
                      '<UnitTable>\n\n| 等级 | 生命值 | 所需大本等级 | 附加字段 |\n'

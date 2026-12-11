@@ -684,6 +684,30 @@
       "extraInfo": []
     },
     {
+      "sourceTableIndex": 3,
+      "section": "Statistics",
+      "title": "Tiny Totem",
+      "headers": [
+        "Radius",
+        "Hitpoint Decay per Second"
+      ],
+      "rows": [
+        [
+          {
+            "status": "known",
+            "value": "5 tiles",
+            "raw": "5 tiles"
+          },
+          {
+            "status": "known",
+            "value": 500,
+            "raw": "500"
+          }
+        ]
+      ],
+      "extraInfo": []
+    },
+    {
       "sourceTableIndex": 4,
       "section": "Statistics",
       "title": "Tiny Totem",
@@ -792,9 +816,7 @@
     }
   ],
   "facts": [],
-  "notices": [
-    "临时单位的来源表格同步日期不表示活动开放日期；本期可用状态在页首另行说明。"
-  ],
+  "notices": [],
   "levelReferences": [
     {
       "table": 2,

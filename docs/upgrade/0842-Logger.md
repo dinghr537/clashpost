@@ -2,6 +2,7 @@
 title: "部落冲突 coc 滚木守卫升级数据"
 navTitle: "滚木守卫"
 shownTitle: "滚木守卫"
+description: "滚木守卫投出的滚木可以击退地面和空中目标，并继续向前滚动。"
 module: upgrade-home
 imgFolder: home_heroes/0842
 wiki: https://clashofclans.fandom.com/wiki/Logger
@@ -32,7 +33,7 @@ const tableExtraInfo0 = [
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 解锁条件：18级大本营。
+1. 滚木守卫在 18 本解锁。滚木击中目标后会继续向前滚动，沿途可击退地面和空中目标。
 2. 毒药法术对滚木守卫造成正常值 30% 的伤害；被冻结时滚木守卫不会激活。<small>（来源：<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">Supercell 四月更新公告</a>）</small>
 
 <SmallTitle>属性</SmallTitle>
@@ -45,7 +46,7 @@ const tableExtraInfo0 = [
     <UnitProperty pKey="射程" pValue="7格" />
     <UnitProperty pKey="巡逻半径" pValue="14格" />
     <UnitProperty pKey="触发半径" pValue="15格" />
-    <UnitProperty pKey="伤害半径" pValue="未知" />
+    <UnitProperty pKey="伤害半径" pValue="待更新" />
     <UnitProperty pKey="击退范围" pValue="1 格" />
 </UnitProperties>
 

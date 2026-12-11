@@ -15,7 +15,7 @@ dataSyncedOn: 2026-12-11
 
 <SmallTitle>说明</SmallTitle>
 
-1. 暴雪战斧是[野蛮人之王](/upgrade/0200-Barbarian-King)的首件传奇装备。达到 8 本后，可在 2026 年 12 月 9–23 日的铸造活动中免费获取。
+1. 暴雪战斧是[野蛮人之王](/upgrade/0200-Barbarian-King)的首件传奇装备。达到 8 本后，可通过铸造活动免费获取。
 2. 暴雪会对范围内的敌方部队和建筑造成伤害并减速，还会将敌方部队拉向中心。越靠近中心，伤害和减速效果越强。
 3. 蛮王同时装备另一件主动装备时，开启技能会一并触发那件装备。
 
@@ -96,4 +96,15 @@ const tableExtraInfo = [
 
 从 1 级升到 33 级共需 79,760 闪亮矿石、5,100 璀璨矿石和 705 星辉矿石。28–30 级需要 16 本和 9 级[铁匠铺](/upgrade/0488-Blacksmith)，31–33 级需要 18 本和 11 级铁匠铺。
 
-<p><small>数值核对：{{ unitData.sync.syncedOn }} · <a href="https://supercell.com/en/games/clashofclans/blog/news/the-winter-hunt-has-begun/" target="_blank" rel="noopener noreferrer">活动日程</a> · <a href="https://supercell.com/en/games/clashofclans/zh-hans/blog/news/an-all-new-equipment-rarity-is-coming-to-clash-of-clans/" target="_blank" rel="noopener noreferrer">Supercell 装备公告</a> · <a :href="unitData.sync.sourceUrl" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>
+<SmallTitle>更新历史</SmallTitle>
+
+<Timeline>
+    <TimelineItem date="2026/12/11">
+        <TimelineRow>修复暴雪战斧的数值显示错误。33 级暴雪的每秒伤害由 40–350 更正为 40–400，半径由 8 格更正为 9 格，减速幅度由 30%–55% 更正为 35%–60%。 <a href="https://x.com/ClashofClans/status/2131293690912190666" target="_blank" rel="noopener noreferrer">官方公告</a> · <a href="https://clashofclans.fandom.com/wiki/Blizzard_Axe?diff=627104&amp;oldid=627098" target="_blank" rel="noopener noreferrer">维基修订</a></TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/12/10">
+        <TimelineRow>暴雪战斧在铸造活动中首次开放，最高可升至 33 级。 <a href="https://supercell.com/en/games/clashofclans/blog/news/fire-up-the-forge-its-time-for-the-craft-event/" target="_blank" rel="noopener noreferrer">活动公告</a></TimelineRow>
+    </TimelineItem>
+</Timeline>
+
+<p><small>数值核对：{{ unitData.sync.syncedOn }} · <a href="https://supercell.com/en/games/clashofclans/zh-hans/blog/news/an-all-new-equipment-rarity-is-coming-to-clash-of-clans/" target="_blank" rel="noopener noreferrer">Supercell 装备公告</a> · <a :href="unitData.sync.sourceUrl" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>

@@ -247,6 +247,12 @@ def headers_and_rows(table):
     if any(len(row) > width for row in rows):
         # A later row wider than the header belongs to a different layout.
         return [], [], 0
+    # Yeti Undertaker revision 625316 transposed range and spawn count.
+    # Only the documented pair needs swapping, not later corrected rows.
+    if headers[6:9] == ['Range', 'Spawned Units', 'Special Abilities']:
+        for row in rows:
+            if row[6:9] == ['4', '0.8 tiles', 'Tombstone Terror']:
+                row[6], row[7] = row[7], row[6]
     return headers, rows, count
 
 
@@ -507,10 +513,11 @@ def make_record(item, date):
     check_draft_replacement(reviewed, tables)
     if not tables:
         raise ValueError('No usable data tables; existing page preserved')
+    preserve_balance_update(reviewed, tables, date)
+    # Level references may point to separately sourced summon tables.
     validate_table_levels(tables, (reviewed or {}).get('levelReferences', []))
     preserve_pending_verification(reviewed, tables)
     preserve_table_corrections(reviewed, tables)
-    preserve_balance_update(reviewed, tables, date)
     # Only images belonging to this exact unit page; do not match across villages.
     shared = snapshot['title'] in ('Clan Capital Barracks', 'Clan Capital Spell Factories') or item['unitId'].startswith('25')
     family_name = item['unitId'][5:].replace('-', ' ') if shared else snapshot['title'].split('/')[0]
@@ -601,12 +608,12 @@ def make_record(item, date):
     # Keep reviewed official supplements even when the Wiki history is incomplete.
     for event in json.loads((ROOT / 'scripts/supplemental-history.json').read_text()):
         if event['unitId'] == item['unitId'] and event['date'] <= date:
-            entry = {key: value for key, value in event.items() if key != 'unitId'}
+            entry = {key: value for key, value in event.items() if key not in ('unitId', 'authoredOnly')}
             if not any(h['date'] == entry['date'] and h['description'] == entry['description'] for h in history):
                 history.append(entry)
     history.sort(key=lambda event: event['date'])
     notices = ['来源已停用该单位的蓄能；升级表以当前普通等级为准。'] if disabled_charge else []
-    if module == 'upgrade-temp' and not item['unitId'].startswith('09'):
+    if module == 'upgrade-temp' and '本期可用状态在页首另行说明' in old:
         notices.append('临时单位的来源表格同步日期不表示活动开放日期；本期可用状态在页首另行说明。')
     if item['unitId'][:4] in ('0906', '0907', '0908'):
         notices.append('家乡精工防御，属于 2026 年 4 月 1 日至 7 月 30 日的批次，现已结束；与夜世界同名防御分开记录。')

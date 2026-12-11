@@ -3,6 +3,7 @@ title: "部落冲突 coc 送葬者大雪怪升级数据"
 navTitle: "送葬者大雪怪"
 shownTitle: "送葬者大雪怪"
 englishName: "Yeti Undertaker"
+description: "送葬者大雪怪优先攻击防御建筑，被击倒时召唤黑暗骷髅兵，前两次倒下后还能复活。"
 module: upgrade-temp
 imgFolder: temp_troops/0e1c
 wiki: https://clashofclans.fandom.com/wiki/Yeti_Undertaker
@@ -15,6 +16,12 @@ const tableExtraInfo0 = [];
 const tableExtraInfo1 = [];
 </script>
 
+<SwitchTabs contentClass="cp-unit-items" :stickyTabs="true" :pageTabs="true">
+    <SwitchTab tabId="cp-unit-item-0" :activeTab="true">送葬者大雪怪</SwitchTab>
+    <SwitchTab tabId="cp-unit-item-1">黑暗骷髅兵</SwitchTab>
+</SwitchTabs>
+
+<SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Yeti_Undertaker1.png" :imgAlt="$frontmatter.navTitle" :isSmallImg="true" />
 
 <SmallTitle>召唤物外观</SmallTitle>
@@ -27,7 +34,8 @@ const tableExtraInfo1 = [];
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 临时单位的来源表格同步日期不表示活动开放日期；本期可用状态在页首另行说明。
+1. 送葬者大雪怪每次被击倒都会召唤 4 只黑暗骷髅兵。前两次被击倒后，它会恢复全部生命值并重新参战。
+2. 友军阵亡的总人口达到 120、240 和 360 时，送葬者大雪怪的生命值和伤害会分三次提高。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -38,8 +46,8 @@ const tableExtraInfo1 = [];
     <UnitProperty pKey="占据人口" pValue="80" />
     <UnitProperty pKey="移动速度" pValue="3 格/秒" />
     <UnitProperty pKey="攻击间隔" pValue="1秒" />
-    <UnitProperty pKey="射程" pValue="4" />
-    <UnitProperty pKey="生成单位数量" pValue="0.8格" />
+    <UnitProperty pKey="射程" pValue="0.8 格" />
+    <UnitProperty pKey="每次召唤黑暗骷髅兵" pValue="4 只" />
     <UnitProperty pKey="特殊技能" pValue="墓碑惊魂" />
 </UnitProperties>
 
@@ -78,6 +86,59 @@ const tableExtraInfo1 = [];
 | 额外生命值 | 额外伤害 | 额外生命值 | 额外伤害 | 最高额外生命值 | 最高额外伤害 |
 | 15% | 20% | 30% | 40% | 50% | 60% |
 </UnitTable>
+</SwitchTabGroup>
 
+<SwitchTabGroup id="cp-unit-item-1" class="cp-unit-items">
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Skeletons_of_Darkness1.png" imgAlt="黑暗骷髅兵" :isSmallImg="true" />
 
-<p><small>数值核对：2026-10-13 · <a href="https://clashofclans.fandom.com/wiki/Yeti_Undertaker?oldid=625316" target="_blank" rel="noopener noreferrer">部落冲突维基</a>。</small></p>
+<SmallTitle>重要说明</SmallTitle>
+
+送葬者大雪怪每次倒下时召唤 4 只黑暗骷髅兵，一场战斗最多召唤 3 批。
+
+<SmallTitle>属性</SmallTitle>
+
+<UnitProperties>
+    <UnitProperty pKey="攻击偏好" pValue="无" />
+    <UnitProperty pKey="攻击方式" pValue="单体，仅地面" />
+    <UnitProperty pKey="占据人口" pValue="20" />
+    <UnitProperty pKey="移动速度" pValue="1.5 格/秒" />
+    <UnitProperty pKey="攻击间隔" pValue="2 秒" />
+    <UnitProperty pKey="射程" pValue="1 格" />
+</UnitProperties>
+
+<SmallTitle>升级数据</SmallTitle>
+
+<UnitTable>
+
+| 等级 | 每秒伤害 | 每次伤害 | 生命值 |
+| --- | --- | --- | --- |
+| 1 | 待更新 | 待更新 | 待更新 |
+| 2 | 待更新 | 待更新 | 待更新 |
+| 3 | 60 | 120 | 650 |
+| 4 | 70 | 140 | 800 |
+| 5 | 80 | 160 | 1000 |
+| 6 | 90 | 180 | 1250 |
+| 7 | 100 | 200 | 1600 |
+| 8 | 110 | 220 | 2150 |
+| 9 | 120 | 240 | 2500 |
+| 10 | 130 | 260 | 2900 |
+| 11 | 140 | 280 | 3100 |
+| 12 | 150 | 300 | 3500 |
+| 13 | 165 | 330 | 3800 |
+| 14 | 185 | 370 | 4250 |
+| 15 | 205 | 410 | 4650 |
+| 16 | 225 | 450 | 5050 |
+| 17 | 245 | 490 | 5500 |
+| 18 | 265 | 530 | 6250 |
+</UnitTable>
+</SwitchTabGroup>
+
+<SmallTitle>更新历史</SmallTitle>
+
+<Timeline>
+    <TimelineItem date="2026/09/09">
+        <TimelineRow>送葬者大雪怪在装备大爆炸奖章活动中开放。 <a href="https://supercell.com/en/games/clashofclans/blog/news/equipment-blast-medal-event/" target="_blank" rel="noopener noreferrer">活动公告</a></TimelineRow>
+    </TimelineItem>
+</Timeline>
+
+<p><small>数值核对：2026-12-11 · <a href="https://assets.clashk.ing/static_data.json" target="_blank" rel="noopener noreferrer">ClashKing 射程数据</a> · <a href="https://clashofclans.fandom.com/wiki/Yeti_Undertaker?oldid=625316" target="_blank" rel="noopener noreferrer">部落冲突维基</a> · <a href="https://clashofclans.fandom.com/wiki/Yeti_Undertaker/Skeletons_of_Darkness?oldid=625317" target="_blank" rel="noopener noreferrer">黑暗骷髅兵</a>。</small></p>

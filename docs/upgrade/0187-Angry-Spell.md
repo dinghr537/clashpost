@@ -3,6 +3,7 @@ title: "部落冲突 coc 愤怒法术升级数据"
 navTitle: "愤怒法术"
 shownTitle: "愤怒法术"
 englishName: "Angry Spell"
+description: "愤怒法术让范围内的部队暂时优先攻击防御建筑。"
 module: upgrade-home
 imgFolder: home_tech/0187
 wiki: https://clashofclans.fandom.com/wiki/Angry_Spell
@@ -33,13 +34,14 @@ const tableExtraInfo0 = [
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 解锁条件：8级暗黑法术工厂、15级大本营。
+1. 15 本建成 8 级[暗黑法术工厂](/upgrade/0485-Dark-Spell-Factory)后解锁。
+2. 进入法术范围的部队会暂时优先攻击防御建筑，效果结束后恢复原来的攻击偏好。原本就优先攻击防御建筑的部队不受影响。
 
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
     <UnitProperty pKey="半径" pValue="6格" />
-    <UnitProperty pKey="效果类型" pValue="范围伤害" />
+    <UnitProperty pKey="效果类型" pValue="改变攻击偏好" />
     <UnitProperty pKey="目标" pValue="地面和空中" />
     <UnitProperty pKey="占据人口" pValue="1" />
     <UnitProperty pKey="所需暗黑法术工厂等级" pValue="8" />

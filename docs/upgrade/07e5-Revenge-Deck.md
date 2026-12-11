@@ -3,6 +3,7 @@ title: "部落冲突 coc 反击卡组升级数据"
 navTitle: "反击卡组"
 shownTitle: "反击卡组"
 englishName: "Revenge Deck"
+description: "飞龙公爵受到攻击时，反击卡组会向攻击者发射卡牌，并为公爵恢复生命值。"
 module: upgrade-home
 imgFolder: home_heroes/07e5
 wiki: https://clashofclans.fandom.com/wiki/Revenge_Deck
@@ -40,7 +41,18 @@ const tableExtraInfo0 = [
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 距离超过25格（来源带问号、尚不确定）的攻击可能不触发反击，例如足够远的天鹰火炮。
+1. [飞龙公爵](/upgrade/0205-Dragon-Duke)受到攻击时，会向攻击者发射卡牌反击，同时恢复生命值。
+2. 每个攻击者单独计算反击冷却时间，同一目标每 0.8 秒最多触发一次反击。
+
+<SmallTitle>属性</SmallTitle>
+
+<UnitProperties>
+    <UnitProperty pKey="所属英雄" pValue="飞龙公爵" />
+    <UnitProperty pKey="技能类型" pValue="被动技能" />
+    <UnitProperty pKey="装备稀有度" pValue="史诗" />
+    <UnitProperty pKey="最大反击范围" pValue="25 格" />
+    <UnitProperty pKey="反击冷却时间" pValue="0.8 秒" />
+</UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -76,13 +88,6 @@ const tableExtraInfo0 = [
 | 26 | 55 | 215 | 3112 | 3500 | \ | \ | 9 | 16 |
 | 27 | 60 | 225 | 3200 | 3600 | 600 | 150 | 9 | 16 |
 </UnitTable>
-
-<SmallTitle>属性</SmallTitle>
-
-<UnitProperties>
-    <UnitProperty pKey="最大反击范围" pValue="25格" />
-    <UnitProperty pKey="反击冷却时间" pValue="0.8秒" />
-</UnitProperties>
 
 <SmallTitle>更新历史</SmallTitle>
 

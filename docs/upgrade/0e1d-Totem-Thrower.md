@@ -3,6 +3,7 @@ title: "部落冲突 coc 图腾投手升级数据"
 navTitle: "图腾投手"
 shownTitle: "图腾投手"
 englishName: "Totem Thrower"
+description: "图腾投手首次攻击和每投出 3 次巨石后的下一次攻击都会投出小图腾，小图腾落地后会击晕周围的防御建筑。"
 module: upgrade-temp
 imgFolder: temp_troops/0e1d
 wiki: https://clashofclans.fandom.com/wiki/Totem_Thrower
@@ -19,7 +20,8 @@ const tableExtraInfo1 = [];
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 临时单位的来源表格同步日期不表示活动开放日期；本期可用状态在页首另行说明。
+1. 图腾投手第一次攻击时投出小图腾，此后每投掷 3 次巨石，下一次攻击就会再投出一个小图腾。
+2. 小图腾会击晕周围的防御建筑，并吸引火力。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -59,6 +61,11 @@ const tableExtraInfo1 = [];
 </UnitTable>
 
 <SmallTitle>图腾属性</SmallTitle>
+
+<UnitProperties>
+    <UnitProperty pKey="作用半径" pValue="5 格" />
+    <UnitProperty pKey="每秒损失生命值" pValue="500" />
+</UnitProperties>
 
 <UnitTable :tableExtraInfo="tableExtraInfo1">
 

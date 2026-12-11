@@ -3,6 +3,7 @@ title: "部落冲突 coc 废墟女巫升级数据"
 navTitle: "废墟女巫"
 shownTitle: "废墟女巫"
 englishName: "Ruin Witch"
+description: "废墟女巫收集被摧毁建筑的残骸，召唤废墟骑士参战。"
 module: upgrade-home
 imgFolder: home_tech/0013
 wiki: https://clashofclans.fandom.com/wiki/Ruin_Witch
@@ -55,9 +56,8 @@ const tableExtraInfo0 = [
 
 19 本更新后，废墟女巫不再受仅增加伤害的增益影响。<small>（[Supercell 官方公告](https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/)）</small>
 
-1. 解锁条件：13级暗黑训练营、16级大本营。
-
-2. 召唤物废墟骑士的等级随废墟女巫变化，不能单独训练或升级。
+1. 16 本建成 13 级[暗黑训练营](/upgrade/0482-Dark-Barracks)后解锁。
+2. 废墟女巫会前往被摧毁的建筑，收集残骸并召唤废墟骑士。骑士的等级跟随废墟女巫，不能单独训练或升级。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -87,6 +87,9 @@ const tableExtraInfo0 = [
 <Timeline>
     <TimelineItem date="2026/11/16">
         <TimelineRow>19 本版本新增 5 级。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/10/20">
+        <TimelineRow>召唤的废墟骑士占据人口、移动速度、生命值和伤害降低。 <a href="https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight?oldid=626711#History" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/10/17">
         <TimelineRow>官方预告：废墟骑士占用人口从 20 降至 18；移动速度、生命值和伤害降低。 <a href="https://supercell.com/en/games/clashofclans/blog/news/balance-changes-incoming-october-2026/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>

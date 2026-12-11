@@ -3,6 +3,7 @@ title: "部落冲突 coc 传送吊坠升级数据"
 navTitle: "传送吊坠"
 shownTitle: "传送吊坠"
 englishName: "Portal Pendant"
+description: "传送吊坠让亡灵王子召回附近的友军，重新部署时为他们恢复生命值并提高移动速度。"
 module: upgrade-home
 imgFolder: home_heroes/0726
 wiki: https://clashofclans.fandom.com/wiki/Portal_Pendant
@@ -41,14 +42,22 @@ const tableExtraInfo0 = [
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 启用技能可将范围内的友方部队、英雄和战宠召回部署栏，在允许部署的区域重新放下；攻城机器不能被召回。重新部署后，单位会获得回血和加速效果。
-2. 召回容量按人口计算：英雄算 25 人口，战宠通常算 20 人口。亡灵王自身不占召回容量，但他携带的战宠通常仍计入容量。战宠有以下例外：
+1. [亡灵王子](/upgrade/0204-Minion-Prince)启用技能后，可将范围内的友方部队、英雄和战宠召回部署栏，在允许部署的区域重新放下；攻城机器不能被召回。重新部署后，单位会获得回血和加速效果。
+2. 召回容量按人口计算：英雄算 25 人口，战宠通常算 20 人口。亡灵王子自身不占召回容量，但他携带的战宠通常仍计入容量。战宠有以下例外：
     - [凤凰](/upgrade/0287-Phoenix) 仍处于蛋形态时，只有主人被召回才会一起召回，且不额外占用人口。
     - [愤怒水母](/upgrade/0289-Angry-Jelly) 正在对主人施加洗脑效果时，会随主人一起召回，且不额外占用人口。
 3. 容量不足时优先召回英雄，再召回人口较高的单位；人口相同时，先部署的优先。战宠不继承主人的优先权，因此可能与主人分开召回。重新部署时也按人口从高到低排列，同人口按最初部署顺序排列。
 4. 召回会保留单位已有的状态，但离开原法术范围后，相应法术效果通常会消失。等待重新部署时，多数效果仍继续计时；以下计时会暂停：镜像法术复制单位的存活时间、愤怒水母及愤怒法术的愤怒效果、主动英雄装备效果（如狂暴药水瓶、永恒书卷），以及凤凰临时复活英雄的计时。
 
 装备还提供被动生命值加成和回血加成，两者分别列在下表中。
+
+<SmallTitle>属性</SmallTitle>
+
+<UnitProperties>
+    <UnitProperty pKey="所属英雄" pValue="亡灵王子" />
+    <UnitProperty pKey="技能类型" pValue="主动技能" />
+    <UnitProperty pKey="装备稀有度" pValue="史诗" />
+</UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -88,6 +97,9 @@ const tableExtraInfo0 = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/10/20">
+        <TimelineRow>传送吊坠新增被动生命值加成，27 级增加 1,200 点生命值。 <a href="https://clashofclans.fandom.com/wiki/Portal_Pendant?oldid=625759#History" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/10/17">
         <TimelineRow>官方预告：新增英雄生命值加成，满级为 1200。 <a href="https://supercell.com/en/games/clashofclans/blog/news/balance-changes-incoming-october-2026/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
     </TimelineItem>

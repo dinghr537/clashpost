@@ -580,6 +580,952 @@
         ]
       ],
       "extraInfo": []
+    },
+    {
+      "sourceTableIndex": -1,
+      "section": "Statistics",
+      "title": "大象",
+      "headers": [
+        "Preferred Target",
+        "Damage Multiplier",
+        "Attack Type",
+        "Housing Space",
+        "Movement Speed",
+        "Attack Speed",
+        "Range",
+        "Damage Radius"
+      ],
+      "rows": [
+        [
+          {
+            "status": "known",
+            "value": "Defenses",
+            "raw": "Defenses"
+          },
+          {
+            "status": "known",
+            "value": "Walls (Damage x20)",
+            "raw": "Walls (Damage x20)"
+          },
+          {
+            "status": "known",
+            "value": "Area Splash (Ground Only)",
+            "raw": "Area Splash (Ground Only)"
+          },
+          {
+            "status": "known",
+            "value": 20,
+            "raw": "20"
+          },
+          {
+            "status": "known",
+            "value": 20,
+            "raw": "20"
+          },
+          {
+            "status": "known",
+            "value": "1.4s",
+            "raw": "1.4s"
+          },
+          {
+            "status": "known",
+            "value": "0.8 tiles",
+            "raw": "0.8 tiles"
+          },
+          {
+            "status": "known",
+            "value": "1.5 tiles",
+            "raw": "1.5 tiles"
+          }
+        ]
+      ],
+      "extraInfo": [],
+      "sourceUrl": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Elephant",
+      "sourceRevisionUrl": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Elephant?oldid=625069",
+      "syncedOn": "2026-12-11"
+    },
+    {
+      "sourceTableIndex": -2,
+      "section": "Statistics",
+      "title": "大象",
+      "headers": [
+        "Level",
+        "Damage per Second",
+        "Damage per Hit",
+        "Hitpoints"
+      ],
+      "rows": [
+        [
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
+          },
+          {
+            "status": "known",
+            "value": 10,
+            "raw": "10"
+          },
+          {
+            "status": "known",
+            "value": 14,
+            "raw": "14"
+          },
+          {
+            "status": "known",
+            "value": 450,
+            "raw": "450"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 2,
+            "raw": "2"
+          },
+          {
+            "status": "known",
+            "value": 13,
+            "raw": "13"
+          },
+          {
+            "status": "known",
+            "value": 18.2,
+            "raw": "18.2"
+          },
+          {
+            "status": "known",
+            "value": 600,
+            "raw": "600"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 3,
+            "raw": "3"
+          },
+          {
+            "status": "known",
+            "value": 18,
+            "raw": "18"
+          },
+          {
+            "status": "known",
+            "value": 25.2,
+            "raw": "25.2"
+          },
+          {
+            "status": "known",
+            "value": 700,
+            "raw": "700"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 4,
+            "raw": "4"
+          },
+          {
+            "status": "known",
+            "value": 22,
+            "raw": "22"
+          },
+          {
+            "status": "known",
+            "value": 30.8,
+            "raw": "30.8"
+          },
+          {
+            "status": "known",
+            "value": 850,
+            "raw": "850"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 5,
+            "raw": "5"
+          },
+          {
+            "status": "known",
+            "value": 28,
+            "raw": "28"
+          },
+          {
+            "status": "known",
+            "value": 39.2,
+            "raw": "39.2"
+          },
+          {
+            "status": "known",
+            "value": 1000,
+            "raw": "1,000"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 6,
+            "raw": "6"
+          },
+          {
+            "status": "known",
+            "value": 35,
+            "raw": "35"
+          },
+          {
+            "status": "known",
+            "value": 49,
+            "raw": "49"
+          },
+          {
+            "status": "known",
+            "value": 1300,
+            "raw": "1,300"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 7,
+            "raw": "7"
+          },
+          {
+            "status": "known",
+            "value": 42,
+            "raw": "42"
+          },
+          {
+            "status": "known",
+            "value": 58.8,
+            "raw": "58.8"
+          },
+          {
+            "status": "known",
+            "value": 1550,
+            "raw": "1,550"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 8,
+            "raw": "8"
+          },
+          {
+            "status": "known",
+            "value": 48,
+            "raw": "48"
+          },
+          {
+            "status": "known",
+            "value": 67.2,
+            "raw": "67.2"
+          },
+          {
+            "status": "known",
+            "value": 1850,
+            "raw": "1,850"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 9,
+            "raw": "9"
+          },
+          {
+            "status": "known",
+            "value": 55,
+            "raw": "55"
+          },
+          {
+            "status": "known",
+            "value": 77,
+            "raw": "77"
+          },
+          {
+            "status": "known",
+            "value": 2200,
+            "raw": "2,200"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 10,
+            "raw": "10"
+          },
+          {
+            "status": "known",
+            "value": 65,
+            "raw": "65"
+          },
+          {
+            "status": "known",
+            "value": 91,
+            "raw": "91"
+          },
+          {
+            "status": "known",
+            "value": 2700,
+            "raw": "2,700"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 11,
+            "raw": "11"
+          },
+          {
+            "status": "known",
+            "value": 75,
+            "raw": "75"
+          },
+          {
+            "status": "known",
+            "value": 105,
+            "raw": "105"
+          },
+          {
+            "status": "known",
+            "value": 3050,
+            "raw": "3,050"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 12,
+            "raw": "12"
+          },
+          {
+            "status": "known",
+            "value": 85,
+            "raw": "85"
+          },
+          {
+            "status": "known",
+            "value": 119,
+            "raw": "119"
+          },
+          {
+            "status": "known",
+            "value": 3500,
+            "raw": "3,500"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 13,
+            "raw": "13"
+          },
+          {
+            "status": "known",
+            "value": 100,
+            "raw": "100"
+          },
+          {
+            "status": "known",
+            "value": 140,
+            "raw": "140"
+          },
+          {
+            "status": "known",
+            "value": 3900,
+            "raw": "3,900"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 14,
+            "raw": "14"
+          },
+          {
+            "status": "known",
+            "value": 110,
+            "raw": "110"
+          },
+          {
+            "status": "known",
+            "value": 154,
+            "raw": "154"
+          },
+          {
+            "status": "known",
+            "value": 4450,
+            "raw": "4,450"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 15,
+            "raw": "15"
+          },
+          {
+            "status": "known",
+            "value": 125,
+            "raw": "125"
+          },
+          {
+            "status": "known",
+            "value": 175,
+            "raw": "175"
+          },
+          {
+            "status": "known",
+            "value": 5000,
+            "raw": "5,000"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 16,
+            "raw": "16"
+          },
+          {
+            "status": "known",
+            "value": 140,
+            "raw": "140"
+          },
+          {
+            "status": "known",
+            "value": 196,
+            "raw": "196"
+          },
+          {
+            "status": "known",
+            "value": 5650,
+            "raw": "5,650"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 17,
+            "raw": "17"
+          },
+          {
+            "status": "known",
+            "value": 160,
+            "raw": "160"
+          },
+          {
+            "status": "known",
+            "value": 224,
+            "raw": "224"
+          },
+          {
+            "status": "known",
+            "value": 6400,
+            "raw": "6,400"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 18,
+            "raw": "18"
+          },
+          {
+            "status": "known",
+            "value": 180,
+            "raw": "180"
+          },
+          {
+            "status": "known",
+            "value": 252,
+            "raw": "252"
+          },
+          {
+            "status": "known",
+            "value": 7200,
+            "raw": "7,200"
+          }
+        ]
+      ],
+      "extraInfo": [],
+      "sourceUrl": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Elephant",
+      "sourceRevisionUrl": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Elephant?oldid=625069",
+      "syncedOn": "2026-12-11"
+    },
+    {
+      "sourceTableIndex": -3,
+      "section": "Statistics",
+      "title": "骑手",
+      "headers": [
+        "Preferred Target",
+        "Attack Type",
+        "Damage Radius",
+        "Housing Space",
+        "Movement Speed",
+        "Attack Speed",
+        "Range"
+      ],
+      "rows": [
+        [
+          {
+            "status": "known",
+            "value": "None",
+            "raw": "None"
+          },
+          {
+            "status": "known",
+            "value": "Area Splash (Ground Only)",
+            "raw": "Area Splash (Ground Only)"
+          },
+          {
+            "status": "known",
+            "value": "1.5 tiles",
+            "raw": "1.5 tiles"
+          },
+          {
+            "status": "known",
+            "value": 10,
+            "raw": "10"
+          },
+          {
+            "status": "known",
+            "value": 16,
+            "raw": "16"
+          },
+          {
+            "status": "known",
+            "value": "1.2s",
+            "raw": "1.2s"
+          },
+          {
+            "status": "known",
+            "value": "0.5 tiles",
+            "raw": "0.5 tiles"
+          }
+        ]
+      ],
+      "extraInfo": [],
+      "sourceUrl": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Rider",
+      "sourceRevisionUrl": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Rider?oldid=625043",
+      "syncedOn": "2026-12-11"
+    },
+    {
+      "sourceTableIndex": -4,
+      "section": "Statistics",
+      "title": "骑手",
+      "headers": [
+        "Level",
+        "Damage per Second",
+        "Damage per Hit",
+        "Hitpoints"
+      ],
+      "rows": [
+        [
+          {
+            "status": "known",
+            "value": 1,
+            "raw": "1"
+          },
+          {
+            "status": "known",
+            "value": 22,
+            "raw": "22"
+          },
+          {
+            "status": "known",
+            "value": 26.4,
+            "raw": "26.4"
+          },
+          {
+            "status": "known",
+            "value": 220,
+            "raw": "220"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 2,
+            "raw": "2"
+          },
+          {
+            "status": "known",
+            "value": 28,
+            "raw": "28"
+          },
+          {
+            "status": "known",
+            "value": 33.6,
+            "raw": "33.6"
+          },
+          {
+            "status": "known",
+            "value": 280,
+            "raw": "280"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 3,
+            "raw": "3"
+          },
+          {
+            "status": "known",
+            "value": 33,
+            "raw": "33"
+          },
+          {
+            "status": "known",
+            "value": 39.6,
+            "raw": "39.6"
+          },
+          {
+            "status": "known",
+            "value": 340,
+            "raw": "340"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 4,
+            "raw": "4"
+          },
+          {
+            "status": "known",
+            "value": 42,
+            "raw": "42"
+          },
+          {
+            "status": "known",
+            "value": 50.4,
+            "raw": "50.4"
+          },
+          {
+            "status": "known",
+            "value": 420,
+            "raw": "420"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 5,
+            "raw": "5"
+          },
+          {
+            "status": "known",
+            "value": 50,
+            "raw": "50"
+          },
+          {
+            "status": "known",
+            "value": 60,
+            "raw": "60"
+          },
+          {
+            "status": "known",
+            "value": 500,
+            "raw": "500"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 6,
+            "raw": "6"
+          },
+          {
+            "status": "known",
+            "value": 65,
+            "raw": "65"
+          },
+          {
+            "status": "known",
+            "value": 78,
+            "raw": "78"
+          },
+          {
+            "status": "known",
+            "value": 630,
+            "raw": "630"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 7,
+            "raw": "7"
+          },
+          {
+            "status": "known",
+            "value": 78,
+            "raw": "78"
+          },
+          {
+            "status": "known",
+            "value": 93.6,
+            "raw": "93.6"
+          },
+          {
+            "status": "known",
+            "value": 760,
+            "raw": "760"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 8,
+            "raw": "8"
+          },
+          {
+            "status": "known",
+            "value": 92,
+            "raw": "92"
+          },
+          {
+            "status": "known",
+            "value": 110.4,
+            "raw": "110.4"
+          },
+          {
+            "status": "known",
+            "value": 920,
+            "raw": "920"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 9,
+            "raw": "9"
+          },
+          {
+            "status": "known",
+            "value": 108,
+            "raw": "108"
+          },
+          {
+            "status": "known",
+            "value": 129.6,
+            "raw": "129.6"
+          },
+          {
+            "status": "known",
+            "value": 1100,
+            "raw": "1,100"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 10,
+            "raw": "10"
+          },
+          {
+            "status": "known",
+            "value": 130,
+            "raw": "130"
+          },
+          {
+            "status": "known",
+            "value": 156,
+            "raw": "156"
+          },
+          {
+            "status": "known",
+            "value": 1350,
+            "raw": "1,350"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 11,
+            "raw": "11"
+          },
+          {
+            "status": "known",
+            "value": 145,
+            "raw": "145"
+          },
+          {
+            "status": "known",
+            "value": 174,
+            "raw": "174"
+          },
+          {
+            "status": "known",
+            "value": 1500,
+            "raw": "1,500"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 12,
+            "raw": "12"
+          },
+          {
+            "status": "known",
+            "value": 170,
+            "raw": "170"
+          },
+          {
+            "status": "known",
+            "value": 204,
+            "raw": "204"
+          },
+          {
+            "status": "known",
+            "value": 1700,
+            "raw": "1,700"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 13,
+            "raw": "13"
+          },
+          {
+            "status": "known",
+            "value": 190,
+            "raw": "190"
+          },
+          {
+            "status": "known",
+            "value": 228,
+            "raw": "228"
+          },
+          {
+            "status": "known",
+            "value": 1900,
+            "raw": "1,900"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 14,
+            "raw": "14"
+          },
+          {
+            "status": "known",
+            "value": 215,
+            "raw": "215"
+          },
+          {
+            "status": "known",
+            "value": 258,
+            "raw": "258"
+          },
+          {
+            "status": "known",
+            "value": 2150,
+            "raw": "2,150"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 15,
+            "raw": "15"
+          },
+          {
+            "status": "known",
+            "value": 245,
+            "raw": "245"
+          },
+          {
+            "status": "known",
+            "value": 294,
+            "raw": "294"
+          },
+          {
+            "status": "known",
+            "value": 2450,
+            "raw": "2,450"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 16,
+            "raw": "16"
+          },
+          {
+            "status": "known",
+            "value": 275,
+            "raw": "275"
+          },
+          {
+            "status": "known",
+            "value": 330,
+            "raw": "330"
+          },
+          {
+            "status": "known",
+            "value": 2750,
+            "raw": "2,750"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 17,
+            "raw": "17"
+          },
+          {
+            "status": "known",
+            "value": 310,
+            "raw": "310"
+          },
+          {
+            "status": "known",
+            "value": 372,
+            "raw": "372"
+          },
+          {
+            "status": "known",
+            "value": 3100,
+            "raw": "3,100"
+          }
+        ],
+        [
+          {
+            "status": "known",
+            "value": 18,
+            "raw": "18"
+          },
+          {
+            "status": "known",
+            "value": 350,
+            "raw": "350"
+          },
+          {
+            "status": "known",
+            "value": 420,
+            "raw": "420"
+          },
+          {
+            "status": "known",
+            "value": 3500,
+            "raw": "3,500"
+          }
+        ]
+      ],
+      "extraInfo": [],
+      "sourceUrl": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Rider",
+      "sourceRevisionUrl": "https://clashofclans.fandom.com/wiki/Elephant_Rider/Rider?oldid=625043",
+      "syncedOn": "2026-12-11"
     }
   ],
   "images": [
@@ -606,9 +1552,15 @@
       "logicalPath": "/upgrade/temp_troops/0e1e/Rider1.png"
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "date": "2026-08-12",
+      "description": "大象骑士在神勇奖章活动中开放。",
+      "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/news/the-awesome-medal-event-is-here/",
+      "type": "availability",
+      "sourcePublishedOn": "2026-08-12"
+    }
+  ],
   "facts": [],
-  "notices": [
-    "临时单位的来源表格同步日期不表示活动开放日期；本期可用状态在页首另行说明。"
-  ]
+  "notices": []
 }

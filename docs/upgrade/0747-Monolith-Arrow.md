@@ -3,6 +3,7 @@ title: "部落冲突 coc 擎天箭矢升级数据"
 navTitle: "擎天箭矢"
 shownTitle: "擎天箭矢"
 englishName: "Monolith Arrow"
+description: "擎天箭矢使弓箭女皇的攻击按目标的最大生命值造成额外伤害。"
 module: upgrade-home
 imgFolder: home_heroes/0747
 wiki: https://clashofclans.fandom.com/wiki/Monolith_Arrow
@@ -40,9 +41,17 @@ const tableExtraInfo0 = [
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 擎天箭矢每升3级，各人口档位的额外伤害比例提升0.1%至0.5%；从9级开始，每次还提高1%的伤害减免。
+1. [弓箭女皇](/upgrade/0201-Archer-Queen)的攻击会按目标的最大生命值造成额外伤害。擎天箭矢每升3级，各人口档位的额外伤害比例提升0.1%至0.5%；从9级开始，每次还提高1%的伤害减免。
 2. 部署人口超过 250 后使用第三档伤害比例；超过 460 人口也不会使装备失效。<small>（来源：<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-anime-fury-update-is-here/" target="_blank" rel="noopener noreferrer">Supercell 六月更新公告</a>、<a href="https://clashofclans.fandom.com/wiki/Monolith_Arrow#History" target="_blank" rel="noopener noreferrer">部落冲突维基更新历史</a>）</small>
 3. 计算部署人口时，[图腾法术](/upgrade/0109-Totem-Spell) 的图腾计作 1 人口。<small>（来源：<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/august-update-3/" target="_blank" rel="noopener noreferrer">Supercell 八月更新公告</a>）</small>
+
+<SmallTitle>属性</SmallTitle>
+
+<UnitProperties>
+    <UnitProperty pKey="所属英雄" pValue="弓箭女皇" />
+    <UnitProperty pKey="技能类型" pValue="被动技能" />
+    <UnitProperty pKey="装备稀有度" pValue="史诗" />
+</UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>
 

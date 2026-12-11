@@ -1948,7 +1948,23 @@
       "logicalPath": "/upgrade/home_heroes/0708/Blizzard_Axe.png"
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "date": "2026-12-10",
+      "description": "暴雪战斧在铸造活动中首次开放，最高可升至 33 级。",
+      "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/news/fire-up-the-forge-its-time-for-the-craft-event/",
+      "sourcePublishedOn": "2026-12-09",
+      "type": "availability"
+    },
+    {
+      "date": "2026-12-11",
+      "description": "修复暴雪战斧的数值显示错误。33 级暴雪的每秒伤害由 40–350 更正为 40–400，半径由 8 格更正为 9 格，减速幅度由 30%–55% 更正为 35%–60%。",
+      "sourceUrl": "https://x.com/ClashofClans/status/2131293690912190666",
+      "numericSourceUrl": "https://clashofclans.fandom.com/wiki/Blizzard_Axe?diff=627104&oldid=627098",
+      "sourcePublishedOn": "2026-12-11",
+      "type": "fix"
+    }
+  ],
   "facts": [],
   "notices": []
 }

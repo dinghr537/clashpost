@@ -483,5 +483,212 @@
     "sourceUrl": "https://supercell.com/en/games/clashofclans/zh-hans/blog/news/%E5%86%AC%E6%97%A5-%E7%8C%8E%E5%9C%BA-%E5%BC%80%E5%90%AF/",
     "sourcePublishedOn": "2026-12-01",
     "type": "availability"
+  },
+  {
+    "unitId": "0708-Blizzard-Axe",
+    "date": "2026-12-10",
+    "description": "暴雪战斧在铸造活动中首次开放，最高可升至 33 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/news/fire-up-the-forge-its-time-for-the-craft-event/",
+    "sourcePublishedOn": "2026-12-09",
+    "type": "availability"
+  },
+  {
+    "unitId": "0708-Blizzard-Axe",
+    "date": "2026-12-11",
+    "description": "修复暴雪战斧的数值显示错误。33 级暴雪的每秒伤害由 40–350 更正为 40–400，半径由 8 格更正为 9 格，减速幅度由 30%–55% 更正为 35%–60%。",
+    "sourceUrl": "https://x.com/ClashofClans/status/2131293690912190666",
+    "numericSourceUrl": "https://clashofclans.fandom.com/wiki/Blizzard_Axe?diff=627104&oldid=627098",
+    "sourcePublishedOn": "2026-12-11",
+    "type": "fix"
+  },
+  {
+    "unitId": "0020-Barch-Squad",
+    "date": "2026-11-16",
+    "description": "推出野蛮人弓箭手小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0021-Giant-Wizard-Squad",
+    "date": "2026-11-16",
+    "description": "推出巨人法师小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0022-Wall-Breaker-Squad",
+    "date": "2026-11-16",
+    "description": "推出炸弹人小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0023-Minion-Squad",
+    "date": "2026-11-16",
+    "description": "推出亡灵小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0024-Balloon-Squad",
+    "date": "2026-11-16",
+    "description": "推出气球兵小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0025-Golem-Witch-Squad",
+    "date": "2026-11-16",
+    "description": "推出女巫戈仑小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0026-Hog-Rider-Squad",
+    "date": "2026-11-16",
+    "description": "推出野猪骑士小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0027-Miner-Squad",
+    "date": "2026-11-16",
+    "description": "推出掘地矿工小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0028-Healer-Squad",
+    "date": "2026-11-16",
+    "description": "推出天使小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0029-PEKKA-Titan-Squad",
+    "date": "2026-11-16",
+    "description": "推出皮卡泰坦小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "002a-Dragon-Squad",
+    "date": "2026-11-16",
+    "description": "推出飞龙小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "002b-Baby-Dragon-Squad",
+    "date": "2026-11-16",
+    "description": "推出飞龙宝宝小队，共 3 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "031a-Spiky-Tower",
+    "date": "2026-11-16",
+    "description": "19 本新增尖刺塔，共 2 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "031b-Firecracker-Tower",
+    "date": "2026-11-16",
+    "description": "19 本新增烟花炮手塔，共 2 级，由 21 级箭塔和 7 级投石炮合并而成。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "048b-Squad-Barracks",
+    "date": "2026-11-16",
+    "description": "新增小队训练营，共 12 级，每级解锁一种小队。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "010a-Heroic-Spell",
+    "date": "2026-11-16",
+    "description": "新增英勇法术，共 4 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0843-Guardian-Shrine",
+    "date": "2026-11-16",
+    "description": "19 本新增守卫神殿，可在这里选择和升级守卫。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "031a-Spiky-Tower",
+    "date": "2026-11-13",
+    "description": "公布尖刺塔。",
+    "sourceUrl": "https://clashofclans.fandom.com/wiki/Spiky_Tower?oldid=626878#History",
+    "type": "announcement",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "031b-Firecracker-Tower",
+    "date": "2026-11-13",
+    "description": "公布烟花炮手塔。",
+    "sourceUrl": "https://clashofclans.fandom.com/wiki/Firecracker_Tower?oldid=626944#History",
+    "type": "announcement",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "010a-Heroic-Spell",
+    "date": "2026-11-13",
+    "description": "公布英勇法术。",
+    "sourceUrl": "https://clashofclans.fandom.com/wiki/Heroic_Spell?oldid=626882#History",
+    "type": "announcement",
+    "authoredOnly": true
+  },
+  {
+    "unitId": "0013-Ruin-Witch",
+    "date": "2026-10-20",
+    "description": "召唤的废墟骑士占据人口、移动速度、生命值和伤害降低。",
+    "sourceUrl": "https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight?oldid=626711#History",
+    "type": "balance"
+  },
+  {
+    "unitId": "0e1c-Yeti-Undertaker",
+    "date": "2026-09-09",
+    "description": "送葬者大雪怪在装备大爆炸奖章活动中开放。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/news/equipment-blast-medal-event/",
+    "type": "availability",
+    "sourcePublishedOn": "2026-09-09"
+  },
+  {
+    "unitId": "0e1e-Elephant-Rider",
+    "date": "2026-08-12",
+    "description": "大象骑士在神勇奖章活动中开放。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/news/the-awesome-medal-event-is-here/",
+    "type": "availability",
+    "sourcePublishedOn": "2026-08-12"
+  },
+  {
+    "unitId": "0014-Ruin-Knight",
+    "date": "2026-11-16",
+    "description": "19 本版本随废墟女巫新增 5 级。",
+    "sourceUrl": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/",
+    "type": "release"
   }
 ]

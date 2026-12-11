@@ -13180,7 +13180,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4
+          "4": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       },
@@ -13206,7 +13208,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4
+          "4": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       },
@@ -13232,7 +13236,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4
+          "4": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       }
@@ -13260,7 +13266,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4
+          "4": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       },
@@ -13286,7 +13294,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4
+          "4": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       },
@@ -13312,7 +13322,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4
+          "4": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       }
@@ -13394,6 +13406,50 @@
           "4": 4
         },
         "preserveUnmatchedRows": true
+      },
+      {
+        "table": 1,
+        "headers": [
+          "等级",
+          "每秒伤害",
+          "每次伤害",
+          "生命值"
+        ],
+        "sourceTableIndex": -2,
+        "sourceHeaders": [
+          "Level",
+          "Damage per Second",
+          "Damage per Hit",
+          "Hitpoints"
+        ],
+        "columns": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3
+        }
+      },
+      {
+        "table": 2,
+        "headers": [
+          "等级",
+          "每秒伤害",
+          "每次伤害",
+          "生命值"
+        ],
+        "sourceTableIndex": -4,
+        "sourceHeaders": [
+          "Level",
+          "Damage per Second",
+          "Damage per Hit",
+          "Hitpoints"
+        ],
+        "columns": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3
+        }
       }
     ],
     "0747-Monolith-Arrow": [
@@ -13514,7 +13570,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4,
+          "4": {
+            "computed": "exp"
+          },
           "5": 5
         },
         "preserveUnmatchedRows": true
@@ -13549,7 +13607,9 @@
           "3": 3,
           "4": 4,
           "5": 5,
-          "6": 6,
+          "6": {
+            "computed": "exp"
+          },
           "7": 7
         },
         "preserveUnmatchedRows": true
@@ -13578,7 +13638,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4,
+          "4": {
+            "computed": "exp"
+          },
           "5": 5
         },
         "preserveUnmatchedRows": true
@@ -13642,6 +13704,28 @@
           "5": 5
         },
         "preserveUnmatchedRows": true
+      },
+      {
+        "table": 2,
+        "headers": [
+          "等级",
+          "每秒伤害",
+          "每次伤害",
+          "生命值"
+        ],
+        "sourceTableIndex": -2,
+        "sourceHeaders": [
+          "Level",
+          "Damage per Second",
+          "Damage per Attack",
+          "Hitpoints"
+        ],
+        "columns": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3
+        }
       }
     ],
     "090b-Hot-Candle": [
@@ -13669,7 +13753,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4,
+          "4": {
+            "computed": "exp"
+          },
           "5": 5
         },
         "preserveUnmatchedRows": true
@@ -13701,7 +13787,9 @@
           "2": 2,
           "3": 3,
           "4": 4,
-          "5": 5,
+          "5": {
+            "computed": "exp"
+          },
           "6": 6
         },
         "preserveUnmatchedRows": true
@@ -13736,7 +13824,9 @@
           "3": 3,
           "4": 4,
           "5": 5,
-          "6": 6,
+          "6": {
+            "computed": "exp"
+          },
           "7": 7
         },
         "preserveUnmatchedRows": true
@@ -13944,7 +14034,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4,
+          "4": {
+            "computed": "exp"
+          },
           "5": 5
         },
         "preserveUnmatchedRows": true
@@ -13973,7 +14065,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4,
+          "4": {
+            "computed": "exp"
+          },
           "5": 5
         },
         "preserveUnmatchedRows": true
@@ -14002,7 +14096,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4,
+          "4": {
+            "computed": "exp"
+          },
           "5": 5
         },
         "preserveUnmatchedRows": true
@@ -14073,7 +14169,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4
+          "4": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       },
@@ -14108,7 +14206,9 @@
           "4": 4,
           "5": 5,
           "6": 6,
-          "7": 7
+          "7": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       },
@@ -14134,7 +14234,9 @@
           "1": 1,
           "2": 2,
           "3": 3,
-          "4": 4
+          "4": {
+            "computed": "exp"
+          }
         },
         "preserveUnmatchedRows": true
       }
